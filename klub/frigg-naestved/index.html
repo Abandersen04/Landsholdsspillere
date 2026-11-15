@@ -19,7 +19,7 @@
     "name":"Frigg Næstved",
     "url":"https://landsholdskortet.dk/klub/frigg-naestved/",
     "description":"Frigg Næstved har fostret 1 danske A-landsholdsspillere. Tilsammen har de spillet 63 kampe og scoret 2 mål for Danmark."
-    ,"logo":"https://file.dbu.dk/images/club/4064/Frigg_Næstved.png"
+    
   }
   </script>
   <script type="application/ld+json">
@@ -69,7 +69,7 @@
 
 <div class="page">
   <div class="header">
-    <img src="https://file.dbu.dk/images/club/4064/Frigg_Næstved.png" alt="Frigg Næstved logo" style="height:64px;width:auto;object-fit:contain;margin-bottom:12px">
+    
     <h1>Frigg Næstved</h1>
     <div style="margin-bottom:8px"><a href="https://www.dbu.dk/resultater/klub/4064/klubinfo" target="_blank" rel="noopener" style="color:#C8102E;font-size:14px">DBU-profil</a></div>
     <div class="stats-row">
@@ -88,7 +88,7 @@
 (function(){
   const map = L.map("klub-map",{zoomControl:true});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap contributors",maxZoom:19}).addTo(map);
-  const icon = L.divIcon({html:'<div style="width:36px;height:36px;border-radius:50%;border:2px solid #C8102E;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center"><img src="https://file.dbu.dk/images/club/4064/Frigg_Næstved.png" style="width:100%;height:100%;object-fit:contain" onerror="this.parentElement.style.background=\'#C8102E\'"></div>',className:'',iconSize:[36,36],iconAnchor:[18,18]});
+  const icon = L.divIcon({html:'<div style="width:20px;height:20px;border-radius:50%;background:#C8102E;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.3)"></div>',className:'',iconSize:[20,20],iconAnchor:[10,10]});
   L.marker([55.2294,11.7615],{icon}).addTo(map).bindPopup("<strong>Frigg Næstved</strong>").openPopup();
   map.setView([55.2294,11.7615],13);
 })();

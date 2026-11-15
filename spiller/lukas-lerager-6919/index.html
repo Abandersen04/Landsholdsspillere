@@ -10,7 +10,7 @@
   <meta property="og:title" content="Lukas Lerager – 10 kampe, 1 mål | Landsholdskortet">
   <meta property="og:description" content="Lukas Lerager spillede 10 A-landskampe og scorede 1 mål for Danmark. Barndomsklub: AB. Fødested: Gladsaxe.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/lukas-lerager-6919/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/lukas-lerager-6919/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Gladsaxe"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg" alt="Lukas Lerager" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lukas%20Lerager%20%28cropped%29.jpg" alt="Lukas Lerager" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>Lukas Lerager</h1>
       <div class="hero-meta">Mand · Region Hovedstaden · Født: <a href="/by/gladsaxe/" style="color:#c0392b">Gladsaxe</a> · 12-07-1993 · Barndomsklub: <a href="/klub/ab/" style="color:#c0392b">AB</a></div>
@@ -122,7 +122,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Lukas Lerager er fra <a href="/by/gladsaxe/" style="color:#c0392b">Gladsaxe</a> og født den 12. juli 1993. Hans første klub var <a href="/klub/ab/" style="color:#c0392b">AB</a>. Han debuterede for A-landsholdet i 2017 i en Testkamp mod Tyskland i Brøndby, Danmark. Kampen endte 1-1. Lukas Lerager har spillet 10 kampe for det danske A-landshold og scoret 1 mål.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Lukas Lerager er fra <a href="/by/gladsaxe/" style="color:#c0392b">Gladsaxe</a> og født den 12. juli 1993. Hans første klub var <a href="/klub/ab/" style="color:#c0392b">AB</a>. Han debuterede for A-landsholdet i 2018 i en Testkamp mod Panama i Brøndby, Danmark. En kamp som Danmark vandt 1-0. Lukas Lerager har spillet 10 kampe for det danske A-landshold og scoret 1 mål.</p>
 
   <!-- Links -->
   <div class="card">
@@ -136,7 +136,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -147,7 +147,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 9, 10];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const RED = '#C8102E';
       let mode = 'kampe';

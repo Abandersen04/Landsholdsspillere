@@ -121,7 +121,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Cecilie Fløe kom til verden den 8. oktober 2001 i <a href="/by/fredericia/" style="color:#c0392b">Fredericia</a>. Karrieren begyndte i <a href="/klub/erritsoe-gif/" style="color:#c0392b">Erritsø GIF</a>, inden Cecilie fandt vej til landsholdet. Hun debuterede for A-landsholdet i 2021 i en VM-kvalifikationskamp mod Montenegro i Podgorica. En kamp som Danmark tabte 1-5. I alt nåede Cecilie at optræde i 10 A-landskampe.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Cecilie Fløe kom til verden den 8. oktober 2001 i <a href="/by/fredericia/" style="color:#c0392b">Fredericia</a>. Karrieren begyndte i <a href="/klub/erritsoe-gif/" style="color:#c0392b">Erritsø GIF</a>, inden Cecilie fandt vej til landsholdet. Hun debuterede for A-landsholdet i 2021 i en VM-kvalifikationskamp mod Montenegro i Podgorica. En kamp som Danmark vandt 5-1. I alt nåede Cecilie at optræde i 10 A-landskampe.</p>
 
   <!-- Links -->
   <div class="card">
@@ -135,7 +135,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -145,8 +145,8 @@
     </p>
     <script>
     (function(){
-      const KURVE    = [0, 0, 0, 0, 0, 1, 1, 1, 1, 8];
-      const KURVE_M  = [0];
+      const KURVE    = [0, 0, 0, 0, 0, 1, 1, 1, 1, 10];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 2];
       const KURVE_SL = [0];
       const RED = '#C8102E';
       let mode = 'kampe';
@@ -248,7 +248,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
-const clubs = [{"navn": "Middelfart G&BK", "lat": 55.5002, "lng": 9.7603, "barndom": false, "logo": "https://file.dbu.dk/images/club/1447/MG_&_BK.png"}, {"navn": "Odense Boldklub", "lat": 55.3846, "lng": 10.3743, "barndom": false, "logo": "logos/klub_1458.png"}, {"navn": "HB Køge", "lat": 55.468, "lng": 12.1766, "barndom": false, "logo": "logos/klub_3714.png"}, {"navn": "Erritsø GIF", "lat": 55.5438, "lng": 9.7125, "barndom": true, "logo": "logos/klub_475.png"}, {"navn": "KoldingQ", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "logos/klub_567.png"}, {"navn": "S.S.C. Napoli", "lat": 40.8358, "lng": 14.2486, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/960px-SSC_Napoli_2025_%28white_and_azure%29.svg.png"}];
+const clubs = [{"navn": "Middelfart G&BK", "lat": 55.5002, "lng": 9.7603, "barndom": false, "logo": "https://file.dbu.dk/images/club/1447/MG_&_BK.png"}, {"navn": "Odense Boldklub", "lat": 55.3846, "lng": 10.3743, "barndom": false, "logo": "logos/klub_1458.png"}, {"navn": "HB Køge", "lat": 55.468, "lng": 12.1766, "barndom": false, "logo": "logos/klub_3714.png"}, {"navn": "Erritsø GIF", "lat": 55.5438, "lng": 9.7125, "barndom": true, "logo": "logos/klub_475.png"}, {"navn": "Kolding IF", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "https://file.dbu.dk/images/club/5202/Kolding_IF_Women.png"}, {"navn": "S.S.C. Napoli", "lat": 40.8358, "lng": 14.2486, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/960px-SSC_Napoli_2025_%28white_and_azure%29.svg.png"}];
 const birthMarker = {"lat": 55.564444444, "lng": 9.759722222, "navn": "Fredericia"};
 
 const map = L.map('player-map', { zoomControl: true });

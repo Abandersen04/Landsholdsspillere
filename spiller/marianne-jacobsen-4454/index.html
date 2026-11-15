@@ -120,7 +120,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Marianne Jacobsen er fra <a href="/by/aarhus/" style="color:#c0392b">Aarhus</a> og født den 1. januar 1965. Karrieren begyndte i <a href="/klub/hei-aarhus/" style="color:#c0392b">HEI Aarhus</a>, inden Marianne fandt vej til landsholdet. Hun debuterede for A-landsholdet i 1987 i en Testkamp mod Sverige i Vä. En kamp som Danmark tabte 0-1. Marianne Jacobsen har spillet 25 kampe for det danske A-landshold og scoret 1 mål.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Marianne Jacobsen er fra <a href="/by/aarhus/" style="color:#c0392b">Aarhus</a> og født den 1. januar 1965. Karrieren begyndte i <a href="/klub/hei-aarhus/" style="color:#c0392b">HEI Aarhus</a>, inden Marianne fandt vej til landsholdet. Hun debuterede for A-landsholdet i 1987 i en Testkamp mod Sverige i Vä. En kamp som Danmark vandt 1-0. Marianne Jacobsen har spillet 25 kampe for det danske A-landshold og scoret 1 mål.</p>
 
   <!-- Links -->
   <div class="card">
@@ -134,7 +134,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -145,7 +145,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 0, 0, 0, 3, 9, 14, 20, 25];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 1];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const RED = '#C8102E';
       let mode = 'kampe';

@@ -10,7 +10,7 @@
   <meta property="og:title" content="William Osula – 2 A-landskampe | Landsholdskortet">
   <meta property="og:description" content="William Osula spillede 2 A-landskampe for Danmark. Barndomsklub: FC København. Fødested: Aarhus.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/william-osula-8015/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/william-osula-8015/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Aarhus"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg" alt="William Osula" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/William%20Osula%2024052026%20%288%29.jpg" alt="William Osula" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>William Osula</h1>
       <div class="hero-meta">Mand · Født: <a href="/by/aarhus/" style="color:#c0392b">Aarhus</a> · 04-08-2003 · Barndomsklub: <a href="/klub/fc-koebenhavn/" style="color:#c0392b">FC København</a></div>
@@ -132,9 +132,112 @@
     </div>
   </div>
 
-  
+  <div class="card">
+    <h2>Karrierekurve</h2>
+    <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
+      <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
+      
+      
+    </div>
+    <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
+    <p style="font-size:12px;color:#999;margin-top:8px;text-align:center">
+      Alder → akkumuleret antal <span id="kk-label">kampe</span>
+      · <a href="/landsholdskurven/" style="color:#C8102E">Se alle spillere</a>
+    </p>
+    <script>
+    (function(){
+      const KURVE    = [0, 0, 0, 0, 0, 0, 0, 2];
+      const KURVE_M  = [0];
+      const KURVE_SL = [0];
+      const RED = '#C8102E';
+      let mode = 'kampe';
+      const canvas = document.getElementById('kk-canvas');
+      const ctx = canvas.getContext('2d');
 
-  <div class="card" style="margin-top:20px"><h2>Andre født i Aarhus</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/lene-jensen-4356/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Lene Jensen</a><a href="/spiller/martin-joergensen-1564/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Martin Jørgensen</a><a href="/spiller/sofie-junge-pedersen-5979/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Sofie Junge Pedersen</a><a href="/spiller/irene-stelling-4423/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Irene Stelling</a><a href="/spiller/poul-pedersen-2915/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Poul Pedersen</a><a href="/spiller/maiken-pape-5367/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Maiken Pape</a></div><a href="/?q=Aarhus" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se på kortet →</a></div><div class="card" style="margin-top:20px"><h2>Andre fra FC København</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/victor-kristiansen-7931/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Victor Kristiansen</a><a href="/spiller/bo-svensson-4224/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Bo Svensson</a><a href="/spiller/adam-daghim-8621/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Adam Daghim</a><a href="/spiller/mads-roerslev-7574/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Mads Roerslev</a><a href="/spiller/conrad-harder-8294/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Conrad Harder</a></div><a href="/?q=FC København" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se alle på kortet →</a></div>
+      function getKurve() {
+        if (mode === 'maal')       return KURVE_M;
+        if (mode === 'slutrunder') return KURVE_SL;
+        return KURVE;
+      }
+      function yLabel() {
+        if (mode === 'maal')       return 'mål';
+        if (mode === 'slutrunder') return 'slutrunder';
+        return 'kampe';
+      }
+
+      function draw() {
+        const dpr = window.devicePixelRatio || 1;
+        const cs = window.getComputedStyle(canvas.parentElement);
+        const W = canvas.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        const H = Math.round(W * 0.38);
+        canvas.width  = W * dpr;
+        canvas.height = H * dpr;
+        canvas.style.height = H + 'px';
+        ctx.scale(dpr, dpr);
+
+        const PAD = {top:16, right:16, bottom:32, left:38};
+        const cW = W - PAD.left - PAD.right;
+        const cH = H - PAD.top  - PAD.bottom;
+        const kurve = getKurve();
+        if (!kurve.length) return;
+
+        const maxY = Math.max(...kurve, 1);
+        const startAge = 15;
+
+        function xOf(i) { return PAD.left + i / (kurve.length - 1 || 1) * cW; }
+        function yOf(v)  { return PAD.top  + cH - (v / maxY) * cH; }
+
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H);
+
+        // Grid
+        const step = Math.ceil(maxY / 5);
+        ctx.strokeStyle = '#f0f0f0'; ctx.lineWidth = 1;
+        for (let v = 0; v <= maxY; v += step) {
+          const y = yOf(v);
+          ctx.beginPath(); ctx.moveTo(PAD.left, y); ctx.lineTo(PAD.left + cW, y); ctx.stroke();
+          ctx.fillStyle = '#bbb'; ctx.font = '10px Inter,sans-serif'; ctx.textAlign = 'right';
+          ctx.fillText(v, PAD.left - 4, y + 3);
+        }
+
+        // X-labels (alder)
+        ctx.fillStyle = '#bbb'; ctx.textAlign = 'center'; ctx.font = '10px Inter,sans-serif';
+        for (let i = 0; i < kurve.length; i++) {
+          const age = startAge + i;
+          if (age % 5 === 0) ctx.fillText(age, xOf(i), H - PAD.bottom + 12);
+        }
+
+        // Kurve
+        ctx.beginPath(); ctx.strokeStyle = RED; ctx.lineWidth = 2.5;
+        kurve.forEach((v, i) => {
+          const x = xOf(i), y = yOf(v);
+          i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+
+        // Slutpunkt
+        const lastX = xOf(kurve.length - 1);
+        const lastY = yOf(kurve[kurve.length - 1]);
+        ctx.beginPath(); ctx.fillStyle = RED;
+        ctx.arc(lastX, lastY, 4, 0, Math.PI * 2); ctx.fill();
+
+        document.getElementById('kk-label').textContent = yLabel();
+      }
+
+      window.kkMode = function(m, btn) {
+        mode = m;
+        document.querySelectorAll('.kk-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        draw();
+      };
+
+      window.addEventListener('resize', draw);
+      draw();
+    })();
+    </script>
+  </div>
+
+  <div class="card" style="margin-top:20px"><h2>Andre født i Aarhus</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/lene-jensen-4356/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Lene Jensen</a><a href="/spiller/martin-joergensen-1564/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Martin Jørgensen</a><a href="/spiller/sofie-junge-pedersen-5979/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Sofie Junge Pedersen</a><a href="/spiller/irene-stelling-4423/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Irene Stelling</a><a href="/spiller/poul-pedersen-2915/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Poul Pedersen</a><a href="/spiller/maiken-pape-5367/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Maiken Pape</a></div><a href="/?q=Aarhus" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se på kortet →</a></div><div class="card" style="margin-top:20px"><h2>Andre fra FC København</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/victor-kristiansen-7931/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Victor Kristiansen</a><a href="/spiller/adam-daghim-8621/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Adam Daghim</a><a href="/spiller/bo-svensson-4224/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Bo Svensson</a><a href="/spiller/mads-roerslev-7574/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Mads Roerslev</a><a href="/spiller/conrad-harder-8294/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Conrad Harder</a></div><a href="/?q=FC København" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se alle på kortet →</a></div>
 
   <div class="card" style="margin-top:20px">
     <a href="/?q=William Osula" class="btn-map">

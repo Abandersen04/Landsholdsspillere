@@ -10,7 +10,7 @@
   <meta property="og:title" content="Cecilie Sandvej – 36 kampe, 1 mål | Landsholdskortet">
   <meta property="og:description" content="Cecilie Sandvej spillede 36 A-landskampe og scorede 1 mål for Danmark. Barndomsklub: Brøndby IF. Fødested: Brøndby.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/cecilie-sandvej-5365/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/cecilie-sandvej-5365/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Brøndby"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg" alt="Cecilie Sandvej" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cecilie%20Sandvej%202017%20%28cropped%29.jpg" alt="Cecilie Sandvej" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>Cecilie Sandvej</h1>
       <div class="hero-meta">Kvinde · Region Hovedstaden · Født: <a href="/by/broendby/" style="color:#c0392b">Brøndby</a> · 13-06-1990 · Barndomsklub: <a href="/klub/broendby-if/" style="color:#c0392b">Brøndby IF</a></div>
@@ -136,7 +136,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -147,7 +147,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 1, 1, 4, 5, 7, 13, 17, 25, 35, 36];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2];
       const RED = '#C8102E';
       let mode = 'kampe';

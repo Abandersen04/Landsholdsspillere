@@ -101,7 +101,7 @@
 
   <!-- Hero -->
   <div class="hero">
-
+    
     <div class="hero-info">
       <h1>Thomas Jørgensen</h1>
       <div class="hero-meta">Mand · Region Sjælland · 30-09-2005 · Barndomsklub: <a href="/klub/herfoelge-boldklub/" style="color:#c0392b">Herfølge Boldklub</a></div>
@@ -117,12 +117,13 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Thomas Jørgensen startede sin fodboldkarriere i <a href="/klub/herfoelge-boldklub/" style="color:#c0392b">Herfølge Boldklub</a>. Han debuterede for A-landsholdet i 2026 i en UEFA Nations League mod Norge i Oslo. Kampen endte med et dansk nederlag på 2-3. Thomas Jørgensen har spillet 1 kamp for det danske A-landshold.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Thomas Jørgensen er født den 30. september 2005. Thomas Jørgensen startede sin fodboldkarriere i <a href="/klub/herfoelge-boldklub/" style="color:#c0392b">Herfølge Boldklub</a>. Han debuterede for A-landsholdet i 2026 i en UEFA Nations League mod Norge i Oslo. En kamp som Danmark tabte 2-3. Thomas Jørgensen har spillet 1 kampe for det danske A-landshold.</p>
 
   <!-- Links -->
   <div class="card">
     <div class="links">
-      <a href="https://da.wikipedia.org/wiki/Thomas_Jørgensen" rel="noopener" target="_blank">Wikipedia (dansk)</a> · <a href="https://en.wikipedia.org/wiki/Thomas_Jørgensen_(footballer)" rel="noopener" target="_blank">Wikipedia (engelsk)</a> · <a href="https://www.dbu.dk/landshold/landsholdsdatabasen/PlayerInfo/8449" rel="noopener" target="_blank">DBU-profil</a>
+      <a href="https://da.wikipedia.org/wiki/Thomas_Jørgensen" rel="noopener" target="_blank">Wikipedia (dansk)</a> · <a href="https://en.wikipedia.org/wiki/Thomas_Jørgensen_(footballer)" rel="noopener" target="_blank">Wikipedia (engelsk)</a>
+      · <a href="https://www.dbu.dk/landshold/landsholdsdatabasen/PlayerInfo/8449" rel="noopener" target="_blank">DBU-profil</a>
     </div>
   </div>
 
@@ -130,8 +131,8 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-
-
+      
+      
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
     <p style="font-size:12px;color:#999;margin-top:8px;text-align:center">
@@ -231,7 +232,7 @@
     </script>
   </div>
 
-  <div class="card" style="margin-top:20px"><h2>Andre fra Herfølge Boldklub</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/jan-ingemann-soerensen-3683/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Jan Ingemann Sørensen</a><a href="/spiller/mads-bidstrup-7756/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Mads Bidstrup</a></div><a href="/?q=Herfølge Boldklub" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se alle på kortet →</a></div>
+  <div class="card" style="margin-top:20px"><h2>Andre fra Herfølge Boldklub</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/nicklas-pedersen-5807/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Nicklas Pedersen</a><a href="/spiller/jan-ingemann-soerensen-3683/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Jan Ingemann Sørensen</a><a href="/spiller/frank-loendal-4025/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Frank Løndal</a></div><a href="/?q=Herfølge Boldklub" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se alle på kortet →</a></div>
 
   <div class="card" style="margin-top:20px">
     <a href="/?q=Thomas Jørgensen" class="btn-map">
@@ -243,7 +244,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
-const clubs = [{"navn": "Herfølge Boldklub", "lat": 55.45, "lng": 12.1833, "barndom": true, "logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"}, {"navn": "FC København", "lat": 55.7036, "lng": 12.5718, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/FC_Copenhagen_logo.svg/330px-FC_Copenhagen_logo.svg.png"}, {"navn": "Hvidovre Idrætsforening", "lat": 55.6313, "lng": 12.4828, "barndom": false, "logo": "logos/klub_3716.png"}, {"navn": "Viborg FF", "lat": 56.461, "lng": 9.3891, "barndom": false, "logo": "logos/klub_376.png"}, {"navn": "Toulouse FC", "lat": 43.6044, "lng": 1.4433, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/63/Toulouse_FC_2018_logo.svg/330px-Toulouse_FC_2018_logo.svg.png"}];
+const clubs = [{"navn": "Herfølge Boldklub", "lat": 55.4137, "lng": 12.135, "barndom": true, "logo": "logos/klub_1066.png"}, {"navn": "FC København", "lat": 55.7036, "lng": 12.5718, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/FC_Copenhagen_logo.svg/330px-FC_Copenhagen_logo.svg.png"}, {"navn": "Hvidovre Idrætsforening", "lat": 55.6313, "lng": 12.4828, "barndom": false, "logo": "logos/klub_3716.png"}, {"navn": "Viborg FF", "lat": 56.461, "lng": 9.3891, "barndom": false, "logo": "logos/klub_376.png"}, {"navn": "Toulouse FC", "lat": 43.6044, "lng": 1.4433, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/63/Toulouse_FC_2018_logo.svg/330px-Toulouse_FC_2018_logo.svg.png"}];
 const birthMarker = null;
 
 const map = L.map('player-map', { zoomControl: true });

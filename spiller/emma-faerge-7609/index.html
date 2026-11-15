@@ -121,7 +121,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Emma Færge er fra <a href="/by/herning/" style="color:#c0392b">Herning</a> og født den 6. december 2000. Hendes første klub var <a href="/klub/videbaek-if/" style="color:#c0392b">Videbæk IF</a>. A-landsholdskarrieren tog sin begyndelse i 2022 mod Østrig i Weiner Neustadt, Østrig. Kampen endte med et dansk nederlag på 1-2. I alt nåede Emma at optræde i 20 A-landskampe.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Emma Færge er fra <a href="/by/herning/" style="color:#c0392b">Herning</a> og født den 6. december 2000. Hendes første klub var <a href="/klub/videbaek-if/" style="color:#c0392b">Videbæk IF</a>. A-landsholdskarrieren tog sin begyndelse i 2022 mod Østrig i Weiner Neustadt, Østrig. Danmark sejrede 2-1. I alt nåede Emma at optræde i 20 A-landskampe.</p>
 
   <!-- Links -->
   <div class="card">
@@ -135,7 +135,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -145,8 +145,8 @@
     </p>
     <script>
     (function(){
-      const KURVE    = [0, 0, 0, 0, 0, 0, 1, 2, 10, 16, 18];
-      const KURVE_M  = [0];
+      const KURVE    = [0, 0, 0, 0, 0, 0, 1, 2, 10, 16, 20];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
       const RED = '#C8102E';
       let mode = 'kampe';
@@ -248,7 +248,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
-const clubs = [{"navn": "HB Køge", "lat": 55.468, "lng": 12.1766, "barndom": false, "logo": "logos/klub_3714.png"}, {"navn": "Videbæk IF", "lat": 56.0894, "lng": 8.6295, "barndom": true, "logo": "logos/klub_379.png"}, {"navn": "Vildbjerg SF", "lat": 56.1955, "lng": 8.769, "barndom": false, "logo": "logos/klub_380.png"}, {"navn": "Kolding B", "lat": 55.4722, "lng": 9.4671, "barndom": false, "logo": "logos/klub_566.png"}, {"navn": "KoldingQ", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "logos/klub_567.png"}, {"navn": "Kolding IF", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/en/8/86/KoldingIFBadge.png"}, {"navn": "ACF Fiorentina", "lat": 43.7714, "lng": 11.2542, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/120px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png"}];
+const clubs = [{"navn": "HB Køge", "lat": 55.468, "lng": 12.1766, "barndom": false, "logo": "logos/klub_3714.png"}, {"navn": "Videbæk IF", "lat": 56.0894, "lng": 8.6295, "barndom": true, "logo": "logos/klub_379.png"}, {"navn": "Vildbjerg SF", "lat": 56.1955, "lng": 8.769, "barndom": false, "logo": "logos/klub_380.png"}, {"navn": "Kolding B", "lat": 55.4722, "lng": 9.4671, "barndom": false, "logo": "logos/klub_566.png"}, {"navn": "Kolding IF", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "https://file.dbu.dk/images/club/5202/Kolding_IF_Women.png"}, {"navn": "Kolding IF", "lat": 55.4936, "lng": 9.4597, "barndom": false, "logo": "https://file.dbu.dk/images/club/5202/Kolding_IF_Women.png"}, {"navn": "ACF Fiorentina", "lat": 43.7714, "lng": 11.2542, "barndom": false, "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/120px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png"}];
 const birthMarker = {"lat": 56.136111111, "lng": 8.976666666, "navn": "Herning"};
 
 const map = L.map('player-map', { zoomControl: true });

@@ -121,7 +121,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Bendt Jørgensen er født den 24. maj 1924 i <a href="/by/koebenhavn/" style="color:#c0392b">København</a>. Hans første klub var <a href="/klub/hvidovre-idraetsforening/" style="color:#c0392b">Hvidovre Idrætsforening</a>. I 1950 fik Bendt sin A-landsholdsdebut mod Østrig i Wien. En kamp som Danmark vandt 5-1. I alt nåede Bendt at optræde i 2 A-landskampe.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Bendt Jørgensen er født den 24. maj 1924 i <a href="/by/koebenhavn/" style="color:#c0392b">København</a>. Hans første klub var <a href="/klub/hvidovre-idraetsforening/" style="color:#c0392b">Hvidovre Idrætsforening</a>. I 1951 fik Bendt sin A-landsholdsdebut mod Norge i Oslo. En kamp som Danmark tabte 0-2. I alt nåede Bendt at optræde i 2 A-landskampe.</p>
 
   <!-- Links -->
   <div class="card">
@@ -135,7 +135,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
+      
       
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -146,7 +146,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2];
-      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
+      const KURVE_M  = [0];
       const KURVE_SL = [0];
       const RED = '#C8102E';
       let mode = 'kampe';

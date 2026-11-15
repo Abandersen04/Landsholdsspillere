@@ -121,7 +121,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Sven Knudsen kom til verden den 22. februar 1892 i <a href="/by/koebenhavn/" style="color:#c0392b">København</a>. Karrieren begyndte i <a href="/klub/ab/" style="color:#c0392b">AB</a>, inden Sven fandt vej til landsholdet. A-landsholdskarrieren tog sin begyndelse i 1913 mod Sverige i Stockholm. Kampen endte med et dansk nederlag på 0-10. Med 8 landskampe og 3 mål har Sven Knudsen sat sit præg på dansk fodbold.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Sven Knudsen kom til verden den 22. februar 1892 i <a href="/by/koebenhavn/" style="color:#c0392b">København</a>. Karrieren begyndte i <a href="/klub/ab/" style="color:#c0392b">AB</a>, inden Sven fandt vej til landsholdet. A-landsholdskarrieren tog sin begyndelse i 1913 mod Tyskland i Hamburg. Danmark sejrede 4-1. Med 8 landskampe og 3 mål har Sven Knudsen sat sit præg på dansk fodbold.</p>
 
   <!-- Links -->
   <div class="card">
@@ -135,7 +135,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -146,7 +146,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 0, 0, 2, 4, 6, 8];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 2, 3];
       const KURVE_SL = [0];
       const RED = '#C8102E';
       let mode = 'kampe';

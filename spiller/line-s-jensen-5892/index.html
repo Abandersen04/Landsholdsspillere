@@ -10,7 +10,7 @@
   <meta property="og:title" content="Line S. Jensen – 66 kampe, 2 mål | Landsholdskortet">
   <meta property="og:description" content="Line S. Jensen spillede 66 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: Hornum IF. Fødested: Farsø.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/line-s-jensen-5892/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/line-s-jensen-5892/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Farsø"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg" alt="Line S. Jensen" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Line%20S.%20Jensen%2C%20Israel-Denmark%2020140619.jpg" alt="Line S. Jensen" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>Line S. Jensen</h1>
       <div class="hero-meta">Kvinde · Region Nordjylland · Født: <a href="/by/farsoe/" style="color:#c0392b">Farsø</a> · 23-08-1991 · Barndomsklub: <a href="/klub/hornum-if/" style="color:#c0392b">Hornum IF</a></div>
@@ -136,7 +136,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -147,7 +147,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 4, 8, 13, 23, 33, 37, 47, 66];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2];
       const RED = '#C8102E';
       let mode = 'kampe';

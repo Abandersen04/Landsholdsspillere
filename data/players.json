@@ -521,7 +521,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -981,12 +981,12 @@
         "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e2/Watford.svg/330px-Watford.svg.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,
@@ -2781,12 +2781,12 @@
         "klub_logo": "logos/klub_3700.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,
@@ -23908,7 +23908,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -25394,7 +25394,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -25477,9 +25477,9 @@
     "image": null,
     "gender": "mand",
     "klubnavn": "Herfølge Boldklub",
-    "latitude": "55.45",
-    "longitude": "12.1833",
-    "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png",
+    "latitude": "55.413705",
+    "longitude": "12.135039",
+    "klub_logo": "logos/klub_1066.png",
     "klub_website": "https://www.dbu.dk/resultater/klub/1066/klubinfo",
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1066/klubinfo",
     "region": "Region Sjælland",
@@ -25493,12 +25493,12 @@
         "klub_logo": "logos/klub_99004.gif"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": true,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,
@@ -26644,12 +26644,12 @@
         "klub_logo": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Logo_Wiener_Sport-Club_2017.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,
@@ -29730,14 +29730,6 @@
         "klub_logo": "logos/klub_3699.png"
       },
       {
-        "klub_id": "3715",
-        "klubnavn": "FC Horsens",
-        "latitude": 55.8716,
-        "longitude": 9.8562,
-        "is_earliest": false,
-        "klub_logo": "logos/klub_3715.png"
-      },
-      {
         "klub_id": "376",
         "klubnavn": "Viborg FF",
         "latitude": 56.461,
@@ -30766,12 +30758,12 @@
         "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/FC_Copenhagen_logo.svg/330px-FC_Copenhagen_logo.svg.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": "1146",
@@ -31293,7 +31285,7 @@
     "n_goals": "0",
     "image": null,
     "gender": "mand",
-    "klubnavn": "Herfølge BK",
+    "klubnavn": "Herfølge Boldklub",
     "latitude": "55.413705",
     "longitude": "12.135039",
     "klub_logo": "logos/klub_1066.png",
@@ -31303,7 +31295,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": true,
@@ -31703,12 +31695,12 @@
         "klub_logo": "logos/klub_3727.webp"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       }
     ],
     "years_played": [
@@ -32501,12 +32493,12 @@
         "klub_logo": "logos/klub_3700.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": false,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,
@@ -32988,7 +32980,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -33506,7 +33498,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -33697,7 +33689,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -35000,7 +34992,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -35585,7 +35577,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -39508,7 +39500,7 @@
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
-        "klub_logo": "logos/klub_3715.png"
+        "klub_logo": "logos/klub_3715_fc.png"
       },
       {
         "klub_id": null,
@@ -44680,7 +44672,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -46158,7 +46150,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -47690,7 +47682,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -47816,7 +47808,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -50658,7 +50650,7 @@
     "n_goals": "1",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Niklas-pedersen-1344797299.jpg",
     "gender": "mand",
-    "klubnavn": "Herfølge BK",
+    "klubnavn": "Herfølge Boldklub",
     "latitude": "55.413705",
     "longitude": "12.135039",
     "klub_logo": "logos/klub_1066.png",
@@ -50668,7 +50660,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": true,
@@ -50835,7 +50827,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -51459,7 +51451,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -51620,7 +51612,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -54440,7 +54432,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -54480,7 +54472,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -55259,7 +55251,7 @@
       },
       {
         "klub_id": "3715",
-        "klubnavn": "FC Horsens",
+        "klubnavn": "AC Horsens",
         "latitude": 55.8716,
         "longitude": 9.8562,
         "is_earliest": false,
@@ -55566,7 +55558,7 @@
     "allClubs": [
       {
         "klub_id": "1066",
-        "klubnavn": "Herfølge BK",
+        "klubnavn": "Herfølge Boldklub",
         "latitude": 55.4137,
         "longitude": 12.135,
         "is_earliest": false,
@@ -66529,20 +66521,20 @@
     "image": null,
     "gender": "mand",
     "klubnavn": "Herfølge Boldklub",
-    "latitude": "55.45",
-    "longitude": "12.1833",
-    "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png",
+    "latitude": "55.413705",
+    "longitude": "12.135039",
+    "klub_logo": "logos/klub_1066.png",
     "klub_website": "https://www.dbu.dk/resultater/klub/1066/klubinfo",
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1066/klubinfo",
     "region": "Region Sjælland",
     "allClubs": [
       {
-        "klub_id": null,
+        "klub_id": "1066",
         "klubnavn": "Herfølge Boldklub",
-        "latitude": 55.45,
-        "longitude": 12.1833,
+        "latitude": 55.4137,
+        "longitude": 12.135,
         "is_earliest": true,
-        "klub_logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Herf%C3%B8lge_BK.png"
+        "klub_logo": "logos/klub_1066.png"
       },
       {
         "klub_id": null,

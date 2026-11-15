@@ -10,7 +10,7 @@
   <meta property="og:title" content="Stine Larsen – 80 kampe, 22 mål | Landsholdskortet">
   <meta property="og:description" content="Stine Larsen spillede 80 A-landskampe og scorede 22 mål for Danmark. Barndomsklub: Ejby IF 1968. Fødested: Ejby.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/stine-larsen-6940/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/stine-larsen-6940/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Ejby"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg" alt="Stine Larsen" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/20170706%20OEFB%20AUT-DEN%20Stine%20Larsen%20DSC%208168.jpg" alt="Stine Larsen" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>Stine Larsen</h1>
       <div class="hero-meta">Kvinde · Region Syddanmark · Født: <a href="/by/ejby/" style="color:#c0392b">Ejby</a> · 24-01-1996 · Barndomsklub: <a href="/klub/ejby-if-1968/" style="color:#c0392b">Ejby IF 1968</a></div>
@@ -122,7 +122,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Stine Larsen kom til verden den 24. januar 1996 i <a href="/by/ejby/" style="color:#c0392b">Ejby</a>. Hendes første klub var <a href="/klub/ejby-if-1968/" style="color:#c0392b">Ejby IF 1968</a>. I 2015 fik Stine sin A-landsholdsdebut mod New Zealand i Belek, Tyrkiet. Det blev uafgjort 1-1. I alt optrådte Stine i 80 A-landskampe og scorede 22 mål. Det placerer Stine som delt nr. 13 på listen over flest mål i kvindernes landsholdshistorie sammen med <a href="/spiller/lone-smidt-nielsen-4462/" style="color:#c0392b">Lone Smidt Nielsen</a>, med et målsnit på 0,28 pr. kamp (delt nr. 18 historisk sammen med <a href="/spiller/janne-rasmussen-4408/" style="color:#c0392b">Janne Rasmussen</a>).</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Stine Larsen kom til verden den 24. januar 1996 i <a href="/by/ejby/" style="color:#c0392b">Ejby</a>. Hendes første klub var <a href="/klub/ejby-if-1968/" style="color:#c0392b">Ejby IF 1968</a>. I 2015 fik Stine sin A-landsholdsdebut mod New Zealand i Belek, Tyrkiet. Det blev uafgjort 1-1. I alt optrådte Stine i 80 A-landskampe og scorede 22 mål. Statistisk er Stine delt nr. 13 på listen over flest mål i kvindernes landsholdshistorie sammen med <a href="/spiller/lone-smidt-nielsen-4462/" style="color:#c0392b">Lone Smidt Nielsen</a>, og delt nr. 19 i bedste målsnit (0,28 mål pr. kamp) sammen med <a href="/spiller/janne-rasmussen-4408/" style="color:#c0392b">Janne Rasmussen</a>.</p>
 
   <!-- Links -->
   <div class="card">
@@ -136,7 +136,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -147,7 +147,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 2, 8, 16, 32, 37, 42, 49, 59, 69, 73, 73, 76, 80];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 1, 2, 7, 7, 12, 14, 20, 21, 22];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2];
       const RED = '#C8102E';
       let mode = 'kampe';

@@ -121,7 +121,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Maiken Pape kom til verden den 20. februar 1978 i <a href="/by/aarhus/" style="color:#c0392b">Aarhus</a>. Hendes første klub var <a href="/klub/vri/" style="color:#c0392b">VRI</a>. I 2006 fik Maiken sin A-landsholdsdebut mod Schweiz i Bellinzona. En kamp som Danmark tabte 2-3. Maiken Pape har spillet 48 kampe og scoret 23 mål for det danske A-landshold. Det placerer Maiken som nr. 12 på listen over flest mål i kvindernes landsholdshistorie med et målsnit på 0,48 pr. kamp (nr. 4 historisk).</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Maiken Pape kom til verden den 20. februar 1978 i <a href="/by/aarhus/" style="color:#c0392b">Aarhus</a>. Hendes første klub var <a href="/klub/vri/" style="color:#c0392b">VRI</a>. I 2006 fik Maiken sin A-landsholdsdebut mod Schweiz i Bellinzona. En kamp som Danmark vandt 3-2. Maiken Pape har spillet 48 kampe og scoret 23 mål for det danske A-landshold. Dermed er Maiken nr. 12 på listen over flest mål i kvindernes landsholdshistorie og nr. 4 i bedste målsnit (0,48 mål pr. kamp).</p>
 
   <!-- Links -->
   <div class="card">
@@ -135,7 +135,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -146,7 +146,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 23, 32, 41, 48];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 10, 15, 22, 23];
       const KURVE_SL = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 2];
       const RED = '#C8102E';
       let mode = 'kampe';

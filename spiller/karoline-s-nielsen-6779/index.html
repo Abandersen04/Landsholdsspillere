@@ -10,7 +10,7 @@
   <meta property="og:title" content="Karoline S. Nielsen – 24 kampe, 5 mål | Landsholdskortet">
   <meta property="og:description" content="Karoline S. Nielsen spillede 24 A-landskampe og scorede 5 mål for Danmark. Barndomsklub: B1913. Fødested: Odense.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/karoline-s-nielsen-6779/">
-  <meta property="og:image" content="http://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg">
+  <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/karoline-s-nielsen-6779/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
@@ -28,7 +28,7 @@
     "@type": "Place",
     "name": "Odense"
   },
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg"
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg"
 }
   </script>
   <script type="application/ld+json">
@@ -106,7 +106,7 @@
 
   <!-- Hero -->
   <div class="hero">
-    <img src="http://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg" alt="Karoline S. Nielsen" class="player-img" onerror="this.style.display='none'">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg" alt="Karoline S. Nielsen" class="player-img" onerror="this.style.display='none'">
     <div class="hero-info">
       <h1>Karoline S. Nielsen</h1>
       <div class="hero-meta">Kvinde · Region Syddanmark · Født: <a href="/by/odense/" style="color:#c0392b">Odense</a> · 12-05-1994 · Barndomsklub: <a href="/klub/b1913/" style="color:#c0392b">B1913</a></div>
@@ -122,7 +122,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Karoline S. Nielsen er født den 12. maj 1994 i <a href="/by/odense/" style="color:#c0392b">Odense</a>. Karrieren begyndte i <a href="/klub/b1913/" style="color:#c0392b">B1913</a>, inden Karoline fandt vej til landsholdet. Hun debuterede for A-landsholdet i 2012 i en Int. tour. City of São Paulo mod Mexico i São Paulo, Brasilien. Danmark sejrede 5-0. I alt optrådte Karoline i 24 A-landskampe og scorede 5 mål.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Karoline S. Nielsen er født den 12. maj 1994 i <a href="/by/odense/" style="color:#c0392b">Odense</a>. Karrieren begyndte i <a href="/klub/b1913/" style="color:#c0392b">B1913</a>, inden Karoline fandt vej til landsholdet. Hun debuterede for A-landsholdet i 2012 i en Int. tour. City of São Paulo mod Brasilien i São Paulo. Kampen endte med et dansk nederlag på 1-2. I alt optrådte Karoline i 24 A-landskampe og scorede 5 mål.</p>
 
   <!-- Links -->
   <div class="card">
@@ -136,7 +136,7 @@
     <h2>Karrierekurve</h2>
     <div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap">
       <button class="kk-btn active" onclick="kkMode('kampe',this)">Kampe</button>
-      
+      <button class="kk-btn" onclick="kkMode('maal',this)">Mål</button>
       <button class="kk-btn" onclick="kkMode('slutrunder',this)">EM/VM-slutrunder</button>
     </div>
     <canvas id="kk-canvas" style="width:100%;border-radius:6px;cursor:default"></canvas>
@@ -147,7 +147,7 @@
     <script>
     (function(){
       const KURVE    = [0, 0, 0, 3, 14, 17, 17, 18, 22, 24];
-      const KURVE_M  = [0];
+      const KURVE_M  = [0, 0, 0, 0, 3, 5];
       const KURVE_SL = [0, 0, 0, 0, 1];
       const RED = '#C8102E';
       let mode = 'kampe';
