@@ -305845,7 +305845,7 @@
  {
   "id": "10130",
   "date": "14-11-2026",
-  "score": "",
+  "score": "4 - 1",
   "opponent": "Portugal",
   "opponent_id": "271",
   "venue": "Braga Municipal",
@@ -305857,7 +305857,7 @@
   "date_sort": "2026-11-14-10130",
   "detaljer": {
    "id": "10130",
-   "titel": "Portugal - Danmark",
+   "titel": "Portugal - Danmark 1 - 4",
    "info": {
     "Landskampnr": "930",
     "Kamp": "A-Landshold (Herrer) - UEFA Nations League",
@@ -305883,6 +305883,7 @@
       "id": "271"
      }
     ],
+    "Tilskuere": "24879",
     "Afgørelse": "Ordinær spilletid",
     "Træner": [
      {
@@ -305897,18 +305898,288 @@
      }
     ]
    },
-   "maal": [],
-   "kort": [],
-   "udskiftninger": [],
-   "dommere": [],
-   "startopstilling": {},
-   "ikke_benyttet": {}
+   "maal": [
+    {
+     "minut": "43'",
+     "stilling": "1 - 0",
+     "spiller": "Pierre Emile Højbjerg",
+     "spiller_id": "6881",
+     "bemaerkning": "Straffespark",
+     "selvmaal": false
+    },
+    {
+     "minut": "50'",
+     "stilling": "2 - 0",
+     "spiller": "Rasmus Højlund",
+     "spiller_id": "8012",
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "57'",
+     "stilling": "3 - 0",
+     "spiller": "Rasmus Højlund",
+     "spiller_id": "8012",
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "75'",
+     "stilling": "4 - 0",
+     "spiller": "Joachim Andersen",
+     "spiller_id": "7054",
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "93'",
+     "stilling": "4 - 1",
+     "spiller": "Bernardo SIlva",
+     "spiller_id": null,
+     "bemaerkning": "",
+     "selvmaal": false
+    }
+   ],
+   "kort": [
+    {
+     "type": "Advarsel",
+     "minut": "47'",
+     "spiller": "Ruben Dias",
+     "spiller_id": null,
+     "bemaerkning": ""
+    },
+    {
+     "type": "Advarsel",
+     "minut": "87'",
+     "spiller": "Joao Palhinha",
+     "spiller_id": null,
+     "bemaerkning": ""
+    }
+   ],
+   "udskiftninger": [
+    {
+     "minut": "66'",
+     "ind": "Jensen Mathias",
+     "ind_id": "7377",
+     "ud": "Damsgaard Mikkel",
+     "ud_id": "7913"
+    },
+    {
+     "minut": "66'",
+     "ind": "Olsen Andreas Skov",
+     "ind_id": "7674",
+     "ud": "Isaksen Gustav",
+     "ud_id": "7762"
+    },
+    {
+     "minut": "73'",
+     "ind": "Froholdt Victor",
+     "ind_id": "8408",
+     "ud": "Daramy Mohamed",
+     "ud_id": "8266"
+    },
+    {
+     "minut": "73'",
+     "ind": "Osula William Idamudia Daugaard",
+     "ind_id": "8015",
+     "ud": "Højlund Rasmus",
+     "ud_id": "8012"
+    },
+    {
+     "minut": "82'",
+     "ind": "Nelsson Victor",
+     "ind_id": "7679",
+     "ud": "Andersen Joachim",
+     "ud_id": "7054"
+    }
+   ],
+   "dommere": [
+    {
+     "navn": "Obrenovič Rade",
+     "id": "10392",
+     "nation": "Slovenien",
+     "rolle": "Dommer"
+    },
+    {
+     "navn": "Praprotnik Jure",
+     "id": "6936",
+     "nation": "Slovenien",
+     "rolle": "1. linjedommer"
+    },
+    {
+     "navn": "Kordez Grega",
+     "id": "10014",
+     "nation": "Slovenien",
+     "rolle": "2. linjedommer"
+    },
+    {
+     "navn": "Šmajc David",
+     "id": "10990",
+     "nation": "Slovenien",
+     "rolle": "4. dommer"
+    }
+   ],
+   "startopstilling": {
+    "Danmark": [
+     {
+      "name": "Hermansen Mads",
+      "id": "7575",
+      "captain": false
+     },
+     {
+      "name": "Andersen Joachim",
+      "id": "7054",
+      "captain": false
+     },
+     {
+      "name": "Provstgaard Nielsen Oliver",
+      "id": "8065",
+      "captain": false
+     },
+     {
+      "name": "Mæhle Joakim",
+      "id": "7806",
+      "captain": false
+     },
+     {
+      "name": "Bah Alexander",
+      "id": "7784",
+      "captain": false
+     },
+     {
+      "name": "Damsgaard Mikkel",
+      "id": "7913",
+      "captain": false
+     },
+     {
+      "name": "Hjulmand Morten",
+      "id": "7801",
+      "captain": false
+     },
+     {
+      "name": "Højbjerg Pierre Emile",
+      "id": "6881",
+      "captain": true
+     },
+     {
+      "name": "Isaksen Gustav",
+      "id": "7762",
+      "captain": false
+     },
+     {
+      "name": "Højlund Rasmus",
+      "id": "8012",
+      "captain": false
+     },
+     {
+      "name": "Daramy Mohamed",
+      "id": "8266",
+      "captain": false
+     }
+    ],
+    "Portugal": [
+     {
+      "name": "Diogo Costa",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Diogo Dalot",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Ruben Dias",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Bruno Fernandes C",
+      "id": null,
+      "captain": true
+     },
+     {
+      "name": "Goncalo Ramos",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Joao Felix",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Renato Veiga",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Pedro Neto",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Alberto Costa",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Ruben Neves",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Vitinha",
+      "id": null,
+      "captain": false
+     }
+    ]
+   },
+   "ikke_benyttet": {
+    "?": [
+     {
+      "name": "Kristoffer Jungdal Andreas",
+      "id": "7960",
+      "captain": false
+     },
+     {
+      "name": "Jørgensen Filip",
+      "id": "8364",
+      "captain": false
+     },
+     {
+      "name": "Nicolaisen Rasmus",
+      "id": "7173",
+      "captain": false
+     },
+     {
+      "name": "Kristensen Rasmus Nissen",
+      "id": "7193",
+      "captain": false
+     },
+     {
+      "name": "Jensen Victor Bak",
+      "id": "8144",
+      "captain": false
+     },
+     {
+      "name": "Lindstrøm Jesper",
+      "id": "8021",
+      "captain": false
+     },
+     {
+      "name": "Bidstrup Mads",
+      "id": "7756",
+      "captain": false
+     }
+    ]
+   }
   }
  },
  {
   "id": "10131",
   "date": "17-11-2026",
-  "score": "",
+  "score": "2 - 3",
   "opponent": "Norge",
   "opponent_id": "240",
   "venue": "Parken",
@@ -305920,7 +306191,7 @@
   "date_sort": "2026-11-17-10131",
   "detaljer": {
    "id": "10131",
-   "titel": "Danmark - Norge",
+   "titel": "Danmark - Norge 2 - 3",
    "info": {
     "Landskampnr": "931",
     "Kamp": "A-Landshold (Herrer) - UEFA Nations League",
@@ -305946,6 +306217,7 @@
       "id": "240"
      }
     ],
+    "Tilskuere": "36047",
     "Afgørelse": "Ordinær spilletid",
     "Træner": [
      {
@@ -305960,12 +306232,288 @@
      }
     ]
    },
-   "maal": [],
-   "kort": [],
-   "udskiftninger": [],
-   "dommere": [],
-   "startopstilling": {},
-   "ikke_benyttet": {}
+   "maal": [
+    {
+     "minut": "11'",
+     "stilling": "1 - 0",
+     "spiller": "Rasmus Højlund",
+     "spiller_id": "8012",
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "14'",
+     "stilling": "2 - 0",
+     "spiller": "Pierre Emile Højbjerg",
+     "spiller_id": "6881",
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "37'",
+     "stilling": "2 - 1",
+     "spiller": "Erling Braut Haaland",
+     "spiller_id": null,
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "83'",
+     "stilling": "2 - 2",
+     "spiller": "Martin Ødegaard",
+     "spiller_id": null,
+     "bemaerkning": "",
+     "selvmaal": false
+    },
+    {
+     "minut": "95'",
+     "stilling": "2 - 3",
+     "spiller": "Erling Braut Haaland",
+     "spiller_id": null,
+     "bemaerkning": "Straffespark",
+     "selvmaal": false
+    }
+   ],
+   "kort": [
+    {
+     "type": "Advarsel",
+     "minut": "45'",
+     "spiller": "Leo Østigård",
+     "spiller_id": null,
+     "bemaerkning": ""
+    },
+    {
+     "type": "Advarsel",
+     "minut": "46'",
+     "spiller": "Rasmus Nissen Kristensen",
+     "spiller_id": "7193",
+     "bemaerkning": ""
+    },
+    {
+     "type": "Advarsel",
+     "minut": "79'",
+     "spiller": "Julian Ryerson",
+     "spiller_id": null,
+     "bemaerkning": ""
+    },
+    {
+     "type": "Advarsel",
+     "minut": "97'",
+     "spiller": "Erling Braut Haaland",
+     "spiller_id": null,
+     "bemaerkning": ""
+    }
+   ],
+   "udskiftninger": [
+    {
+     "minut": "62'",
+     "ind": "Froholdt Victor",
+     "ind_id": "8408",
+     "ud": "Damsgaard Mikkel",
+     "ud_id": "7913"
+    },
+    {
+     "minut": "75'",
+     "ind": "Bah Alexander",
+     "ind_id": "7784",
+     "ud": "Kristensen Rasmus Nissen",
+     "ud_id": "7193"
+    },
+    {
+     "minut": "75'",
+     "ind": "Osula William Idamudia Daugaard",
+     "ind_id": "8015",
+     "ud": "Højlund Rasmus",
+     "ud_id": "8012"
+    },
+    {
+     "minut": "85'",
+     "ind": "Jensen Mathias",
+     "ind_id": "7377",
+     "ud": "Daramy Mohamed",
+     "ud_id": "8266"
+    }
+   ],
+   "dommere": [
+    {
+     "navn": "Meler Umut",
+     "id": "10942",
+     "nation": "Tyrkiet",
+     "rolle": "Dommer"
+    },
+    {
+     "navn": "Çaglar Uyarcan Ibrahim",
+     "id": "10297",
+     "nation": "Tyrkiet",
+     "rolle": "1. linjedommer"
+    },
+    {
+     "navn": "Özkara Abdullah",
+     "id": "10305",
+     "nation": "Tyrkiet",
+     "rolle": "2. linjedommer"
+    }
+   ],
+   "startopstilling": {
+    "Danmark": [
+     {
+      "name": "Hermansen Mads",
+      "id": "7575",
+      "captain": false
+     },
+     {
+      "name": "Andersen Joachim",
+      "id": "7054",
+      "captain": false
+     },
+     {
+      "name": "Provstgaard Nielsen Oliver",
+      "id": "8065",
+      "captain": false
+     },
+     {
+      "name": "Mæhle Joakim",
+      "id": "7806",
+      "captain": false
+     },
+     {
+      "name": "Kristensen Rasmus Nissen",
+      "id": "7193",
+      "captain": false
+     },
+     {
+      "name": "Damsgaard Mikkel",
+      "id": "7913",
+      "captain": false
+     },
+     {
+      "name": "Hjulmand Morten",
+      "id": "7801",
+      "captain": false
+     },
+     {
+      "name": "Højbjerg Pierre Emile",
+      "id": "6881",
+      "captain": true
+     },
+     {
+      "name": "Isaksen Gustav",
+      "id": "7762",
+      "captain": false
+     },
+     {
+      "name": "Højlund Rasmus",
+      "id": "8012",
+      "captain": false
+     },
+     {
+      "name": "Daramy Mohamed",
+      "id": "8266",
+      "captain": false
+     }
+    ],
+    "Norge": [
+     {
+      "name": "Ørjan Nyland",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Kristoffer Ajer",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Leo Østigård",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Patrick Berg",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Alexander Sørloth",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Sander Berge",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Erling Braut Haaland",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Martin Ødegaard C",
+      "id": null,
+      "captain": true
+     },
+     {
+      "name": "Julian Ryerson",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Torbjørn Heggem",
+      "id": null,
+      "captain": false
+     },
+     {
+      "name": "Antonio Nusa",
+      "id": null,
+      "captain": false
+     }
+    ]
+   },
+   "ikke_benyttet": {
+    "?": [
+     {
+      "name": "Kristoffer Jungdal Andreas",
+      "id": "7960",
+      "captain": false
+     },
+     {
+      "name": "Hansen Andreas",
+      "id": "6879",
+      "captain": false
+     },
+     {
+      "name": "Nicolaisen Rasmus",
+      "id": "7173",
+      "captain": false
+     },
+     {
+      "name": "Nelsson Victor",
+      "id": "7679",
+      "captain": false
+     },
+     {
+      "name": "Jensen Victor Bak",
+      "id": "8144",
+      "captain": false
+     },
+     {
+      "name": "Lindstrøm Jesper",
+      "id": "8021",
+      "captain": false
+     },
+     {
+      "name": "Grønbæk Albert",
+      "id": "8072",
+      "captain": false
+     },
+     {
+      "name": "Olsen Andreas Skov",
+      "id": "7674",
+      "captain": false
+     }
+    ]
+   }
   }
  },
  {
