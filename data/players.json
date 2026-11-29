@@ -40057,6 +40057,14 @@
         "longitude": 10.3363,
         "is_earliest": false,
         "klub_logo": "https://file.dbu.dk/images/club/708/Ørsted_IF.png"
+      },
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_47.png"
       }
     ],
     "years_played": [
@@ -42112,6 +42120,14 @@
         "longitude": 12.4615,
         "is_earliest": true,
         "klub_logo": "logos/klub_1578.png"
+      },
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_47.png"
       }
     ],
     "years_played": [
@@ -42532,6 +42548,14 @@
         "longitude": 9.952,
         "is_earliest": true,
         "klub_logo": "logos/klub_3.png"
+      },
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_47.png"
       }
     ],
     "years_played": [
@@ -42576,27 +42600,47 @@
     "playerLabel": "Mette Munk Nielsen",
     "wikipediaURL_da": null,
     "wikipediaURL_en": null,
-    "birthPlaceLabel": null,
-    "lat": null,
-    "lon": null,
+    "birthPlaceLabel": "Aalborg",
+    "lat": "57.048737",
+    "lon": "9.917782",
     "dbuID": "4483",
     "birthday_dbu": "24-01-1965",
     "n_matches": "13",
     "n_goals": "0",
     "image": null,
     "gender": "kvinde",
-    "klubnavn": null,
-    "latitude": null,
-    "longitude": null,
-    "klub_logo": null,
-    "klub_website": null,
-    "klub_dbu_url": null,
-    "region": null,
+    "klubnavn": "St. Restrup IF",
+    "latitude": "57.0073",
+    "longitude": "9.8106",
+    "klub_logo": "logos/klub_126.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/126/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/126/klubinfo",
+    "region": "Region Nordjylland",
     "years_played": [
       1983,
       1984,
       1985,
       1986
+    ],
+    "allClubs": [
+      {
+        "klub_id": "126",
+        "klubnavn": "St. Restrup IF",
+        "latitude": 57.0073,
+        "longitude": 9.8106,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_126.png"
+      }
+    ],
+    "klub_id": "126",
+    "_manual_fields": [
+      "birthPlaceLabel",
+      "lat",
+      "lon",
+      "klubnavn",
+      "latitude",
+      "longitude",
+      "allClubs"
     ]
   },
   {
@@ -48893,6 +48937,14 @@
         "longitude": 13.66,
         "is_earliest": false,
         "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f0/Vittsjo_GIK_logo.svg/330px-Vittsjo_GIK_logo.svg.png"
+      },
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_47.png"
       }
     ],
     "years_played": [
@@ -66511,9 +66563,9 @@
     "playerLabel": "Thomas Jørgensen",
     "wikipediaURL_da": "https://da.wikipedia.org/wiki/Thomas_Jørgensen",
     "wikipediaURL_en": "https://en.wikipedia.org/wiki/Thomas_Jørgensen_(footballer)",
-    "birthPlaceLabel": null,
-    "lat": null,
-    "lon": null,
+    "birthPlaceLabel": "Køge",
+    "lat": "55.457566",
+    "lon": "12.179853",
     "dbuID": "8449",
     "birthday_dbu": "30-09-2005",
     "n_matches": "1",
@@ -66571,6 +66623,11 @@
     ],
     "years_played": [
       2026
+    ],
+    "_manual_fields": [
+      "birthPlaceLabel",
+      "lat",
+      "lon"
     ]
   }
 ]
