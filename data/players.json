@@ -42499,25 +42499,53 @@
     "playerLabel": "Mette Odgaard",
     "wikipediaURL_da": null,
     "wikipediaURL_en": null,
-    "birthPlaceLabel": null,
-    "lat": null,
-    "lon": null,
+    "birthPlaceLabel": "Morsø",
+    "lat": "56.802184",
+    "lon": "8.714502",
     "dbuID": "4480",
     "birthday_dbu": "16-05-1962",
     "n_matches": "10",
     "n_goals": "2",
     "image": null,
     "gender": "kvinde",
-    "klubnavn": null,
-    "latitude": null,
-    "longitude": null,
-    "klub_logo": null,
-    "klub_website": null,
-    "klub_dbu_url": null,
-    "region": null,
+    "klubnavn": "Sydmors IF",
+    "latitude": "56.71958",
+    "longitude": "8.698929",
+    "klub_logo": "https://file.dbu.dk/images/club/346/Sydmors_IF.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/346/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/346/klubinfo",
+    "region": "Region Midtjylland",
     "years_played": [
       1985,
       1986
+    ],
+    "klub_id": "346",
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.2267,
+        "longitude": 10.2982,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_533.png"
+      },
+      {
+        "klub_id": "346",
+        "klubnavn": "Sydmors IF",
+        "latitude": 56.71958,
+        "longitude": 8.698929,
+        "is_earliest": false,
+        "klub_logo": "https://file.dbu.dk/images/club/346/Sydmors_IF.png"
+      }
+    ],
+    "_manual_fields": [
+      "birthPlaceLabel",
+      "lat",
+      "lon",
+      "klubnavn",
+      "latitude",
+      "longitude",
+      "allClubs"
     ]
   },
   {
