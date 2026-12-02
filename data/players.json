@@ -57265,7 +57265,7 @@
     ]
   },
   {
-    "playerLabel": "Stine Larsen",
+    "playerLabel": "Stine Sandbech",
     "wikipediaURL_da": "https://da.wikipedia.org/wiki/Stine_Sandbech",
     "wikipediaURL_en": "https://en.wikipedia.org/wiki/Stine_Sandbech",
     "birthPlaceLabel": "Ejby",
@@ -57338,6 +57338,9 @@
       2023,
       2025,
       2026
+    ],
+    "_manual_fields": [
+      "playerLabel"
     ]
   },
   {
