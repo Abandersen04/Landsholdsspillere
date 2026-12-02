@@ -41901,27 +41901,54 @@
     "playerLabel": "Mette Bach Kjær",
     "wikipediaURL_da": null,
     "wikipediaURL_en": null,
-    "birthPlaceLabel": "Hjørring",
-    "lat": "57.464077",
-    "lon": "10.005278",
+    "birthPlaceLabel": "Stenum",
+    "lat": "57.318902",
+    "lon": "9.8656",
     "dbuID": "4463",
     "birthday_dbu": "21-05-1966",
     "n_matches": "8",
     "n_goals": "0",
     "image": null,
     "gender": "kvinde",
-    "klubnavn": "Fortuna Hjørring",
-    "latitude": 57.4641,
-    "longitude": 10.0053,
-    "klub_logo": "logos/klub_47.png",
-    "klub_website": "http://www.fortunahjorring.dk/",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/47/klubinfo",
-    "region": "Region Nordjylland",
+    "klubnavn": "Tolstrup-Stenum Idrætsklub",
+    "latitude": "57.318902",
+    "longitude": "9.8656",
+    "klub_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeNWTvIRmKvSii79vKj3ddG_l9A0lAScySQnYHlh85Hw&s=10",
+    "klub_website": "https://www.dbu.dk/resultater/klub/11/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/11/klubinfo",
+    "region": null,
     "years_played": [
       1987,
       1988
     ],
-    "klub_id": "47"
+    "klub_id": "11",
+    "allClubs": [
+      {
+        "klub_id": "11",
+        "klubnavn": "Tolstrup-Stenum Idrætsklub",
+        "latitude": 57.318902,
+        "longitude": 9.8656,
+        "is_earliest": false,
+        "klub_logo": null
+      },
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_47.png"
+      }
+    ],
+    "_manual_fields": [
+      "birthPlaceLabel",
+      "lat",
+      "lon",
+      "allClubs",
+      "klubnavn",
+      "latitude",
+      "longitude"
+    ]
   },
   {
     "playerLabel": "Jette Jensen",
