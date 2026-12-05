@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,10 +113,10 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="kvinde"><td><a href="/spiller/mette-jokumsen-4368/" style="color:#C8102E;font-weight:500">Mette Jokumsen</a></td><td style="text-align:center">K</td><td style="text-align:center">44</td><td style="text-align:center">10</td><td>11. februar 1977</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/lene-madsen-4430/" style="color:#C8102E;font-weight:500">Lene Madsen</a></td><td style="text-align:center">K</td><td style="text-align:center">32</td><td style="text-align:center">10</td><td>11. marts 1973</td><td><a href="/by/hjoerring/" style="color:#C8102E">Hjørring</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sine-hovesen-5296/" style="color:#C8102E;font-weight:500">Sine Hovesen</a></td><td style="text-align:center">K</td><td style="text-align:center">12</td><td style="text-align:center">1</td><td>19. august 1987</td><td><a href="/by/aulum/" style="color:#C8102E">Aulum</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/mia-bak-pedersen-4992/" style="color:#C8102E;font-weight:500">Mia Bak Pedersen</a></td><td style="text-align:center">K</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>8. oktober 1980</td><td><a href="/by/oester-joelby/" style="color:#C8102E">Øster Jølby</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/mette-jokumsen-4368/" style="color:#C8102E;font-weight:500">Mette Jokumsen</a></td><td style="text-align:center">–</td><td style="text-align:center">44</td><td style="text-align:center">10</td><td>11. februar 1977</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="kvinde" data-barndom="1"><td><a href="/spiller/lene-madsen-4430/" style="color:#C8102E;font-weight:500">Lene Madsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">32</td><td style="text-align:center">10</td><td>11. marts 1973</td><td><a href="/by/hjoerring/" style="color:#C8102E">Hjørring</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sine-hovesen-5296/" style="color:#C8102E;font-weight:500">Sine Hovesen</a></td><td style="text-align:center">–</td><td style="text-align:center">12</td><td style="text-align:center">1</td><td>19. august 1987</td><td><a href="/by/aulum/" style="color:#C8102E">Aulum</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/mia-bak-pedersen-4992/" style="color:#C8102E;font-weight:500">Mia Bak Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>8. oktober 1980</td><td><a href="/by/oester-joelby/" style="color:#C8102E">Øster Jølby</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -130,12 +131,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -148,8 +158,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

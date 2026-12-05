@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,16 +115,16 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/brian-laudrup-1235/" style="color:#C8102E;font-weight:500">Brian Laudrup</a></td><td style="text-align:center">M</td><td style="text-align:center">82</td><td style="text-align:center">21</td><td>22. februar 1969</td><td><a href="/by/wien/" style="color:#C8102E">Wien</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/andreas-skov-olsen-7674/" style="color:#C8102E;font-weight:500">Andreas Skov Olsen</a></td><td style="text-align:center">M</td><td style="text-align:center">42</td><td style="text-align:center">8</td><td>29. december 1999</td><td><a href="/by/hilleroed/" style="color:#C8102E">Hillerød</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/jan-bartram-4034/" style="color:#C8102E;font-weight:500">Jan Bartram</a></td><td style="text-align:center">M</td><td style="text-align:center">32</td><td style="text-align:center">5</td><td>6. marts 1962</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/joern-soerensen-3022/" style="color:#C8102E;font-weight:500">Jørn Sørensen</a></td><td style="text-align:center">M</td><td style="text-align:center">31</td><td style="text-align:center">6</td><td>17. oktober 1936</td><td><a href="/by/taars/" style="color:#C8102E">Tårs</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/peter-loevenkrands-4244/" style="color:#C8102E;font-weight:500">Peter Løvenkrands</a></td><td style="text-align:center">M</td><td style="text-align:center">22</td><td style="text-align:center">1</td><td>29. januar 1980</td><td><a href="/by/hoersholm/" style="color:#C8102E">Hørsholm</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/kai-johansen-3113/" style="color:#C8102E;font-weight:500">Kai Johansen</a></td><td style="text-align:center">M</td><td style="text-align:center">20</td><td style="text-align:center">–</td><td>23. juli 1940</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/erik-lykke-soerensen-3141/" style="color:#C8102E;font-weight:500">Erik Lykke Sørensen</a></td><td style="text-align:center">M</td><td style="text-align:center">15</td><td style="text-align:center">–</td><td>22. januar 1940</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/jesper-christiansen-4206/" style="color:#C8102E;font-weight:500">Jesper Christiansen</a></td><td style="text-align:center">M</td><td style="text-align:center">11</td><td style="text-align:center">–</td><td>24. april 1978</td><td><a href="/by/roskilde/" style="color:#C8102E">Roskilde</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carl-skoma-r-hansen-2435/" style="color:#C8102E;font-weight:500">Carl "Skoma'r" Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">7</td><td style="text-align:center">3</td><td>7. maj 1898</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/erik-bo-andersen-975/" style="color:#C8102E;font-weight:500">Erik Bo Andersen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>14. november 1970</td><td><a href="/by/dronningborg/" style="color:#C8102E">Dronningborg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/brian-laudrup-1235/" style="color:#C8102E;font-weight:500">Brian Laudrup</a></td><td style="text-align:center">–</td><td style="text-align:center">82</td><td style="text-align:center">21</td><td>22. februar 1969</td><td><a href="/by/wien/" style="color:#C8102E">Wien</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/andreas-skov-olsen-7674/" style="color:#C8102E;font-weight:500">Andreas Skov Olsen</a></td><td style="text-align:center">–</td><td style="text-align:center">42</td><td style="text-align:center">8</td><td>29. december 1999</td><td><a href="/by/hilleroed/" style="color:#C8102E">Hillerød</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/jan-bartram-4034/" style="color:#C8102E;font-weight:500">Jan Bartram</a></td><td style="text-align:center">–</td><td style="text-align:center">32</td><td style="text-align:center">5</td><td>6. marts 1962</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/joern-soerensen-3022/" style="color:#C8102E;font-weight:500">Jørn Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">31</td><td style="text-align:center">6</td><td>17. oktober 1936</td><td><a href="/by/taars/" style="color:#C8102E">Tårs</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/peter-loevenkrands-4244/" style="color:#C8102E;font-weight:500">Peter Løvenkrands</a></td><td style="text-align:center">–</td><td style="text-align:center">22</td><td style="text-align:center">1</td><td>29. januar 1980</td><td><a href="/by/hoersholm/" style="color:#C8102E">Hørsholm</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/kai-johansen-3113/" style="color:#C8102E;font-weight:500">Kai Johansen</a></td><td style="text-align:center">–</td><td style="text-align:center">20</td><td style="text-align:center">–</td><td>23. juli 1940</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/erik-lykke-soerensen-3141/" style="color:#C8102E;font-weight:500">Erik Lykke Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">15</td><td style="text-align:center">–</td><td>22. januar 1940</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/jesper-christiansen-4206/" style="color:#C8102E;font-weight:500">Jesper Christiansen</a></td><td style="text-align:center">–</td><td style="text-align:center">11</td><td style="text-align:center">–</td><td>24. april 1978</td><td><a href="/by/roskilde/" style="color:#C8102E">Roskilde</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carl-skoma-r-hansen-2435/" style="color:#C8102E;font-weight:500">Carl "Skoma'r" Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">7</td><td style="text-align:center">3</td><td>7. maj 1898</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/erik-bo-andersen-975/" style="color:#C8102E;font-weight:500">Erik Bo Andersen</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>14. november 1970</td><td><a href="/by/dronningborg/" style="color:#C8102E">Dronningborg</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -138,12 +139,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -156,8 +166,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

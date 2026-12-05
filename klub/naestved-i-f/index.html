@@ -80,7 +80,7 @@
   </div>
 
   <div class="card" style="margin-top:20px;font-size:15px;line-height:1.7;color:#333">
-  <p>Næstved I.F. er placeret som nr. 71 ud af 336 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Næstved I.F. er <a href="/spiller/lotte-bagge-4435/" style="color:#C8102E">Lotte Bagge</a> (63 kampe), <a href="/spiller/claus-jensen-4193/" style="color:#C8102E">Claus Jensen</a> (47 kampe), <a href="/spiller/mark-strudal-2346/" style="color:#C8102E">Mark Strudal</a> (9 kampe), <a href="/spiller/anders-moeller-christensen-5908/" style="color:#C8102E">Anders Møller Christensen</a> (6 kampe) og <a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E">Simon Makienok Christoffersen</a> (6 kampe).</p>
+  <p>Næstved I.F. er placeret som nr. 71 ud af 337 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Næstved I.F. er <a href="/spiller/lotte-bagge-4435/" style="color:#C8102E">Lotte Bagge</a> (63 kampe), <a href="/spiller/claus-jensen-4193/" style="color:#C8102E">Claus Jensen</a> (47 kampe), <a href="/spiller/mark-strudal-2346/" style="color:#C8102E">Mark Strudal</a> (9 kampe), <a href="/spiller/anders-moeller-christensen-5908/" style="color:#C8102E">Anders Møller Christensen</a> (6 kampe) og <a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E">Simon Makienok Christoffersen</a> (6 kampe).</p>
 </div>
 
   <div id="klub-map" style="height:260px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.1)"></div>
@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,16 +115,16 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="kvinde"><td><a href="/spiller/lotte-bagge-4435/" style="color:#C8102E;font-weight:500">Lotte Bagge</a></td><td style="text-align:center">K</td><td style="text-align:center">63</td><td style="text-align:center">6</td><td>21. maj 1968</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/claus-jensen-4193/" style="color:#C8102E;font-weight:500">Claus Jensen</a></td><td style="text-align:center">M</td><td style="text-align:center">47</td><td style="text-align:center">8</td><td>29. april 1977</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/mark-strudal-2346/" style="color:#C8102E;font-weight:500">Mark Strudal</a></td><td style="text-align:center">M</td><td style="text-align:center">9</td><td style="text-align:center">3</td><td>29. april 1968</td><td><a href="/by/glostrup/" style="color:#C8102E">Glostrup</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/anders-moeller-christensen-5908/" style="color:#C8102E;font-weight:500">Anders Møller Christensen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>26. juli 1977</td><td><a href="/by/faxe/" style="color:#C8102E">Faxe</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E;font-weight:500">Simon Makienok Christoffersen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>21. november 1990</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/bent-dideriksen-2995/" style="color:#C8102E;font-weight:500">Bent Dideriksen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>16. juli 1931</td><td><a href="/by/vestenskov/" style="color:#C8102E">Vestenskov</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/michael-birkedal-3887/" style="color:#C8102E;font-weight:500">Michael Birkedal</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>18. november 1959</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/benny-nielsen-4016/" style="color:#C8102E;font-weight:500">Benny Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>7. marts 1951</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/frank-loendal-4025/" style="color:#C8102E;font-weight:500">Frank Løndal</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>23. marts 1962</td><td><a href="/by/koege/" style="color:#C8102E">Køge</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/kim-brodersen-4061/" style="color:#C8102E;font-weight:500">Kim Brodersen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>3. februar 1963</td><td><a href="/by/aabenraa/" style="color:#C8102E">Aabenraa</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/lotte-bagge-4435/" style="color:#C8102E;font-weight:500">Lotte Bagge</a></td><td style="text-align:center">–</td><td style="text-align:center">63</td><td style="text-align:center">6</td><td>21. maj 1968</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/claus-jensen-4193/" style="color:#C8102E;font-weight:500">Claus Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">47</td><td style="text-align:center">8</td><td>29. april 1977</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/mark-strudal-2346/" style="color:#C8102E;font-weight:500">Mark Strudal</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">3</td><td>29. april 1968</td><td><a href="/by/glostrup/" style="color:#C8102E">Glostrup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/anders-moeller-christensen-5908/" style="color:#C8102E;font-weight:500">Anders Møller Christensen</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>26. juli 1977</td><td><a href="/by/faxe/" style="color:#C8102E">Faxe</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E;font-weight:500">Simon Makienok Christoffersen</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>21. november 1990</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/bent-dideriksen-2995/" style="color:#C8102E;font-weight:500">Bent Dideriksen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>16. juli 1931</td><td><a href="/by/vestenskov/" style="color:#C8102E">Vestenskov</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/michael-birkedal-3887/" style="color:#C8102E;font-weight:500">Michael Birkedal</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>18. november 1959</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/benny-nielsen-4016/" style="color:#C8102E;font-weight:500">Benny Nielsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>7. marts 1951</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/frank-loendal-4025/" style="color:#C8102E;font-weight:500">Frank Løndal</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>23. marts 1962</td><td><a href="/by/koege/" style="color:#C8102E">Køge</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/kim-brodersen-4061/" style="color:#C8102E;font-weight:500">Kim Brodersen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>3. februar 1963</td><td><a href="/by/aabenraa/" style="color:#C8102E">Aabenraa</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -138,12 +139,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -156,8 +166,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,18 +115,18 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/michael-laudrup-1238/" style="color:#C8102E;font-weight:500">Michael Laudrup</a></td><td style="text-align:center">M</td><td style="text-align:center">104</td><td style="text-align:center">37</td><td>15. juni 1964</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/christian-poulsen-4220/" style="color:#C8102E;font-weight:500">Christian Poulsen</a></td><td style="text-align:center">M</td><td style="text-align:center">92</td><td style="text-align:center">6</td><td>28. februar 1980</td><td><a href="/by/asnaes/" style="color:#C8102E">Asnæs</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sofie-junge-pedersen-5979/" style="color:#C8102E;font-weight:500">Sofie Junge Pedersen</a></td><td style="text-align:center">K</td><td style="text-align:center">89</td><td style="text-align:center">7</td><td>24. april 1992</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/nicklas-bendtner-5111/" style="color:#C8102E;font-weight:500">Nicklas Bendtner</a></td><td style="text-align:center">M</td><td style="text-align:center">81</td><td style="text-align:center">30</td><td>16. januar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/amalie-vangsgaard-6941/" style="color:#C8102E;font-weight:500">Amalie Vangsgaard</a></td><td style="text-align:center">K</td><td style="text-align:center">49</td><td style="text-align:center">14</td><td>29. november 1996</td><td><a href="/by/pandrup/" style="color:#C8102E">Pandrup</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carl-aage-praest-2755/" style="color:#C8102E;font-weight:500">Carl Aage Præst</a></td><td style="text-align:center">M</td><td style="text-align:center">24</td><td style="text-align:center">17</td><td>26. februar 1922</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/karl-aage-hansen-2740/" style="color:#C8102E;font-weight:500">Karl Aage Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">22</td><td style="text-align:center">17</td><td>4. juli 1921</td><td><a href="/by/mesinge/" style="color:#C8102E">Mesinge</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/johannes-ploeger-2784/" style="color:#C8102E;font-weight:500">Johannes Pløger</a></td><td style="text-align:center">M</td><td style="text-align:center">21</td><td style="text-align:center">8</td><td>3. april 1922</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/john-angelo-hansen-2822/" style="color:#C8102E;font-weight:500">John Angelo Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">10</td><td>24. juli 1924</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/helge-christian-bronee-2759/" style="color:#C8102E;font-weight:500">Helge Christian Bronée</a></td><td style="text-align:center">M</td><td style="text-align:center">4</td><td style="text-align:center">1</td><td>28. marts 1922</td><td><a href="/by/nyboelle/" style="color:#C8102E">Nybølle</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/matilde-lundorf-7426/" style="color:#C8102E;font-weight:500">Matilde Lundorf</a></td><td style="text-align:center">K</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>19. januar 1999</td><td><a href="/by/nottingham/" style="color:#C8102E">Nottingham</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/frederik-soerensen-6659/" style="color:#C8102E;font-weight:500">Frederik Sørensen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>14. april 1992</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/michael-laudrup-1238/" style="color:#C8102E;font-weight:500">Michael Laudrup</a></td><td style="text-align:center">–</td><td style="text-align:center">104</td><td style="text-align:center">37</td><td>15. juni 1964</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/christian-poulsen-4220/" style="color:#C8102E;font-weight:500">Christian Poulsen</a></td><td style="text-align:center">–</td><td style="text-align:center">92</td><td style="text-align:center">6</td><td>28. februar 1980</td><td><a href="/by/asnaes/" style="color:#C8102E">Asnæs</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sofie-junge-pedersen-5979/" style="color:#C8102E;font-weight:500">Sofie Junge Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">89</td><td style="text-align:center">7</td><td>24. april 1992</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/nicklas-bendtner-5111/" style="color:#C8102E;font-weight:500">Nicklas Bendtner</a></td><td style="text-align:center">–</td><td style="text-align:center">81</td><td style="text-align:center">30</td><td>16. januar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/amalie-vangsgaard-6941/" style="color:#C8102E;font-weight:500">Amalie Vangsgaard</a></td><td style="text-align:center">–</td><td style="text-align:center">49</td><td style="text-align:center">14</td><td>29. november 1996</td><td><a href="/by/pandrup/" style="color:#C8102E">Pandrup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carl-aage-praest-2755/" style="color:#C8102E;font-weight:500">Carl Aage Præst</a></td><td style="text-align:center">–</td><td style="text-align:center">24</td><td style="text-align:center">17</td><td>26. februar 1922</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/karl-aage-hansen-2740/" style="color:#C8102E;font-weight:500">Karl Aage Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">22</td><td style="text-align:center">17</td><td>4. juli 1921</td><td><a href="/by/mesinge/" style="color:#C8102E">Mesinge</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/johannes-ploeger-2784/" style="color:#C8102E;font-weight:500">Johannes Pløger</a></td><td style="text-align:center">–</td><td style="text-align:center">21</td><td style="text-align:center">8</td><td>3. april 1922</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/john-angelo-hansen-2822/" style="color:#C8102E;font-weight:500">John Angelo Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">8</td><td style="text-align:center">10</td><td>24. juli 1924</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/helge-christian-bronee-2759/" style="color:#C8102E;font-weight:500">Helge Christian Bronée</a></td><td style="text-align:center">–</td><td style="text-align:center">4</td><td style="text-align:center">1</td><td>28. marts 1922</td><td><a href="/by/nyboelle/" style="color:#C8102E">Nybølle</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/matilde-lundorf-7426/" style="color:#C8102E;font-weight:500">Matilde Lundorf</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>19. januar 1999</td><td><a href="/by/nottingham/" style="color:#C8102E">Nottingham</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/frederik-soerensen-6659/" style="color:#C8102E;font-weight:500">Frederik Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>14. april 1992</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -140,12 +141,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -158,8 +168,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

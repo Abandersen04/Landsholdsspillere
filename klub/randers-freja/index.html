@@ -80,7 +80,7 @@
   </div>
 
   <div class="card" style="margin-top:20px;font-size:15px;line-height:1.7;color:#333">
-  <p>Randers Freja er placeret som nr. 40 ud af 336 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Randers Freja er <a href="/spiller/per-roentved-3359/" style="color:#C8102E">Per Røntved</a> (75 kampe), <a href="/spiller/lars-elstrup-3952/" style="color:#C8102E">Lars Elstrup</a> (34 kampe), <a href="/spiller/joergen-rasmussen-3416/" style="color:#C8102E">Jørgen Rasmussen</a> (29 kampe), <a href="/spiller/michael-gravgaard-5191/" style="color:#C8102E">Michael Gravgaard</a> (18 kampe) og <a href="/spiller/helge-vonsyld-3535/" style="color:#C8102E">Helge Vonsyld</a> (10 kampe).</p>
+  <p>Randers Freja er placeret som nr. 40 ud af 337 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Randers Freja er <a href="/spiller/per-roentved-3359/" style="color:#C8102E">Per Røntved</a> (75 kampe), <a href="/spiller/lars-elstrup-3952/" style="color:#C8102E">Lars Elstrup</a> (34 kampe), <a href="/spiller/joergen-rasmussen-3416/" style="color:#C8102E">Jørgen Rasmussen</a> (29 kampe), <a href="/spiller/michael-gravgaard-5191/" style="color:#C8102E">Michael Gravgaard</a> (18 kampe) og <a href="/spiller/helge-vonsyld-3535/" style="color:#C8102E">Helge Vonsyld</a> (10 kampe).</p>
 </div>
 
   <div id="klub-map" style="height:260px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.1)"></div>
@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,22 +115,22 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/per-roentved-3359/" style="color:#C8102E;font-weight:500">Per Røntved</a></td><td style="text-align:center">M</td><td style="text-align:center">75</td><td style="text-align:center">11</td><td>27. januar 1949</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/lars-elstrup-3952/" style="color:#C8102E;font-weight:500">Lars Elstrup</a></td><td style="text-align:center">M</td><td style="text-align:center">34</td><td style="text-align:center">13</td><td>24. marts 1963</td><td><a href="/by/raaby/" style="color:#C8102E">Råby</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/joergen-rasmussen-3416/" style="color:#C8102E;font-weight:500">Jørgen Rasmussen</a></td><td style="text-align:center">M</td><td style="text-align:center">29</td><td style="text-align:center">–</td><td>14. juli 1945</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/michael-gravgaard-5191/" style="color:#C8102E;font-weight:500">Michael Gravgaard</a></td><td style="text-align:center">M</td><td style="text-align:center">18</td><td style="text-align:center">5</td><td>3. april 1978</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/helge-vonsyld-3535/" style="color:#C8102E;font-weight:500">Helge Vonsyld</a></td><td style="text-align:center">M</td><td style="text-align:center">10</td><td style="text-align:center">–</td><td>18. oktober 1947</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/lars-lundkvist-3736/" style="color:#C8102E;font-weight:500">Lars Lundkvist</a></td><td style="text-align:center">M</td><td style="text-align:center">10</td><td style="text-align:center">1</td><td>14. juni 1957</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/poul-bilde-3194/" style="color:#C8102E;font-weight:500">Poul Bilde</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">–</td><td>27. marts 1938</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E;font-weight:500">Kasper Høgh</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>6. december 2000</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/morten-bisgaard-978/" style="color:#C8102E;font-weight:500">Morten Bisgaard</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>25. juni 1974</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/rene-moeller-3227/" style="color:#C8102E;font-weight:500">René Møller</a></td><td style="text-align:center">M</td><td style="text-align:center">5</td><td style="text-align:center">1</td><td>15. februar 1946</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/chris-soerensen-5909/" style="color:#C8102E;font-weight:500">Chris Sørensen</a></td><td style="text-align:center">M</td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>27. juli 1977</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/steen-danielsen-3601/" style="color:#C8102E;font-weight:500">Steen Danielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>27. januar 1950</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/alan-hansen-3901/" style="color:#C8102E;font-weight:500">Alan Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>7. november 1960</td><td><a href="/by/middelfart/" style="color:#C8102E">Middelfart</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/thomas-gaardsoee-4235/" style="color:#C8102E;font-weight:500">Thomas Gaardsøe</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>23. november 1979</td><td><a href="/by/gassum/" style="color:#C8102E">Gassum</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carsten-brandenborg-3507/" style="color:#C8102E;font-weight:500">Carsten Brandenborg</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>26. august 1945</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/leif-raaby-pedersen-3603/" style="color:#C8102E;font-weight:500">Leif Raaby Pedersen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>25. november 1946</td><td><a href="/by/hoerup-ved-kjellerup/" style="color:#C8102E">Hørup ved Kjellerup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/per-roentved-3359/" style="color:#C8102E;font-weight:500">Per Røntved</a></td><td style="text-align:center">–</td><td style="text-align:center">75</td><td style="text-align:center">11</td><td>27. januar 1949</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/lars-elstrup-3952/" style="color:#C8102E;font-weight:500">Lars Elstrup</a></td><td style="text-align:center">–</td><td style="text-align:center">34</td><td style="text-align:center">13</td><td>24. marts 1963</td><td><a href="/by/raaby/" style="color:#C8102E">Råby</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/joergen-rasmussen-3416/" style="color:#C8102E;font-weight:500">Jørgen Rasmussen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">29</td><td style="text-align:center">–</td><td>14. juli 1945</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/michael-gravgaard-5191/" style="color:#C8102E;font-weight:500">Michael Gravgaard</a></td><td style="text-align:center">–</td><td style="text-align:center">18</td><td style="text-align:center">5</td><td>3. april 1978</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/helge-vonsyld-3535/" style="color:#C8102E;font-weight:500">Helge Vonsyld</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">10</td><td style="text-align:center">–</td><td>18. oktober 1947</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/lars-lundkvist-3736/" style="color:#C8102E;font-weight:500">Lars Lundkvist</a></td><td style="text-align:center">–</td><td style="text-align:center">10</td><td style="text-align:center">1</td><td>14. juni 1957</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/poul-bilde-3194/" style="color:#C8102E;font-weight:500">Poul Bilde</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">8</td><td style="text-align:center">–</td><td>27. marts 1938</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E;font-weight:500">Kasper Høgh</a></td><td style="text-align:center">–</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>6. december 2000</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/morten-bisgaard-978/" style="color:#C8102E;font-weight:500">Morten Bisgaard</a></td><td style="text-align:center">–</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>25. juni 1974</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/rene-moeller-3227/" style="color:#C8102E;font-weight:500">René Møller</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">5</td><td style="text-align:center">1</td><td>15. februar 1946</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/chris-soerensen-5909/" style="color:#C8102E;font-weight:500">Chris Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>27. juli 1977</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/steen-danielsen-3601/" style="color:#C8102E;font-weight:500">Steen Danielsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>27. januar 1950</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/alan-hansen-3901/" style="color:#C8102E;font-weight:500">Alan Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>7. november 1960</td><td><a href="/by/middelfart/" style="color:#C8102E">Middelfart</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/thomas-gaardsoee-4235/" style="color:#C8102E;font-weight:500">Thomas Gaardsøe</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>23. november 1979</td><td><a href="/by/gassum/" style="color:#C8102E">Gassum</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carsten-brandenborg-3507/" style="color:#C8102E;font-weight:500">Carsten Brandenborg</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>26. august 1945</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/leif-raaby-pedersen-3603/" style="color:#C8102E;font-weight:500">Leif Raaby Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>25. november 1946</td><td><a href="/by/hoerup-ved-kjellerup/" style="color:#C8102E">Hørup ved Kjellerup</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -144,12 +145,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -162,8 +172,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

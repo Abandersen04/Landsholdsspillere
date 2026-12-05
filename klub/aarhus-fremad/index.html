@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,11 +113,11 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/brian-priske-4215/" style="color:#C8102E;font-weight:500">Brian Priske</a></td><td style="text-align:center">M</td><td style="text-align:center">24</td><td style="text-align:center">–</td><td>14. maj 1977</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/bjoern-kristensen-3924/" style="color:#C8102E;font-weight:500">Bjørn Kristensen</a></td><td style="text-align:center">M</td><td style="text-align:center">20</td><td style="text-align:center">2</td><td>10. oktober 1963</td><td><a href="/by/malling/" style="color:#C8102E">Malling</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/frank-pingel-2358/" style="color:#C8102E;font-weight:500">Frank Pingel</a></td><td style="text-align:center">M</td><td style="text-align:center">11</td><td style="text-align:center">5</td><td>9. maj 1964</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/agner-petersen-2612/" style="color:#C8102E;font-weight:500">Agner Petersen</a></td><td style="text-align:center">M</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>19. september 1910</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/kasper-kempel-8034/" style="color:#C8102E;font-weight:500">Kasper Kempel</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>16. april 1994</td><td><a href="/by/kolind/" style="color:#C8102E">Kolind</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/brian-priske-4215/" style="color:#C8102E;font-weight:500">Brian Priske</a></td><td style="text-align:center">–</td><td style="text-align:center">24</td><td style="text-align:center">–</td><td>14. maj 1977</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/bjoern-kristensen-3924/" style="color:#C8102E;font-weight:500">Bjørn Kristensen</a></td><td style="text-align:center">–</td><td style="text-align:center">20</td><td style="text-align:center">2</td><td>10. oktober 1963</td><td><a href="/by/malling/" style="color:#C8102E">Malling</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/frank-pingel-2358/" style="color:#C8102E;font-weight:500">Frank Pingel</a></td><td style="text-align:center">–</td><td style="text-align:center">11</td><td style="text-align:center">5</td><td>9. maj 1964</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/agner-petersen-2612/" style="color:#C8102E;font-weight:500">Agner Petersen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>19. september 1910</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/kasper-kempel-8034/" style="color:#C8102E;font-weight:500">Kasper Kempel</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>16. april 1994</td><td><a href="/by/kolind/" style="color:#C8102E">Kolind</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -131,12 +132,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -149,8 +159,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

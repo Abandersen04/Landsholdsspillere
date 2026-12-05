@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>St. Restrup IF – 1 landsholdsspillere | Landsholdskortet</title>
-  <meta name="description" content="St. Restrup IF har fostret 1 danske A-landsholdsspillere. Tilsammen har de spillet 11 kampe og scoret 1 mål for Danmark.">
+  <title>St. Restrup IF – 2 landsholdsspillere | Landsholdskortet</title>
+  <meta name="description" content="St. Restrup IF har fostret 2 danske A-landsholdsspillere. Tilsammen har de spillet 24 kampe og scoret 1 mål for Danmark.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://landsholdskortet.dk/klub/st-restrup-if/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/favicon.svg">
-  <meta property="og:title" content="St. Restrup IF – 1 landsholdsspillere">
-  <meta property="og:description" content="St. Restrup IF har fostret 1 danske A-landsholdsspillere. Tilsammen har de spillet 11 kampe og scoret 1 mål for Danmark.">
+  <meta property="og:title" content="St. Restrup IF – 2 landsholdsspillere">
+  <meta property="og:description" content="St. Restrup IF har fostret 2 danske A-landsholdsspillere. Tilsammen har de spillet 24 kampe og scoret 1 mål for Danmark.">
   <meta property="og:url" content="https://landsholdskortet.dk/klub/st-restrup-if/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://landsholdskortet.dk/og-image.png">
@@ -18,7 +18,7 @@
   {"@context":"https://schema.org","@type":"SportsOrganization",
     "name":"St. Restrup IF",
     "url":"https://landsholdskortet.dk/klub/st-restrup-if/",
-    "description":"St. Restrup IF har fostret 1 danske A-landsholdsspillere. Tilsammen har de spillet 11 kampe og scoret 1 mål for Danmark."
+    "description":"St. Restrup IF har fostret 2 danske A-landsholdsspillere. Tilsammen har de spillet 24 kampe og scoret 1 mål for Danmark."
     ,"logo":"/logos/klub_126.png"
   }
   </script>
@@ -73,8 +73,8 @@
     <h1>St. Restrup IF</h1>
     <div style="margin-bottom:8px"><a href="https://www.dbu.dk/resultater/klub/126/klubinfo" target="_blank" rel="noopener" style="color:#C8102E;font-size:14px">DBU-profil</a></div>
     <div class="stats-row">
-      <div class="stat"><div class="stat-n">1</div><div class="stat-l">Landsholdsspillere</div></div>
-      <div class="stat"><div class="stat-n">11</div><div class="stat-l">Kampe i alt</div></div>
+      <div class="stat"><div class="stat-n">2</div><div class="stat-l">Landsholdsspillere</div></div>
+      <div class="stat"><div class="stat-n">24</div><div class="stat-l">Kampe i alt</div></div>
       <div class="stat"><div class="stat-n">1</div><div class="stat-l">Mål i alt</div></div>
     </div>
   </div>
@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,7 +113,8 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/thomas-enevoldsen-4893/" style="color:#C8102E;font-weight:500">Thomas Enevoldsen</a></td><td style="text-align:center">M</td><td style="text-align:center">11</td><td style="text-align:center">1</td><td>27. juli 1987</td><td><a href="/by/aalborg/" style="color:#C8102E">Aalborg</a></td></tr>
+<tr data-gender="kvinde" data-barndom="1"><td><a href="/spiller/mette-munk-nielsen-4483/" style="color:#C8102E;font-weight:500">Mette Munk Nielsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">13</td><td style="text-align:center">–</td><td>24. januar 1965</td><td><a href="/by/aalborg/" style="color:#C8102E">Aalborg</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/thomas-enevoldsen-4893/" style="color:#C8102E;font-weight:500">Thomas Enevoldsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">11</td><td style="text-align:center">1</td><td>27. juli 1987</td><td><a href="/by/aalborg/" style="color:#C8102E">Aalborg</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -127,12 +129,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -145,8 +156,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

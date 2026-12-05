@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,15 +115,15 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/simon-kjaer-5839/" style="color:#C8102E;font-weight:500">Simon Kjær</a></td><td style="text-align:center">M</td><td style="text-align:center">132</td><td style="text-align:center">5</td><td>26. marts 1989</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/joakim-maehle-7806/" style="color:#C8102E;font-weight:500">Joakim Mæhle</a></td><td style="text-align:center">M</td><td style="text-align:center">65</td><td style="text-align:center">12</td><td>20. maj 1997</td><td><a href="/by/oestervraa/" style="color:#C8102E">Østervrå</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/andreas-cornelius-6896/" style="color:#C8102E;font-weight:500">Andreas Cornelius</a></td><td style="text-align:center">M</td><td style="text-align:center">44</td><td style="text-align:center">9</td><td>16. marts 1993</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/rasmus-hoejlund-8012/" style="color:#C8102E;font-weight:500">Rasmus Højlund</a></td><td style="text-align:center">M</td><td style="text-align:center">41</td><td style="text-align:center">19</td><td>4. februar 2003</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/flemming-nielsen-2934/" style="color:#C8102E;font-weight:500">Flemming Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">26</td><td style="text-align:center">4</td><td>24. februar 1934</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/karl-aage-hansen-2740/" style="color:#C8102E;font-weight:500">Karl Aage Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">22</td><td style="text-align:center">17</td><td>4. juli 1921</td><td><a href="/by/mesinge/" style="color:#C8102E">Mesinge</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/joergen-leschly-soerensen-2795/" style="color:#C8102E;font-weight:500">Jørgen Leschly Sørensen</a></td><td style="text-align:center">M</td><td style="text-align:center">14</td><td style="text-align:center">8</td><td>24. september 1922</td><td><a href="/by/lumby/" style="color:#C8102E">Lumby</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/poul-rassi-rasmussen-2849/" style="color:#C8102E;font-weight:500">Poul "Rassi" Rasmussen</a></td><td style="text-align:center">M</td><td style="text-align:center">5</td><td style="text-align:center">3</td><td>13. december 1925</td><td><a href="/by/maribo/" style="color:#C8102E">Maribo</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/svend-joergen-hansen-2734/" style="color:#C8102E;font-weight:500">Svend Jørgen Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>17. september 1922</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/simon-kjaer-5839/" style="color:#C8102E;font-weight:500">Simon Kjær</a></td><td style="text-align:center">–</td><td style="text-align:center">132</td><td style="text-align:center">5</td><td>26. marts 1989</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/joakim-maehle-7806/" style="color:#C8102E;font-weight:500">Joakim Mæhle</a></td><td style="text-align:center">–</td><td style="text-align:center">65</td><td style="text-align:center">12</td><td>20. maj 1997</td><td><a href="/by/oestervraa/" style="color:#C8102E">Østervrå</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/andreas-cornelius-6896/" style="color:#C8102E;font-weight:500">Andreas Cornelius</a></td><td style="text-align:center">–</td><td style="text-align:center">44</td><td style="text-align:center">9</td><td>16. marts 1993</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/rasmus-hoejlund-8012/" style="color:#C8102E;font-weight:500">Rasmus Højlund</a></td><td style="text-align:center">–</td><td style="text-align:center">41</td><td style="text-align:center">19</td><td>4. februar 2003</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/flemming-nielsen-2934/" style="color:#C8102E;font-weight:500">Flemming Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">26</td><td style="text-align:center">4</td><td>24. februar 1934</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/karl-aage-hansen-2740/" style="color:#C8102E;font-weight:500">Karl Aage Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">22</td><td style="text-align:center">17</td><td>4. juli 1921</td><td><a href="/by/mesinge/" style="color:#C8102E">Mesinge</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/joergen-leschly-soerensen-2795/" style="color:#C8102E;font-weight:500">Jørgen Leschly Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">14</td><td style="text-align:center">8</td><td>24. september 1922</td><td><a href="/by/lumby/" style="color:#C8102E">Lumby</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/poul-rassi-rasmussen-2849/" style="color:#C8102E;font-weight:500">Poul "Rassi" Rasmussen</a></td><td style="text-align:center">–</td><td style="text-align:center">5</td><td style="text-align:center">3</td><td>13. december 1925</td><td><a href="/by/maribo/" style="color:#C8102E">Maribo</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/svend-joergen-hansen-2734/" style="color:#C8102E;font-weight:500">Svend Jørgen Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>17. september 1922</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -137,12 +138,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -155,8 +165,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

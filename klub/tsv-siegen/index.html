@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,10 +113,10 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="kvinde"><td><a href="/spiller/merete-pedersen-4361/" style="color:#C8102E;font-weight:500">Merete Pedersen</a></td><td style="text-align:center">K</td><td style="text-align:center">136</td><td style="text-align:center">65</td><td>30. juni 1973</td><td><a href="/by/saeby/" style="color:#C8102E">Sæby</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/louise-hansen-4357/" style="color:#C8102E;font-weight:500">Louise Hansen</a></td><td style="text-align:center">K</td><td style="text-align:center">98</td><td style="text-align:center">5</td><td>4. maj 1975</td><td><a href="/by/hoersholm/" style="color:#C8102E">Hørsholm</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/karina-sefron-4422/" style="color:#C8102E;font-weight:500">Karina Sefron</a></td><td style="text-align:center">K</td><td style="text-align:center">71</td><td style="text-align:center">–</td><td>2. juli 1967</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/janni-johansen-4380/" style="color:#C8102E;font-weight:500">Janni Johansen</a></td><td style="text-align:center">K</td><td style="text-align:center">41</td><td style="text-align:center">10</td><td>14. januar 1976</td><td><a href="/by/roedovre/" style="color:#C8102E">Rødovre</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/merete-pedersen-4361/" style="color:#C8102E;font-weight:500">Merete Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">136</td><td style="text-align:center">65</td><td>30. juni 1973</td><td><a href="/by/saeby/" style="color:#C8102E">Sæby</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/louise-hansen-4357/" style="color:#C8102E;font-weight:500">Louise Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">98</td><td style="text-align:center">5</td><td>4. maj 1975</td><td><a href="/by/hoersholm/" style="color:#C8102E">Hørsholm</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/karina-sefron-4422/" style="color:#C8102E;font-weight:500">Karina Sefron</a></td><td style="text-align:center">–</td><td style="text-align:center">71</td><td style="text-align:center">–</td><td>2. juli 1967</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/janni-johansen-4380/" style="color:#C8102E;font-weight:500">Janni Johansen</a></td><td style="text-align:center">–</td><td style="text-align:center">41</td><td style="text-align:center">10</td><td>14. januar 1976</td><td><a href="/by/roedovre/" style="color:#C8102E">Rødovre</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -130,12 +131,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -148,8 +158,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,13 +115,13 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/christian-eriksen-5999/" style="color:#C8102E;font-weight:500">Christian Eriksen</a></td><td style="text-align:center">M</td><td style="text-align:center">151</td><td style="text-align:center">46</td><td>14. februar 1992</td><td><a href="/by/middelfart/" style="color:#C8102E">Middelfart</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/thomas-helveg-985/" style="color:#C8102E;font-weight:500">Thomas Helveg</a></td><td style="text-align:center">M</td><td style="text-align:center">108</td><td style="text-align:center">2</td><td>24. juni 1971</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/frederikke-thoegersen-6852/" style="color:#C8102E;font-weight:500">Frederikke Thøgersen</a></td><td style="text-align:center">K</td><td style="text-align:center">98</td><td style="text-align:center">3</td><td>24. juli 1995</td><td><a href="/by/thisted/" style="color:#C8102E">Thisted</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sofie-junge-pedersen-5979/" style="color:#C8102E;font-weight:500">Sofie Junge Pedersen</a></td><td style="text-align:center">K</td><td style="text-align:center">89</td><td style="text-align:center">7</td><td>24. april 1992</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/caroline-moeller-hansen-7309/" style="color:#C8102E;font-weight:500">Caroline Møller Hansen</a></td><td style="text-align:center">K</td><td style="text-align:center">22</td><td style="text-align:center">–</td><td>19. december 1998</td><td><a href="/by/hobro/" style="color:#C8102E">Hobro</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/harald-nielsen-3051/" style="color:#C8102E;font-weight:500">Harald Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">14</td><td style="text-align:center">15</td><td>26. oktober 1941</td><td><a href="/by/frederikshavn/" style="color:#C8102E">Frederikshavn</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/caroline-pleidrup-7602/" style="color:#C8102E;font-weight:500">Caroline Pleidrup</a></td><td style="text-align:center">K</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>11. december 2000</td><td><a href="/by/broendbyvester/" style="color:#C8102E">Brøndbyvester</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/christian-eriksen-5999/" style="color:#C8102E;font-weight:500">Christian Eriksen</a></td><td style="text-align:center">–</td><td style="text-align:center">151</td><td style="text-align:center">46</td><td>14. februar 1992</td><td><a href="/by/middelfart/" style="color:#C8102E">Middelfart</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/thomas-helveg-985/" style="color:#C8102E;font-weight:500">Thomas Helveg</a></td><td style="text-align:center">–</td><td style="text-align:center">108</td><td style="text-align:center">2</td><td>24. juni 1971</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/frederikke-thoegersen-6852/" style="color:#C8102E;font-weight:500">Frederikke Thøgersen</a></td><td style="text-align:center">–</td><td style="text-align:center">98</td><td style="text-align:center">3</td><td>24. juli 1995</td><td><a href="/by/thisted/" style="color:#C8102E">Thisted</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sofie-junge-pedersen-5979/" style="color:#C8102E;font-weight:500">Sofie Junge Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">89</td><td style="text-align:center">7</td><td>24. april 1992</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/caroline-moeller-hansen-7309/" style="color:#C8102E;font-weight:500">Caroline Møller Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">22</td><td style="text-align:center">–</td><td>19. december 1998</td><td><a href="/by/hobro/" style="color:#C8102E">Hobro</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/harald-nielsen-3051/" style="color:#C8102E;font-weight:500">Harald Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">14</td><td style="text-align:center">15</td><td>26. oktober 1941</td><td><a href="/by/frederikshavn/" style="color:#C8102E">Frederikshavn</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/caroline-pleidrup-7602/" style="color:#C8102E;font-weight:500">Caroline Pleidrup</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>11. december 2000</td><td><a href="/by/broendbyvester/" style="color:#C8102E">Brøndbyvester</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -135,12 +136,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -153,8 +163,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

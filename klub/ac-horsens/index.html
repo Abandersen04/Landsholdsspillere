@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,18 +115,18 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/simon-kjaer-5839/" style="color:#C8102E;font-weight:500">Simon Kjær</a></td><td style="text-align:center">M</td><td style="text-align:center">132</td><td style="text-align:center">5</td><td>26. marts 1989</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/brian-priske-4215/" style="color:#C8102E;font-weight:500">Brian Priske</a></td><td style="text-align:center">M</td><td style="text-align:center">24</td><td style="text-align:center">–</td><td>14. maj 1977</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/frederik-roennow-6781/" style="color:#C8102E;font-weight:500">Frederik Rønnow</a></td><td style="text-align:center">M</td><td style="text-align:center">10</td><td style="text-align:center">–</td><td>4. august 1992</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/martin-retov-4242/" style="color:#C8102E;font-weight:500">Martin Retov</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>5. maj 1980</td><td><a href="/by/roedovre/" style="color:#C8102E">Rødovre</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/jonas-borring-4843/" style="color:#C8102E;font-weight:500">Jonas Borring</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>4. januar 1985</td><td><a href="/by/ringkoebing/" style="color:#C8102E">Ringkøbing</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E;font-weight:500">Simon Makienok Christoffersen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>21. november 1990</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/martin-albrechtsen-4210/" style="color:#C8102E;font-weight:500">Martin Albrechtsen</a></td><td style="text-align:center">M</td><td style="text-align:center">4</td><td style="text-align:center">–</td><td>31. marts 1980</td><td><a href="/by/vaerloese/" style="color:#C8102E">Værløse</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/allan-k-jepsen-4263/" style="color:#C8102E;font-weight:500">Allan K. Jepsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>4. juli 1977</td><td><a href="/by/kolding/" style="color:#C8102E">Kolding</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/johan-absalonsen-4682/" style="color:#C8102E;font-weight:500">Johan Absalonsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>16. september 1985</td><td><a href="/by/flemloese/" style="color:#C8102E">Flemløse</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/michael-lumb-5132/" style="color:#C8102E;font-weight:500">Michael Lumb</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>9. januar 1988</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/anders-randrup-5124/" style="color:#C8102E;font-weight:500">Anders Randrup</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>16. juli 1988</td><td><a href="/by/herlev/" style="color:#C8102E">Herlev</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/peter-nymann-mikkelsen-5910/" style="color:#C8102E;font-weight:500">Peter Nymann Mikkelsen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>22. august 1982</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/simon-kjaer-5839/" style="color:#C8102E;font-weight:500">Simon Kjær</a></td><td style="text-align:center">–</td><td style="text-align:center">132</td><td style="text-align:center">5</td><td>26. marts 1989</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/brian-priske-4215/" style="color:#C8102E;font-weight:500">Brian Priske</a></td><td style="text-align:center">–</td><td style="text-align:center">24</td><td style="text-align:center">–</td><td>14. maj 1977</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/frederik-roennow-6781/" style="color:#C8102E;font-weight:500">Frederik Rønnow</a></td><td style="text-align:center">–</td><td style="text-align:center">10</td><td style="text-align:center">–</td><td>4. august 1992</td><td><a href="/by/horsens/" style="color:#C8102E">Horsens</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/martin-retov-4242/" style="color:#C8102E;font-weight:500">Martin Retov</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>5. maj 1980</td><td><a href="/by/roedovre/" style="color:#C8102E">Rødovre</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/jonas-borring-4843/" style="color:#C8102E;font-weight:500">Jonas Borring</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>4. januar 1985</td><td><a href="/by/ringkoebing/" style="color:#C8102E">Ringkøbing</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/simon-makienok-christoffersen-6718/" style="color:#C8102E;font-weight:500">Simon Makienok Christoffersen</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>21. november 1990</td><td><a href="/by/naestved/" style="color:#C8102E">Næstved</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/martin-albrechtsen-4210/" style="color:#C8102E;font-weight:500">Martin Albrechtsen</a></td><td style="text-align:center">–</td><td style="text-align:center">4</td><td style="text-align:center">–</td><td>31. marts 1980</td><td><a href="/by/vaerloese/" style="color:#C8102E">Værløse</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/allan-k-jepsen-4263/" style="color:#C8102E;font-weight:500">Allan K. Jepsen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>4. juli 1977</td><td><a href="/by/kolding/" style="color:#C8102E">Kolding</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/johan-absalonsen-4682/" style="color:#C8102E;font-weight:500">Johan Absalonsen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>16. september 1985</td><td><a href="/by/flemloese/" style="color:#C8102E">Flemløse</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/michael-lumb-5132/" style="color:#C8102E;font-weight:500">Michael Lumb</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>9. januar 1988</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/anders-randrup-5124/" style="color:#C8102E;font-weight:500">Anders Randrup</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>16. juli 1988</td><td><a href="/by/herlev/" style="color:#C8102E">Herlev</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/peter-nymann-mikkelsen-5910/" style="color:#C8102E;font-weight:500">Peter Nymann Mikkelsen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>22. august 1982</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -140,12 +141,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -158,8 +168,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

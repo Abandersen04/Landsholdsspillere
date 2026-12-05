@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,15 +115,15 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/nicklas-bendtner-5111/" style="color:#C8102E;font-weight:500">Nicklas Bendtner</a></td><td style="text-align:center">M</td><td style="text-align:center">81</td><td style="text-align:center">30</td><td>16. januar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/lene-christensen-7598/" style="color:#C8102E;font-weight:500">Lene Christensen</a></td><td style="text-align:center">K</td><td style="text-align:center">31</td><td style="text-align:center">–</td><td>4. februar 2000</td><td><a href="/by/marstrup/" style="color:#C8102E">Marstrup</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/peter-ankersen-7004/" style="color:#C8102E;font-weight:500">Peter Ankersen</a></td><td style="text-align:center">M</td><td style="text-align:center">27</td><td style="text-align:center">1</td><td>22. september 1990</td><td><a href="/by/esbjerg/" style="color:#C8102E">Esbjerg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/christian-gytkjaer-5575/" style="color:#C8102E;font-weight:500">Christian Gytkjær</a></td><td style="text-align:center">M</td><td style="text-align:center">9</td><td style="text-align:center">5</td><td>6. maj 1990</td><td><a href="/by/roskilde/" style="color:#C8102E">Roskilde</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sarah-dyrehauge-6902/" style="color:#C8102E;font-weight:500">Sarah Dyrehauge</a></td><td style="text-align:center">K</td><td style="text-align:center">9</td><td style="text-align:center">2</td><td>14. september 1996</td><td><a href="/by/vejle/" style="color:#C8102E">Vejle</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/tobias-mikkelsen-5572/" style="color:#C8102E;font-weight:500">Tobias Mikkelsen</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>18. september 1986</td><td><a href="/by/helsingoer/" style="color:#C8102E">Helsingør</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/mike-jensen-5113/" style="color:#C8102E;font-weight:500">Mike Jensen</a></td><td style="text-align:center">M</td><td style="text-align:center">7</td><td style="text-align:center">–</td><td>19. februar 1988</td><td><a href="/by/herlev/" style="color:#C8102E">Herlev</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/nicki-bille-nielsen-5334/" style="color:#C8102E;font-weight:500">Nicki Bille Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">3</td><td style="text-align:center">1</td><td>7. februar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carlo-holse-7472/" style="color:#C8102E;font-weight:500">Carlo Holse</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>2. juni 1999</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/nicklas-bendtner-5111/" style="color:#C8102E;font-weight:500">Nicklas Bendtner</a></td><td style="text-align:center">–</td><td style="text-align:center">81</td><td style="text-align:center">30</td><td>16. januar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/lene-christensen-7598/" style="color:#C8102E;font-weight:500">Lene Christensen</a></td><td style="text-align:center">–</td><td style="text-align:center">31</td><td style="text-align:center">–</td><td>4. februar 2000</td><td><a href="/by/marstrup/" style="color:#C8102E">Marstrup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/peter-ankersen-7004/" style="color:#C8102E;font-weight:500">Peter Ankersen</a></td><td style="text-align:center">–</td><td style="text-align:center">27</td><td style="text-align:center">1</td><td>22. september 1990</td><td><a href="/by/esbjerg/" style="color:#C8102E">Esbjerg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/christian-gytkjaer-5575/" style="color:#C8102E;font-weight:500">Christian Gytkjær</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">5</td><td>6. maj 1990</td><td><a href="/by/roskilde/" style="color:#C8102E">Roskilde</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sarah-dyrehauge-6902/" style="color:#C8102E;font-weight:500">Sarah Dyrehauge</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">2</td><td>14. september 1996</td><td><a href="/by/vejle/" style="color:#C8102E">Vejle</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/tobias-mikkelsen-5572/" style="color:#C8102E;font-weight:500">Tobias Mikkelsen</a></td><td style="text-align:center">–</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>18. september 1986</td><td><a href="/by/helsingoer/" style="color:#C8102E">Helsingør</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/mike-jensen-5113/" style="color:#C8102E;font-weight:500">Mike Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">7</td><td style="text-align:center">–</td><td>19. februar 1988</td><td><a href="/by/herlev/" style="color:#C8102E">Herlev</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/nicki-bille-nielsen-5334/" style="color:#C8102E;font-weight:500">Nicki Bille Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">3</td><td style="text-align:center">1</td><td>7. februar 1988</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carlo-holse-7472/" style="color:#C8102E;font-weight:500">Carlo Holse</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>2. juni 1999</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -137,12 +138,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -155,8 +165,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

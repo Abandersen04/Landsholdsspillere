@@ -128,14 +128,17 @@ def render_klub(klubnavn):
         kampe  = int(p.get("n_matches") or 0)
         maal   = int(p.get("n_goals") or 0)
         bday   = format_date(p.get("birthday_dbu"))
-        gender = "K" if p.get("gender") == "kvinde" else "M"
+        er_barndom = (p.get("klubnavn") or "").strip() == klubnavn
+        barndom_html = (
+            '<span style="color:#C8102E;font-weight:700">✓</span>' if er_barndom else "–"
+        )
         fsted  = p.get("birthPlaceLabel") or "–"
         by_slug = slugify(fsted)
         fsted_link = f'<a href="/by/{by_slug}/" style="color:#C8102E">{fsted}</a>' if fsted != "–" else "–"
         rows += (
-            f'<tr data-gender="{p.get("gender","")}">'
+            f'<tr data-gender="{p.get("gender","")}" data-barndom="{"1" if er_barndom else "0"}">'
             f'<td><a href="/spiller/{pslug}/" style="color:#C8102E;font-weight:500">{navn}</a></td>'
-            f'<td style="text-align:center">{gender}</td>'
+            f'<td style="text-align:center">{barndom_html}</td>'
             f'<td style="text-align:center">{kampe}</td>'
             f'<td style="text-align:center">{maal if maal else "–"}</td>'
             f'<td>{bday}</td>'
@@ -255,12 +258,13 @@ def render_klub(klubnavn):
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -282,12 +286,21 @@ def render_klub(klubnavn):
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {{
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {{
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  }});
   btn.classList.add('active');
+  renderTable();
+}}
+
+function toggleBarndom(btn) {{
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }}
 
@@ -300,8 +313,10 @@ function sortTable(col) {{
 function renderTable() {{
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {{
     const av = a.cells[sortCol]?.textContent.trim() || '';

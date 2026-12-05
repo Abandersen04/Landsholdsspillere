@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,17 +115,17 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="kvinde"><td><a href="/spiller/pernille-harder-5991/" style="color:#C8102E;font-weight:500">Pernille Harder</a></td><td style="text-align:center">K</td><td style="text-align:center">175</td><td style="text-align:center">87</td><td>15. november 1992</td><td><a href="/by/ikast/" style="color:#C8102E">Ikast</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/johanna-rasmussen-4381/" style="color:#C8102E;font-weight:500">Johanna Rasmussen</a></td><td style="text-align:center">K</td><td style="text-align:center">153</td><td style="text-align:center">41</td><td>2. juli 1983</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/cathrine-paaske-soerensen-4358/" style="color:#C8102E;font-weight:500">Cathrine Paaske Sørensen</a></td><td style="text-align:center">K</td><td style="text-align:center">121</td><td style="text-align:center">36</td><td>14. juni 1978</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/mariann-gajhede-4534/" style="color:#C8102E;font-weight:500">Mariann Gajhede</a></td><td style="text-align:center">K</td><td style="text-align:center">107</td><td style="text-align:center">6</td><td>16. november 1984</td><td><a href="/by/skagen/" style="color:#C8102E">Skagen</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/janni-arnth-jensen-5194/" style="color:#C8102E;font-weight:500">Janni Arnth Jensen</a></td><td style="text-align:center">K</td><td style="text-align:center">93</td><td style="text-align:center">2</td><td>15. oktober 1986</td><td><a href="/by/outrup/" style="color:#C8102E">Outrup</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/julie-rydahl-bukh-4363/" style="color:#C8102E;font-weight:500">Julie Rydahl Bukh</a></td><td style="text-align:center">K</td><td style="text-align:center">91</td><td style="text-align:center">10</td><td>9. januar 1982</td><td><a href="/by/viborg/" style="color:#C8102E">Viborg</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/tine-cederkvist-4367/" style="color:#C8102E;font-weight:500">Tine Cederkvist</a></td><td style="text-align:center">K</td><td style="text-align:center">68</td><td style="text-align:center">–</td><td>21. marts 1979</td><td><a href="/by/gentofte/" style="color:#C8102E">Gentofte</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/nicoline-soerensen-6947/" style="color:#C8102E;font-weight:500">Nicoline Sørensen</a></td><td style="text-align:center">K</td><td style="text-align:center">54</td><td style="text-align:center">8</td><td>15. august 1997</td><td><a href="/by/maaloev/" style="color:#C8102E">Måløv</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/amalie-vangsgaard-6941/" style="color:#C8102E;font-weight:500">Amalie Vangsgaard</a></td><td style="text-align:center">K</td><td style="text-align:center">49</td><td style="text-align:center">14</td><td>29. november 1996</td><td><a href="/by/pandrup/" style="color:#C8102E">Pandrup</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sofie-bredgaard-7827/" style="color:#C8102E;font-weight:500">Sofie Bredgaard</a></td><td style="text-align:center">K</td><td style="text-align:center">28</td><td style="text-align:center">3</td><td>18. januar 2002</td><td><a href="/by/frederiksvaerk/" style="color:#C8102E">Frederiksværk</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/maja-kildemoes-6861/" style="color:#C8102E;font-weight:500">Maja Kildemoes</a></td><td style="text-align:center">K</td><td style="text-align:center">27</td><td style="text-align:center">1</td><td>15. august 1996</td><td><a href="/by/naesby/" style="color:#C8102E">Næsby</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/pernille-harder-5991/" style="color:#C8102E;font-weight:500">Pernille Harder</a></td><td style="text-align:center">–</td><td style="text-align:center">175</td><td style="text-align:center">87</td><td>15. november 1992</td><td><a href="/by/ikast/" style="color:#C8102E">Ikast</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/johanna-rasmussen-4381/" style="color:#C8102E;font-weight:500">Johanna Rasmussen</a></td><td style="text-align:center">–</td><td style="text-align:center">153</td><td style="text-align:center">41</td><td>2. juli 1983</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/cathrine-paaske-soerensen-4358/" style="color:#C8102E;font-weight:500">Cathrine Paaske Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">121</td><td style="text-align:center">36</td><td>14. juni 1978</td><td><a href="/by/nykoebing-falster/" style="color:#C8102E">Nykøbing Falster</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/mariann-gajhede-4534/" style="color:#C8102E;font-weight:500">Mariann Gajhede</a></td><td style="text-align:center">–</td><td style="text-align:center">107</td><td style="text-align:center">6</td><td>16. november 1984</td><td><a href="/by/skagen/" style="color:#C8102E">Skagen</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/janni-arnth-jensen-5194/" style="color:#C8102E;font-weight:500">Janni Arnth Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">93</td><td style="text-align:center">2</td><td>15. oktober 1986</td><td><a href="/by/outrup/" style="color:#C8102E">Outrup</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/julie-rydahl-bukh-4363/" style="color:#C8102E;font-weight:500">Julie Rydahl Bukh</a></td><td style="text-align:center">–</td><td style="text-align:center">91</td><td style="text-align:center">10</td><td>9. januar 1982</td><td><a href="/by/viborg/" style="color:#C8102E">Viborg</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/tine-cederkvist-4367/" style="color:#C8102E;font-weight:500">Tine Cederkvist</a></td><td style="text-align:center">–</td><td style="text-align:center">68</td><td style="text-align:center">–</td><td>21. marts 1979</td><td><a href="/by/gentofte/" style="color:#C8102E">Gentofte</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/nicoline-soerensen-6947/" style="color:#C8102E;font-weight:500">Nicoline Sørensen</a></td><td style="text-align:center">–</td><td style="text-align:center">54</td><td style="text-align:center">8</td><td>15. august 1997</td><td><a href="/by/maaloev/" style="color:#C8102E">Måløv</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/amalie-vangsgaard-6941/" style="color:#C8102E;font-weight:500">Amalie Vangsgaard</a></td><td style="text-align:center">–</td><td style="text-align:center">49</td><td style="text-align:center">14</td><td>29. november 1996</td><td><a href="/by/pandrup/" style="color:#C8102E">Pandrup</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sofie-bredgaard-7827/" style="color:#C8102E;font-weight:500">Sofie Bredgaard</a></td><td style="text-align:center">–</td><td style="text-align:center">28</td><td style="text-align:center">3</td><td>18. januar 2002</td><td><a href="/by/frederiksvaerk/" style="color:#C8102E">Frederiksværk</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/maja-kildemoes-6861/" style="color:#C8102E;font-weight:500">Maja Kildemoes</a></td><td style="text-align:center">–</td><td style="text-align:center">27</td><td style="text-align:center">1</td><td>15. august 1996</td><td><a href="/by/naesby/" style="color:#C8102E">Næsby</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -139,12 +140,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -157,8 +167,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

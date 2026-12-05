@@ -80,7 +80,7 @@
   </div>
 
   <div class="card" style="margin-top:20px;font-size:15px;line-height:1.7;color:#333">
-  <p>Vorup FB er placeret som nr. 142 ud af 336 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Vorup FB er <a href="/spiller/kamma-flaeng-4420/" style="color:#C8102E">Kamma Flæng</a> (43 kampe), <a href="/spiller/dorte-dalum-jensen-4378/" style="color:#C8102E">Dorte Dalum Jensen</a> (41 kampe), <a href="/spiller/mette-nielsen-4452/" style="color:#C8102E">Mette Nielsen</a> (22 kampe), <a href="/spiller/tina-rasmussen-5034/" style="color:#C8102E">Tina Rasmussen</a> (9 kampe) og <a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E">Kasper Høgh</a> (8 kampe).</p>
+  <p>Vorup FB er placeret som nr. 142 ud af 337 barndomsklubber i Danmark målt på barndomsklub for A-landsholdsspillere. De 5 spillere med flest kampe for Danmark fra Vorup FB er <a href="/spiller/kamma-flaeng-4420/" style="color:#C8102E">Kamma Flæng</a> (43 kampe), <a href="/spiller/dorte-dalum-jensen-4378/" style="color:#C8102E">Dorte Dalum Jensen</a> (41 kampe), <a href="/spiller/mette-nielsen-4452/" style="color:#C8102E">Mette Nielsen</a> (22 kampe), <a href="/spiller/tina-rasmussen-5034/" style="color:#C8102E">Tina Rasmussen</a> (9 kampe) og <a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E">Kasper Høgh</a> (8 kampe).</p>
 </div>
 
   <div id="klub-map" style="height:260px;border-radius:10px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.1)"></div>
@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,12 +115,12 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="kvinde"><td><a href="/spiller/kamma-flaeng-4420/" style="color:#C8102E;font-weight:500">Kamma Flæng</a></td><td style="text-align:center">K</td><td style="text-align:center">43</td><td style="text-align:center">9</td><td>30. marts 1976</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/dorte-dalum-jensen-4378/" style="color:#C8102E;font-weight:500">Dorte Dalum Jensen</a></td><td style="text-align:center">K</td><td style="text-align:center">41</td><td style="text-align:center">1</td><td>3. juli 1978</td><td><a href="/by/hadsund/" style="color:#C8102E">Hadsund</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/mette-nielsen-4452/" style="color:#C8102E;font-weight:500">Mette Nielsen</a></td><td style="text-align:center">K</td><td style="text-align:center">22</td><td style="text-align:center">–</td><td>15. juni 1964</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/tina-rasmussen-5034/" style="color:#C8102E;font-weight:500">Tina Rasmussen</a></td><td style="text-align:center">K</td><td style="text-align:center">9</td><td style="text-align:center">–</td><td>14. april 1980</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E;font-weight:500">Kasper Høgh</a></td><td style="text-align:center">M</td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>6. december 2000</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/leif-raaby-pedersen-3603/" style="color:#C8102E;font-weight:500">Leif Raaby Pedersen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>25. november 1946</td><td><a href="/by/hoerup-ved-kjellerup/" style="color:#C8102E">Hørup ved Kjellerup</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/kamma-flaeng-4420/" style="color:#C8102E;font-weight:500">Kamma Flæng</a></td><td style="text-align:center">–</td><td style="text-align:center">43</td><td style="text-align:center">9</td><td>30. marts 1976</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/dorte-dalum-jensen-4378/" style="color:#C8102E;font-weight:500">Dorte Dalum Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">41</td><td style="text-align:center">1</td><td>3. juli 1978</td><td><a href="/by/hadsund/" style="color:#C8102E">Hadsund</a></td></tr>
+<tr data-gender="kvinde" data-barndom="1"><td><a href="/spiller/mette-nielsen-4452/" style="color:#C8102E;font-weight:500">Mette Nielsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">22</td><td style="text-align:center">–</td><td>15. juni 1964</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/tina-rasmussen-5034/" style="color:#C8102E;font-weight:500">Tina Rasmussen</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">–</td><td>14. april 1980</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/kasper-hoegh-7914/" style="color:#C8102E;font-weight:500">Kasper Høgh</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">8</td><td style="text-align:center">1</td><td>6. december 2000</td><td><a href="/by/randers/" style="color:#C8102E">Randers</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/leif-raaby-pedersen-3603/" style="color:#C8102E;font-weight:500">Leif Raaby Pedersen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>25. november 1946</td><td><a href="/by/hoerup-ved-kjellerup/" style="color:#C8102E">Hørup ved Kjellerup</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -134,12 +135,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -152,8 +162,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

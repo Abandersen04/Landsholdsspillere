@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,23 +115,23 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/daniel-jensen-4228/" style="color:#C8102E;font-weight:500">Daniel Jensen</a></td><td style="text-align:center">M</td><td style="text-align:center">52</td><td style="text-align:center">3</td><td>25. juni 1979</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/cecilie-sandvej-5365/" style="color:#C8102E;font-weight:500">Cecilie Sandvej</a></td><td style="text-align:center">K</td><td style="text-align:center">36</td><td style="text-align:center">1</td><td>13. juni 1990</td><td><a href="/by/broendby/" style="color:#C8102E">Brøndby</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/simon-poulsen-4736/" style="color:#C8102E;font-weight:500">Simon Poulsen</a></td><td style="text-align:center">M</td><td style="text-align:center">31</td><td style="text-align:center">–</td><td>7. oktober 1984</td><td><a href="/by/soenderborg/" style="color:#C8102E">Sønderborg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/alexander-bah-7784/" style="color:#C8102E;font-weight:500">Alexander Bah</a></td><td style="text-align:center">M</td><td style="text-align:center">25</td><td style="text-align:center">1</td><td>9. december 1997</td><td><a href="/by/aarslev/" style="color:#C8102E">Årslev</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/niki-zimling-4691/" style="color:#C8102E;font-weight:500">Niki Zimling</a></td><td style="text-align:center">M</td><td style="text-align:center">24</td><td style="text-align:center">1</td><td>19. april 1985</td><td><a href="/by/taarnby/" style="color:#C8102E">Tårnby</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carl-bertelsen-3107/" style="color:#C8102E;font-weight:500">Carl Bertelsen</a></td><td style="text-align:center">M</td><td style="text-align:center">20</td><td style="text-align:center">9</td><td>15. november 1937</td><td><a href="/by/haderslev/" style="color:#C8102E">Haderslev</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/helle-nielsen-4379/" style="color:#C8102E;font-weight:500">Helle Nielsen</a></td><td style="text-align:center">K</td><td style="text-align:center">20</td><td style="text-align:center">1</td><td>19. februar 1982</td><td><a href="/by/vejle/" style="color:#C8102E">Vejle</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/lasse-vibe-7164/" style="color:#C8102E;font-weight:500">Lasse Vibe</a></td><td style="text-align:center">M</td><td style="text-align:center">11</td><td style="text-align:center">1</td><td>22. februar 1987</td><td><a href="/by/tranbjerg/" style="color:#C8102E">Tranbjerg</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/sif-rykaer-5295/" style="color:#C8102E;font-weight:500">Sif Rykær</a></td><td style="text-align:center">K</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>16. januar 1988</td><td><a href="/by/haderslev/" style="color:#C8102E">Haderslev</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/johnny-thomsen-6696/" style="color:#C8102E;font-weight:500">Johnny Thomsen</a></td><td style="text-align:center">M</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>26. februar 1982</td><td><a href="/by/fredericia/" style="color:#C8102E">Fredericia</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/johan-absalonsen-4682/" style="color:#C8102E;font-weight:500">Johan Absalonsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>16. september 1985</td><td><a href="/by/flemloese/" style="color:#C8102E">Flemløse</a></td></tr>
-<tr data-gender="kvinde"><td><a href="/spiller/mia-maria-kjaersgaard-andersen-5589/" style="color:#C8102E;font-weight:500">Mia-Maria Kjærsgaard-Andersen</a></td><td style="text-align:center">K</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>19. januar 1989</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/carsten-dethlefsen-4077/" style="color:#C8102E;font-weight:500">Carsten Dethlefsen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>18. januar 1969</td><td><a href="/by/hamborg/" style="color:#C8102E">Hamborg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/peter-nymann-mikkelsen-5910/" style="color:#C8102E;font-weight:500">Peter Nymann Mikkelsen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>22. august 1982</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/nicolaj-thomsen-6916/" style="color:#C8102E;font-weight:500">Nicolaj Thomsen</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>8. maj 1993</td><td><a href="/by/skagen/" style="color:#C8102E">Skagen</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/mikael-uhre-7781/" style="color:#C8102E;font-weight:500">Mikael Uhre</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>30. september 1994</td><td><a href="/by/ribe/" style="color:#C8102E">Ribe</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/anders-foenss-8029/" style="color:#C8102E;font-weight:500">Anders Fønss</a></td><td style="text-align:center">M</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>20. juni 1988</td><td><a href="/by/kerteminde/" style="color:#C8102E">Kerteminde</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/daniel-jensen-4228/" style="color:#C8102E;font-weight:500">Daniel Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">52</td><td style="text-align:center">3</td><td>25. juni 1979</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/cecilie-sandvej-5365/" style="color:#C8102E;font-weight:500">Cecilie Sandvej</a></td><td style="text-align:center">–</td><td style="text-align:center">36</td><td style="text-align:center">1</td><td>13. juni 1990</td><td><a href="/by/broendby/" style="color:#C8102E">Brøndby</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/simon-poulsen-4736/" style="color:#C8102E;font-weight:500">Simon Poulsen</a></td><td style="text-align:center">–</td><td style="text-align:center">31</td><td style="text-align:center">–</td><td>7. oktober 1984</td><td><a href="/by/soenderborg/" style="color:#C8102E">Sønderborg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/alexander-bah-7784/" style="color:#C8102E;font-weight:500">Alexander Bah</a></td><td style="text-align:center">–</td><td style="text-align:center">25</td><td style="text-align:center">1</td><td>9. december 1997</td><td><a href="/by/aarslev/" style="color:#C8102E">Årslev</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/niki-zimling-4691/" style="color:#C8102E;font-weight:500">Niki Zimling</a></td><td style="text-align:center">–</td><td style="text-align:center">24</td><td style="text-align:center">1</td><td>19. april 1985</td><td><a href="/by/taarnby/" style="color:#C8102E">Tårnby</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carl-bertelsen-3107/" style="color:#C8102E;font-weight:500">Carl Bertelsen</a></td><td style="text-align:center">–</td><td style="text-align:center">20</td><td style="text-align:center">9</td><td>15. november 1937</td><td><a href="/by/haderslev/" style="color:#C8102E">Haderslev</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/helle-nielsen-4379/" style="color:#C8102E;font-weight:500">Helle Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">20</td><td style="text-align:center">1</td><td>19. februar 1982</td><td><a href="/by/vejle/" style="color:#C8102E">Vejle</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/lasse-vibe-7164/" style="color:#C8102E;font-weight:500">Lasse Vibe</a></td><td style="text-align:center">–</td><td style="text-align:center">11</td><td style="text-align:center">1</td><td>22. februar 1987</td><td><a href="/by/tranbjerg/" style="color:#C8102E">Tranbjerg</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/sif-rykaer-5295/" style="color:#C8102E;font-weight:500">Sif Rykær</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">–</td><td>16. januar 1988</td><td><a href="/by/haderslev/" style="color:#C8102E">Haderslev</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/johnny-thomsen-6696/" style="color:#C8102E;font-weight:500">Johnny Thomsen</a></td><td style="text-align:center">–</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>26. februar 1982</td><td><a href="/by/fredericia/" style="color:#C8102E">Fredericia</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/johan-absalonsen-4682/" style="color:#C8102E;font-weight:500">Johan Absalonsen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">1</td><td>16. september 1985</td><td><a href="/by/flemloese/" style="color:#C8102E">Flemløse</a></td></tr>
+<tr data-gender="kvinde" data-barndom="0"><td><a href="/spiller/mia-maria-kjaersgaard-andersen-5589/" style="color:#C8102E;font-weight:500">Mia-Maria Kjærsgaard-Andersen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>19. januar 1989</td><td><a href="/by/aarhus/" style="color:#C8102E">Aarhus</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/carsten-dethlefsen-4077/" style="color:#C8102E;font-weight:500">Carsten Dethlefsen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>18. januar 1969</td><td><a href="/by/hamborg/" style="color:#C8102E">Hamborg</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/peter-nymann-mikkelsen-5910/" style="color:#C8102E;font-weight:500">Peter Nymann Mikkelsen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>22. august 1982</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/nicolaj-thomsen-6916/" style="color:#C8102E;font-weight:500">Nicolaj Thomsen</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>8. maj 1993</td><td><a href="/by/skagen/" style="color:#C8102E">Skagen</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/mikael-uhre-7781/" style="color:#C8102E;font-weight:500">Mikael Uhre</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>30. september 1994</td><td><a href="/by/ribe/" style="color:#C8102E">Ribe</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/anders-foenss-8029/" style="color:#C8102E;font-weight:500">Anders Fønss</a></td><td style="text-align:center">–</td><td style="text-align:center">1</td><td style="text-align:center">–</td><td>20. juni 1988</td><td><a href="/by/kerteminde/" style="color:#C8102E">Kerteminde</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -145,12 +146,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -163,8 +173,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

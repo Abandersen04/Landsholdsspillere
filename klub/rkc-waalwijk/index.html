@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,10 +113,10 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/dennis-rommedahl-4204/" style="color:#C8102E;font-weight:500">Dennis Rommedahl</a></td><td style="text-align:center">M</td><td style="text-align:center">126</td><td style="text-align:center">21</td><td>22. juli 1978</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/michael-krohn-dehli-4704/" style="color:#C8102E;font-weight:500">Michael Krohn-Dehli</a></td><td style="text-align:center">M</td><td style="text-align:center">59</td><td style="text-align:center">6</td><td>6. juni 1983</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/birger-jensen-3539/" style="color:#C8102E;font-weight:500">Birger Jensen</a></td><td style="text-align:center">M</td><td style="text-align:center">19</td><td style="text-align:center">–</td><td>1. marts 1951</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/mika-biereth-8078/" style="color:#C8102E;font-weight:500">Mika Biereth</a></td><td style="text-align:center">M</td><td style="text-align:center">9</td><td style="text-align:center">1</td><td>8. februar 2003</td><td><a href="/by/london/" style="color:#C8102E">London</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/dennis-rommedahl-4204/" style="color:#C8102E;font-weight:500">Dennis Rommedahl</a></td><td style="text-align:center">–</td><td style="text-align:center">126</td><td style="text-align:center">21</td><td>22. juli 1978</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/michael-krohn-dehli-4704/" style="color:#C8102E;font-weight:500">Michael Krohn-Dehli</a></td><td style="text-align:center">–</td><td style="text-align:center">59</td><td style="text-align:center">6</td><td>6. juni 1983</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/birger-jensen-3539/" style="color:#C8102E;font-weight:500">Birger Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">19</td><td style="text-align:center">–</td><td>1. marts 1951</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/mika-biereth-8078/" style="color:#C8102E;font-weight:500">Mika Biereth</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">1</td><td>8. februar 2003</td><td><a href="/by/london/" style="color:#C8102E">London</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -130,12 +131,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -148,8 +158,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

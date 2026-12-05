@@ -101,12 +101,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -114,16 +115,16 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/jon-dahl-tomasson-1571/" style="color:#C8102E;font-weight:500">Jon Dahl Tomasson</a></td><td style="text-align:center">M</td><td style="text-align:center">112</td><td style="text-align:center">52</td><td>29. august 1976</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/daniel-jensen-4228/" style="color:#C8102E;font-weight:500">Daniel Jensen</a></td><td style="text-align:center">M</td><td style="text-align:center">52</td><td style="text-align:center">3</td><td>25. juni 1979</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/lasse-schone-4905/" style="color:#C8102E;font-weight:500">Lasse Schöne</a></td><td style="text-align:center">M</td><td style="text-align:center">51</td><td style="text-align:center">3</td><td>27. maj 1986</td><td><a href="/by/taastrup/" style="color:#C8102E">Taastrup</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/jakob-poulsen-4536/" style="color:#C8102E;font-weight:500">Jakob Poulsen</a></td><td style="text-align:center">M</td><td style="text-align:center">35</td><td style="text-align:center">2</td><td>7. juli 1983</td><td><a href="/by/varde/" style="color:#C8102E">Varde</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/anders-dreyer-7433/" style="color:#C8102E;font-weight:500">Anders Dreyer</a></td><td style="text-align:center">M</td><td style="text-align:center">9</td><td style="text-align:center">3</td><td>2. maj 1998</td><td><a href="/by/bramming/" style="color:#C8102E">Bramming</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/marc-nygaard-4209/" style="color:#C8102E;font-weight:500">Marc Nygaard</a></td><td style="text-align:center">M</td><td style="text-align:center">7</td><td style="text-align:center">–</td><td>1. september 1976</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/ole-tobiasen-2291/" style="color:#C8102E;font-weight:500">Ole Tobiasen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>8. juli 1975</td><td><a href="/by/amager/" style="color:#C8102E">Amager</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/hjalte-bo-noerregaard-4348/" style="color:#C8102E;font-weight:500">Hjalte Bo Nørregaard</a></td><td style="text-align:center">M</td><td style="text-align:center">4</td><td style="text-align:center">–</td><td>8. april 1981</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/tommy-kristiansen-3713/" style="color:#C8102E;font-weight:500">Tommy Kristiansen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>8. oktober 1953</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/allan-k-jepsen-4263/" style="color:#C8102E;font-weight:500">Allan K. Jepsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>4. juli 1977</td><td><a href="/by/kolding/" style="color:#C8102E">Kolding</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/jon-dahl-tomasson-1571/" style="color:#C8102E;font-weight:500">Jon Dahl Tomasson</a></td><td style="text-align:center">–</td><td style="text-align:center">112</td><td style="text-align:center">52</td><td>29. august 1976</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/daniel-jensen-4228/" style="color:#C8102E;font-weight:500">Daniel Jensen</a></td><td style="text-align:center">–</td><td style="text-align:center">52</td><td style="text-align:center">3</td><td>25. juni 1979</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/lasse-schone-4905/" style="color:#C8102E;font-weight:500">Lasse Schöne</a></td><td style="text-align:center">–</td><td style="text-align:center">51</td><td style="text-align:center">3</td><td>27. maj 1986</td><td><a href="/by/taastrup/" style="color:#C8102E">Taastrup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/jakob-poulsen-4536/" style="color:#C8102E;font-weight:500">Jakob Poulsen</a></td><td style="text-align:center">–</td><td style="text-align:center">35</td><td style="text-align:center">2</td><td>7. juli 1983</td><td><a href="/by/varde/" style="color:#C8102E">Varde</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/anders-dreyer-7433/" style="color:#C8102E;font-weight:500">Anders Dreyer</a></td><td style="text-align:center">–</td><td style="text-align:center">9</td><td style="text-align:center">3</td><td>2. maj 1998</td><td><a href="/by/bramming/" style="color:#C8102E">Bramming</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/marc-nygaard-4209/" style="color:#C8102E;font-weight:500">Marc Nygaard</a></td><td style="text-align:center">–</td><td style="text-align:center">7</td><td style="text-align:center">–</td><td>1. september 1976</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/ole-tobiasen-2291/" style="color:#C8102E;font-weight:500">Ole Tobiasen</a></td><td style="text-align:center">–</td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>8. juli 1975</td><td><a href="/by/amager/" style="color:#C8102E">Amager</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/hjalte-bo-noerregaard-4348/" style="color:#C8102E;font-weight:500">Hjalte Bo Nørregaard</a></td><td style="text-align:center">–</td><td style="text-align:center">4</td><td style="text-align:center">–</td><td>8. april 1981</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/tommy-kristiansen-3713/" style="color:#C8102E;font-weight:500">Tommy Kristiansen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>8. oktober 1953</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/allan-k-jepsen-4263/" style="color:#C8102E;font-weight:500">Allan K. Jepsen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>4. juli 1977</td><td><a href="/by/kolding/" style="color:#C8102E">Kolding</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -138,12 +139,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -156,8 +166,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

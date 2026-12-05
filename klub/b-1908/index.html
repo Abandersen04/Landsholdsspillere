@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,10 +113,10 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/pauli-joergensen-2514/" style="color:#C8102E;font-weight:500">Pauli Jørgensen</a></td><td style="text-align:center">M</td><td style="text-align:center">47</td><td style="text-align:center">44</td><td>4. december 1905</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/miklos-molnar-1244/" style="color:#C8102E;font-weight:500">Miklos Molnar</a></td><td style="text-align:center">M</td><td style="text-align:center">18</td><td style="text-align:center">2</td><td>10. april 1970</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/ole-tobiasen-2291/" style="color:#C8102E;font-weight:500">Ole Tobiasen</a></td><td style="text-align:center">M</td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>8. juli 1975</td><td><a href="/by/amager/" style="color:#C8102E">Amager</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/michael-jakobsen-4686/" style="color:#C8102E;font-weight:500">Michael Jakobsen</a></td><td style="text-align:center">M</td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>2. januar 1986</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/pauli-joergensen-2514/" style="color:#C8102E;font-weight:500">Pauli Jørgensen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">47</td><td style="text-align:center">44</td><td>4. december 1905</td><td><a href="/by/frederiksberg/" style="color:#C8102E">Frederiksberg</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/miklos-molnar-1244/" style="color:#C8102E;font-weight:500">Miklos Molnar</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">18</td><td style="text-align:center">2</td><td>10. april 1970</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/ole-tobiasen-2291/" style="color:#C8102E;font-weight:500">Ole Tobiasen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">6</td><td style="text-align:center">1</td><td>8. juli 1975</td><td><a href="/by/amager/" style="color:#C8102E">Amager</a></td></tr>
+<tr data-gender="mand" data-barndom="1"><td><a href="/spiller/michael-jakobsen-4686/" style="color:#C8102E;font-weight:500">Michael Jakobsen</a></td><td style="text-align:center"><span style="color:#C8102E;font-weight:700">✓</span></td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>2. januar 1986</td><td><a href="/by/koebenhavn/" style="color:#C8102E">København</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -130,12 +131,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -148,8 +158,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';

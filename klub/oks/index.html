@@ -99,12 +99,13 @@
       <button class="pill active" onclick="filterGender('alle', this)">Alle</button>
       <button class="pill" onclick="filterGender('mand', this)">Mænd</button>
       <button class="pill" onclick="filterGender('kvinde', this)">Kvinder</button>
+      <button class="pill" onclick="toggleBarndom(this)" style="margin-left:auto">Kun barndomsklub</button>
     </div>
     <table id="spillertabel">
       <thead>
         <tr>
           <th onclick="sortTable(0)">Spiller</th>
-          <th style="text-align:center" onclick="sortTable(1)">Køn</th>
+          <th style="text-align:center" onclick="sortTable(1)">Barndomsklub</th>
           <th style="text-align:center" onclick="sortTable(2)">Kampe</th>
           <th style="text-align:center" onclick="sortTable(3)">Mål</th>
           <th class="hide-mobile" onclick="sortTable(4)">Fødselsdato</th>
@@ -112,10 +113,10 @@
         </tr>
       </thead>
       <tbody id="tbody">
-<tr data-gender="mand"><td><a href="/spiller/allan-hansen-3694/" style="color:#C8102E;font-weight:500">Allan Hansen</a></td><td style="text-align:center">M</td><td style="text-align:center">16</td><td style="text-align:center">3</td><td>21. april 1956</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/vilhelm-munk-nielsen-3818/" style="color:#C8102E;font-weight:500">Vilhelm Munk Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>30. december 1955</td><td><a href="/by/ullerslev/" style="color:#C8102E">Ullerslev</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/poul-andersen-3758/" style="color:#C8102E;font-weight:500">Poul Andersen</a></td><td style="text-align:center">M</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>28. november 1953</td><td><a href="/by/otterup/" style="color:#C8102E">Otterup</a></td></tr>
-<tr data-gender="mand"><td><a href="/spiller/allan-nielsen-4018/" style="color:#C8102E;font-weight:500">Allan Nielsen</a></td><td style="text-align:center">M</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>8. april 1953</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/allan-hansen-3694/" style="color:#C8102E;font-weight:500">Allan Hansen</a></td><td style="text-align:center">–</td><td style="text-align:center">16</td><td style="text-align:center">3</td><td>21. april 1956</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/vilhelm-munk-nielsen-3818/" style="color:#C8102E;font-weight:500">Vilhelm Munk Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">5</td><td style="text-align:center">–</td><td>30. december 1955</td><td><a href="/by/ullerslev/" style="color:#C8102E">Ullerslev</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/poul-andersen-3758/" style="color:#C8102E;font-weight:500">Poul Andersen</a></td><td style="text-align:center">–</td><td style="text-align:center">3</td><td style="text-align:center">–</td><td>28. november 1953</td><td><a href="/by/otterup/" style="color:#C8102E">Otterup</a></td></tr>
+<tr data-gender="mand" data-barndom="0"><td><a href="/spiller/allan-nielsen-4018/" style="color:#C8102E;font-weight:500">Allan Nielsen</a></td><td style="text-align:center">–</td><td style="text-align:center">2</td><td style="text-align:center">–</td><td>8. april 1953</td><td><a href="/by/odense/" style="color:#C8102E">Odense</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -130,12 +131,21 @@
 
 <script>
 let currentGender = 'alle';
+let onlyBarndom = false;
 let sortCol = 2, sortAsc = false;
 
 function filterGender(g, btn) {
   currentGender = g;
-  document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-row .pill').forEach(b => {
+    if (b.textContent !== 'Kun barndomsklub') b.classList.remove('active');
+  });
   btn.classList.add('active');
+  renderTable();
+}
+
+function toggleBarndom(btn) {
+  onlyBarndom = !onlyBarndom;
+  btn.classList.toggle('active', onlyBarndom);
   renderTable();
 }
 
@@ -148,8 +158,10 @@ function sortTable(col) {
 function renderTable() {
   const tbody = document.getElementById('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const visible = rows.filter(r => currentGender === 'alle' || r.dataset.gender === currentGender);
-  const hidden  = rows.filter(r => currentGender !== 'alle' && r.dataset.gender !== currentGender);
+  const matches = r => (currentGender === 'alle' || r.dataset.gender === currentGender)
+                     && (!onlyBarndom || r.dataset.barndom === '1');
+  const visible = rows.filter(matches);
+  const hidden  = rows.filter(r => !matches(r));
 
   visible.sort((a, b) => {
     const av = a.cells[sortCol]?.textContent.trim() || '';
