@@ -1350,14 +1350,22 @@
     "n_goals": "5",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jespergr%C3%B8nkj%C3%A6r%20%28cropped%29.JPG",
     "gender": "mand",
-    "klubnavn": "Thisted FC",
-    "latitude": "56.969031",
-    "longitude": "8.701213",
-    "klub_logo": "logos/klub_351.png",
+    "klubnavn": "Fodboldklubben B67",
+    "latitude": "64.18063",
+    "longitude": "-51.73186",
+    "klub_logo": "logos/klub_custom_fodboldklubben-b67.png",
     "klub_website": "https://www.dbu.dk/resultater/klub/351/klubinfo",
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/351/klubinfo",
     "region": null,
     "allClubs": [
+      {
+        "klub_id": null,
+        "klubnavn": "Fodboldklubben B67",
+        "latitude": 64.18063,
+        "longitude": -51.73186,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_custom_fodboldklubben-b67.png"
+      },
       {
         "klub_id": "2",
         "klubnavn": "AaB",
@@ -1365,14 +1373,6 @@
         "longitude": 10.0196,
         "is_earliest": false,
         "klub_logo": "logos/klub_2.png"
-      },
-      {
-        "klub_id": "351",
-        "klubnavn": "Thisted FC",
-        "latitude": 56.969,
-        "longitude": 8.7012,
-        "is_earliest": true,
-        "klub_logo": "logos/klub_351.png"
       },
       {
         "klub_id": null,
@@ -1421,6 +1421,14 @@
         "longitude": -0.1908,
         "is_earliest": false,
         "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cc/Chelsea_FC.svg/250px-Chelsea_FC.svg.png"
+      },
+      {
+        "klub_id": "351",
+        "klubnavn": "Thisted FC",
+        "latitude": 56.969,
+        "longitude": 8.7012,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_351.png"
       }
     ],
     "years_played": [
@@ -1437,7 +1445,10 @@
       2010
     ],
     "_manual_fields": [
-      "allClubs"
+      "allClubs",
+      "klubnavn",
+      "latitude",
+      "longitude"
     ]
   },
   {
@@ -4349,10 +4360,29 @@
         "longitude": 12.4948,
         "is_earliest": true,
         "klub_logo": "logos/klub_1567.png"
+      },
+      {
+        "klub_id": "1366",
+        "klubnavn": "FC Sport Saint Petersburg",
+        "latitude": 59.913554,
+        "longitude": 30.348066,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_custom_fc-sport-saint-petersburg.png"
+      },
+      {
+        "klub_id": null,
+        "klubnavn": "Neva Sankt-Peterburg",
+        "latitude": 59.904575,
+        "longitude": 30.310779,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_custom_neva-sankt-peterburg.png"
       }
     ],
     "years_played": [
       1912
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -20540,10 +20570,10 @@
     "n_goals": "0",
     "image": null,
     "gender": "mand",
-    "klubnavn": "B1913",
-    "latitude": "55.368644",
-    "longitude": "10.428177",
-    "klub_logo": "logos/klub_1365.png",
+    "klubnavn": "Boldklubben Frem (Bolbro)",
+    "latitude": "55.391056",
+    "longitude": "10.358875",
+    "klub_logo": null,
     "klub_website": "http://www.b1913.dk/",
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1365/klubinfo",
     "region": "Region Syddanmark",
@@ -20553,17 +20583,21 @@
     ],
     "allClubs": [
       {
-        "klub_id": "1365",
-        "klubnavn": "B1913",
-        "latitude": 55.368644,
-        "longitude": 10.428177,
+        "klub_id": null,
+        "klubnavn": "Boldklubben Frem (Bolbro)",
+        "latitude": 55.391056,
+        "longitude": 10.358875,
         "is_earliest": true,
-        "klub_logo": "logos/klub_1365.png"
+        "klub_logo": null
       }
     ],
     "_manual_fields": [
-      "allClubs"
-    ]
+      "allClubs",
+      "klubnavn",
+      "latitude",
+      "longitude"
+    ],
+    "klub_id": null
   },
   {
     "playerLabel": "Hans Jørgen Christiansen",
@@ -25697,12 +25731,23 @@
         "longitude": 11.3643,
         "is_earliest": false,
         "klub_logo": "logos/klub_1229.png"
+      },
+      {
+        "klub_id": null,
+        "klubnavn": "B.67",
+        "latitude": 55.387455,
+        "longitude": 10.432303,
+        "is_earliest": false,
+        "klub_logo": "logos/klub_custom_b-67.jpeg"
       }
     ],
     "years_played": [
       1975,
       1977,
       1978
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -26628,14 +26673,6 @@
         "longitude": 10.4083,
         "is_earliest": false,
         "klub_logo": null
-      },
-      {
-        "klub_id": "1366",
-        "klubnavn": "B 67",
-        "latitude": null,
-        "longitude": null,
-        "is_earliest": false,
-        "klub_logo": null
       }
     ],
     "years_played": [
@@ -26646,7 +26683,10 @@
       1984,
       1985
     ],
-    "klub_id": "1378"
+    "klub_id": "1378",
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Gert Jørgensen",
@@ -35260,14 +35300,22 @@
     "n_goals": "0",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bo%20Svensson%20Guntersblum%20in%202022%20%28cropped%29.jpg",
     "gender": "mand",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/FC_Copenhagen_logo.svg/330px-FC_Copenhagen_logo.svg.png",
-    "klub_website": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
-    "region": "Region Nordjylland",
+    "klubnavn": "Kjøbenhavns Boldklub",
+    "latitude": "55.6782",
+    "longitude": "12.4948",
+    "klub_logo": "logos/klub_1567.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "region": null,
     "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.6782,
+        "longitude": 12.4948,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      },
       {
         "klub_id": "1567",
         "klubnavn": "Kjøbenhavns Boldklub",
@@ -35293,11 +35341,11 @@
         "klub_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1._FSV_Mainz_05_logo.svg/330px-1._FSV_Mainz_05_logo.svg.png"
       },
       {
-        "klub_id": null,
+        "klub_id": "3710",
         "klubnavn": "FC København",
         "latitude": 55.7036,
         "longitude": 12.5718,
-        "is_earliest": true,
+        "is_earliest": false,
         "klub_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/FC_Copenhagen_logo.svg/330px-FC_Copenhagen_logo.svg.png"
       }
     ],
@@ -35308,8 +35356,10 @@
     "_manual_fields": [
       "allClubs",
       "latitude",
-      "longitude"
-    ]
+      "longitude",
+      "klubnavn"
+    ],
+    "klub_id": "1567"
   },
   {
     "playerLabel": "Daniel Jensen",
@@ -57201,21 +57251,21 @@
     "n_goals": "5",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline%20Smidt%20Nielsen%202014%20%28cropped%29.jpg",
     "gender": "kvinde",
-    "klubnavn": "B1913",
-    "latitude": "55.368644",
-    "longitude": "10.428177",
-    "klub_logo": "logos/klub_1365.png",
-    "klub_website": "https://www.dbu.dk/resultater/klub/1365/klubinfo",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1365/klubinfo",
+    "klubnavn": "Holluf Pile-Tornbjerg IF",
+    "latitude": "55.366443",
+    "longitude": "10.447998",
+    "klub_logo": null,
+    "klub_website": "https://www.dbu.dk/resultater/klub/1411//klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1411//klubinfo",
     "region": "Region Syddanmark",
     "allClubs": [
       {
-        "klub_id": "1365",
-        "klubnavn": "B1913",
-        "latitude": 55.3686,
-        "longitude": 10.4282,
+        "klub_id": "1411/",
+        "klubnavn": "Holluf Pile-Tornbjerg IF",
+        "latitude": 55.366443,
+        "longitude": 10.447998,
         "is_earliest": true,
-        "klub_logo": "logos/klub_1365.png"
+        "klub_logo": null
       },
       {
         "klub_id": "1458",
@@ -57248,6 +57298,13 @@
       2014,
       2016,
       2018
+    ],
+    "klub_id": "1411/",
+    "_manual_fields": [
+      "klubnavn",
+      "latitude",
+      "longitude",
+      "allClubs"
     ]
   },
   {
@@ -62510,21 +62567,21 @@
     "n_goals": "0",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mads%20Roerslev.jpg",
     "gender": "mand",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "logos/klub_3710.png",
-    "klub_website": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
+    "klubnavn": "Kjøbenhavns Boldklub",
+    "latitude": "55.6782",
+    "longitude": "12.4948",
+    "klub_logo": "logos/klub_1567.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
     "region": "Region Hovedstaden",
     "allClubs": [
       {
-        "klub_id": "3710",
-        "klubnavn": "FC København",
-        "latitude": 55.7036,
-        "longitude": 12.5718,
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.6782,
+        "longitude": 12.4948,
         "is_earliest": true,
-        "klub_logo": "logos/klub_3710.png"
+        "klub_logo": "logos/klub_1567.png"
       },
       {
         "klub_id": "3733",
@@ -62572,8 +62629,11 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
-    ]
+      "longitude",
+      "klubnavn",
+      "allClubs"
+    ],
+    "klub_id": "1567"
   },
   {
     "playerLabel": "Mads Hermansen",
@@ -64510,21 +64570,21 @@
     "n_goals": "0",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Kristiansen%2024082024%20%283%29.jpg",
     "gender": "mand",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "logos/klub_3710.png",
-    "klub_website": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
+    "klubnavn": "Kjøbenhavns Boldklub",
+    "latitude": "55.6782",
+    "longitude": "12.4948",
+    "klub_logo": "logos/klub_1567.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
     "region": "Region Hovedstaden",
     "allClubs": [
       {
-        "klub_id": "3710",
-        "klubnavn": "FC København",
-        "latitude": 55.7036,
-        "longitude": 12.5718,
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.6782,
+        "longitude": 12.4948,
         "is_earliest": true,
-        "klub_logo": "logos/klub_3710.png"
+        "klub_logo": "logos/klub_1567.png"
       },
       {
         "klub_id": null,
@@ -64550,8 +64610,11 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
-    ]
+      "longitude",
+      "klubnavn",
+      "allClubs"
+    ],
+    "klub_id": "1567"
   },
   {
     "playerLabel": "Kathrine Kühl",
@@ -66208,14 +66271,22 @@
     "n_goals": "0",
     "image": null,
     "gender": "mand",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "logos/klub_3710.png",
-    "klub_website": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
-    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/3710/klubinfo",
+    "klubnavn": "Kjøbenhavns Boldklub",
+    "latitude": "55.6782",
+    "longitude": "12.4948",
+    "klub_logo": "logos/klub_1567.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
     "region": "Region Hovedstaden",
     "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.6782,
+        "longitude": 12.4948,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      },
       {
         "klub_id": "3702",
         "klubnavn": "FC Nordsjælland",
@@ -66223,14 +66294,6 @@
         "longitude": 12.3514,
         "is_earliest": false,
         "klub_logo": "logos/klub_3702.png"
-      },
-      {
-        "klub_id": "3710",
-        "klubnavn": "FC København",
-        "latitude": 55.7036,
-        "longitude": 12.5718,
-        "is_earliest": true,
-        "klub_logo": "logos/klub_3710.png"
       },
       {
         "klub_id": null,
@@ -66254,8 +66317,11 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
-    ]
+      "longitude",
+      "klubnavn",
+      "allClubs"
+    ],
+    "klub_id": "1567"
   },
   {
     "playerLabel": "Filip Jørgensen",
@@ -68169,21 +68235,20 @@
     "lat": "55.6912848332986",
     "lon": "12.4806530853471",
     "region": "Region Hovedstaden",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "logos/klub_3710.png",
-    "klub_website": "",
-    "klub_dbu_url": "",
+    "klubnavn": "Frederiksberg Alliancen 2000",
+    "latitude": "55.674554",
+    "longitude": "12.494647",
+    "klub_logo": "logos/klub_custom_frederiksberg-alliancen-2000.jpg",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1546/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1546/klubinfo",
     "allClubs": [
       {
-        "klub_id": "3710",
-        "klubnavn": "FC København",
-        "latitude": 55.7036,
-        "longitude": 12.5718,
+        "klub_id": "1546",
+        "klubnavn": "Frederiksberg Alliancen 2000",
+        "latitude": 55.674554,
+        "longitude": 12.494647,
         "is_earliest": true,
-        "klub_logo": "logos/klub_3710.png",
-        "team_qid": null
+        "klub_logo": "logos/klub_custom_frederiksberg-alliancen-2000.jpg"
       },
       {
         "klub_id": "3699",
@@ -68195,7 +68260,7 @@
         "team_qid": null
       },
       {
-        "klub_id": "",
+        "klub_id": null,
         "klubnavn": "VfL Wolfsburg",
         "latitude": 52.4231,
         "longitude": 10.7872,
@@ -68213,7 +68278,7 @@
         "team_qid": null
       },
       {
-        "klub_id": "",
+        "klub_id": null,
         "klubnavn": "FC Red Bull Salzburg",
         "latitude": 47.8,
         "longitude": 13.045,
@@ -68229,10 +68294,12 @@
     "wikipediaURL_da": "",
     "wikipediaURL_en": "",
     "klubnavn_original": "FC København",
-    "klub_id": "3710",
+    "klub_id": "1546",
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "klubnavn",
+      "allClubs"
     ]
   },
   {
@@ -68246,21 +68313,20 @@
     "lat": "56.156388888",
     "lon": "10.209722222",
     "region": "",
-    "klubnavn": "FC København",
-    "latitude": "55.7036",
-    "longitude": "12.5718",
-    "klub_logo": "logos/klub_3710.png",
-    "klub_website": "",
-    "klub_dbu_url": "",
+    "klubnavn": "Kjøbenhavns Boldklub",
+    "latitude": "55.6782",
+    "longitude": "12.4948",
+    "klub_logo": "logos/klub_1567.png",
+    "klub_website": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
+    "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1567/klubinfo",
     "allClubs": [
       {
-        "klub_id": "3710",
-        "klubnavn": "FC København",
-        "latitude": 55.7036,
-        "longitude": 12.5718,
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.6782,
+        "longitude": 12.4948,
         "is_earliest": true,
-        "klub_logo": "logos/klub_3710.png",
-        "team_qid": null
+        "klub_logo": "logos/klub_1567.png"
       },
       {
         "klub_id": "",
@@ -68297,10 +68363,12 @@
     "wikipediaURL_da": "https://da.wikipedia.org/wiki/William_Osula",
     "wikipediaURL_en": "https://en.wikipedia.org/wiki/William_Osula",
     "klubnavn_original": "FC København",
-    "klub_id": "3710",
+    "klub_id": "1567",
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "klubnavn",
+      "allClubs"
     ]
   },
   {
