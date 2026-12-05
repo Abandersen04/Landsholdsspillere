@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mette Odgaard – 10 kampe, 2 mål | Landsholdskortet</title>
-  <meta name="description" content="Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: . Fødested: .">
+  <meta name="description" content="Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: Sydmors IF. Fødested: Morsø.">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Mette Odgaard – 10 kampe, 2 mål | Landsholdskortet">
-  <meta property="og:description" content="Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: . Fødested: .">
+  <meta property="og:description" content="Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: Sydmors IF. Fødested: Morsø.">
   <meta property="og:url" content="https://landsholdskortet.dk/spiller/mette-odgaard-4480/">
   <meta property="og:image" content="https://landsholdskortet.dk/og-image.png">
   <link rel="canonical" href="https://landsholdskortet.dk/spiller/mette-odgaard-4480/">
@@ -20,9 +20,13 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mette Odgaard",
-  "description": "Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: . Fødested: .",
+  "description": "Mette Odgaard spillede 10 A-landskampe og scorede 2 mål for Danmark. Barndomsklub: Sydmors IF. Fødested: Morsø.",
   "url": "https://landsholdskortet.dk/spiller/mette-odgaard-4480/",
-  "birthDate": "16-05-1962"
+  "birthDate": "16-05-1962",
+  "birthPlace": {
+    "@type": "Place",
+    "name": "Morsø"
+  }
 }
   </script>
   <script type="application/ld+json">
@@ -103,7 +107,7 @@
     
     <div class="hero-info">
       <h1>Mette Odgaard</h1>
-      <div class="hero-meta">Kvinde · 16-05-1962</div>
+      <div class="hero-meta">Kvinde · Region Midtjylland · Født: <a href="/by/morsoe/" style="color:#c0392b">Morsø</a> · 16-05-1962 · Barndomsklub: <a href="/klub/sydmors-if/" style="color:#c0392b">Sydmors IF</a></div>
       <div class="stats">
         <div class="stat"><div class="stat-n">1985</div><div class="stat-l">Debut</div></div>
         <div class="stat"><div class="stat-n">10</div><div class="stat-l">Kampe</div></div>
@@ -116,7 +120,7 @@
   <div id="player-map"></div>
 
   <!-- Bio-tekst -->
-  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Mette Odgaard er født den 16. maj 1962. A-landsholdskarrieren tog sin begyndelse i 1985 mod England i Caorle, Italien. Danmark sejrede 1-0. Mette Odgaard har spillet 10 kampe for det danske A-landshold og scoret 2 mål.</p>
+  <p style="background:#fff;border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:20px;font-size:15px;line-height:1.65;color:#333">Mette Odgaard kom til verden den 16. maj 1962 i <a href="/by/morsoe/" style="color:#c0392b">Morsø</a>. Mette Odgaard startede sin fodboldkarriere i <a href="/klub/sydmors-if/" style="color:#c0392b">Sydmors IF</a>. I 1985 fik Mette sin A-landsholdsdebut mod England i Caorle, Italien. En kamp som Danmark vandt 1-0. I alt nåede Mette at optræde i 10 A-landskampe.</p>
 
   <!-- Links -->
   <div class="card">
@@ -231,7 +235,7 @@
     </script>
   </div>
 
-  
+  <div class="card" style="margin-top:20px"><h2>Andre fra Sydmors IF</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/spiller/linda-brogaard-damgaard-4482/" style="display:inline-block;padding:6px 12px;background:#f5f5f5;border-radius:6px;font-size:13px;color:#1a1a1a;text-decoration:none;white-space:nowrap">Linda Brogaard Damgaard</a></div><a href="/?q=Sydmors IF" style="display:inline-block;margin-top:14px;font-size:13px;color:#c0392b">Se alle på kortet →</a></div>
 
   <div class="card" style="margin-top:20px">
     <a href="/?q=Mette Odgaard" class="btn-map">
@@ -243,8 +247,8 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
-const clubs = [];
-const birthMarker = null;
+const clubs = [{"navn": "HEI Aarhus", "lat": 56.2267, "lng": 10.2982, "barndom": false, "logo": "logos/klub_533.png"}, {"navn": "Sydmors IF", "lat": 56.71958, "lng": 8.698929, "barndom": false, "logo": "https://file.dbu.dk/images/club/346/Sydmors_IF.png"}];
+const birthMarker = {"lat": 56.802184, "lng": 8.714502, "navn": "Morsø"};
 
 const map = L.map('player-map', { zoomControl: true });
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {

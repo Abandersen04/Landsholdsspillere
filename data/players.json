@@ -1850,6 +1850,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "5453",
+        "klubnavn": "Hillerød IF",
+        "latitude": 55.944601,
+        "longitude": 12.292658,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_5453.png"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -1891,6 +1899,9 @@
       2002,
       2003,
       2004
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -2553,6 +2564,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1313",
+        "klubnavn": "Virum-Sorgenfri BK",
+        "latitude": 55.7855781,
+        "longitude": 12.4698096,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1313.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -3105,6 +3124,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "925",
+        "klubnavn": "Hjerting IF",
+        "latitude": 55.526,
+        "longitude": 8.367,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_925.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -3124,6 +3151,9 @@
     "years_played": [
       1994,
       1995
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -3635,6 +3665,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1481",
+        "klubnavn": "Sanderum BK",
+        "latitude": 55.373,
+        "longitude": 10.347,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1481.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -3649,6 +3687,9 @@
       1986,
       1987,
       1995
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -4519,6 +4560,19 @@
     "years_played": [
       1915,
       1916
+    ],
+    "allClubs": [
+      {
+        "klub_id": "944",
+        "klubnavn": "AB",
+        "latitude": 55.762623,
+        "longitude": 12.433886,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_944.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -4751,6 +4805,19 @@
       1916,
       1917,
       1918
+    ],
+    "allClubs": [
+      {
+        "klub_id": "944",
+        "klubnavn": "AB",
+        "latitude": 55.762623,
+        "longitude": 12.433886,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_944.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -5460,6 +5527,19 @@
       1920,
       1921,
       1924
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1568",
+        "klubnavn": "Kløvermarkens Forenede Boldklubber",
+        "latitude": 55.672855,
+        "longitude": 12.609978,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1568.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -6063,6 +6143,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1923
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -6222,6 +6315,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1923
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1568",
+        "klubnavn": "Kløvermarkens Forenede Boldklubber",
+        "latitude": 55.672855,
+        "longitude": 12.609978,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1568.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -6663,6 +6769,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "99024",
+        "klubnavn": "Boldklubben Velo",
+        "latitude": 55.71006975055,
+        "longitude": 12.4991579668216,
+        "is_earliest": true,
+        "klub_logo": ""
+      },
+      {
         "klub_id": "1532",
         "klubnavn": "Boldklubben af 1893",
         "latitude": 55.7138,
@@ -6673,6 +6787,9 @@
     ],
     "years_played": [
       1926
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -7327,6 +7444,19 @@
       1930,
       1931,
       1932
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -7543,6 +7673,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1932
+    ],
+    "allClubs": [
+      {
+        "klub_id": "944",
+        "klubnavn": "AB",
+        "latitude": 55.762623,
+        "longitude": 12.433886,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_944.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -7603,6 +7746,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "545",
+        "klubnavn": "Horsens fS",
+        "latitude": 55.871604,
+        "longitude": 9.858585,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_545.png"
+      },
+      {
         "klub_id": "785",
         "klubnavn": "Esbjerg fB",
         "latitude": 55.4868,
@@ -7614,6 +7765,9 @@
     "years_played": [
       1932,
       1933
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -7855,6 +8009,19 @@
       1933,
       1934,
       1935
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -8071,6 +8238,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "31",
+        "klubnavn": "Brønderslev IF",
+        "latitude": 57.2847036987705,
+        "longitude": 9.92682428486329,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_31.png"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -8090,6 +8265,9 @@
     "years_played": [
       1934,
       1936
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -8114,6 +8292,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "3718",
+        "klubnavn": "Vejle Boldklub",
+        "latitude": 55.714215,
+        "longitude": 9.5561,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3718.png"
+      },
+      {
         "klub_id": "3699",
         "klubnavn": "AGF",
         "latitude": 56.1322,
@@ -8124,6 +8310,9 @@
     ],
     "years_played": [
       1934
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -8223,6 +8412,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "210",
+        "klubnavn": "Brande IF",
+        "latitude": 55.939187,
+        "longitude": 9.118614,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_210.png"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -8235,6 +8432,9 @@
       1934,
       1935,
       1937
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -8550,6 +8750,19 @@
     "years_played": [
       1935,
       1938
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -8980,6 +9193,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1937
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1365",
+        "klubnavn": "B1913",
+        "latitude": 55.368644,
+        "longitude": 10.428177,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1365.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -9605,7 +9831,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1532",
+        "klubnavn": "Boldklubben af 1893",
+        "latitude": 55.7138,
+        "longitude": 12.5825,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1532.png"
+      }
     ]
   },
   {
@@ -10233,9 +10470,20 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
     ],
-    "klub_id": "3699"
+    "klub_id": "3699",
+    "allClubs": [
+      {
+        "klub_id": "3699",
+        "klubnavn": "AGF",
+        "latitude": 56.1322,
+        "longitude": 10.1937,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3699.png"
+      }
+    ]
   },
   {
     "playerLabel": "Carl Aage Præst",
@@ -10363,6 +10611,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1527",
+        "klubnavn": "ØB",
+        "latitude": 55.4124224000864,
+        "longitude": 10.4177561550702,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1527.png"
+      },
+      {
         "klub_id": "1532",
         "klubnavn": "Boldklubben af 1893",
         "latitude": 55.7138,
@@ -10438,6 +10694,9 @@
     "years_played": [
       1945,
       1946
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -10619,6 +10878,19 @@
     "years_played": [
       1945,
       1947
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.678209,
+        "longitude": 12.494827,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -10682,6 +10954,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1938
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.678209,
+        "longitude": 12.494827,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -11362,6 +11647,19 @@
     "region": "Region Sjælland",
     "years_played": [
       1946
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1569",
+        "klubnavn": "KFUMs Boldklub",
+        "latitude": 55.725743,
+        "longitude": 12.533731,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1569.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -12007,6 +12305,19 @@
     "years_played": [
       1949,
       1954
+    ],
+    "allClubs": [
+      {
+        "klub_id": "944",
+        "klubnavn": "AB",
+        "latitude": 55.762623,
+        "longitude": 12.433886,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_944.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -12263,6 +12574,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1949
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -12343,7 +12667,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1579",
+        "klubnavn": "Skovshoved Idrætsforening",
+        "latitude": 55.7637,
+        "longitude": 12.5902,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1579.png"
+      }
     ]
   },
   {
@@ -12371,9 +12706,20 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
     ],
-    "klub_id": "3699"
+    "klub_id": "3699",
+    "allClubs": [
+      {
+        "klub_id": "3699",
+        "klubnavn": "AGF",
+        "latitude": 56.1322,
+        "longitude": 10.1937,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3699.png"
+      }
+    ]
   },
   {
     "playerLabel": "Carl Holm",
@@ -12432,6 +12778,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "5619",
+        "klubnavn": "Holstebro Boldklub",
+        "latitude": 56.38854,
+        "longitude": 8.576597,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_5619.png"
+      },
+      {
         "klub_id": "944",
         "klubnavn": "AB",
         "latitude": 55.7626,
@@ -12442,6 +12796,9 @@
     ],
     "years_played": [
       1949
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -12630,6 +12987,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1950
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.678209,
+        "longitude": 12.494827,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -12771,6 +13141,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "545",
+        "klubnavn": "Horsens fS",
+        "latitude": 55.871604,
+        "longitude": 9.858585,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_545.png"
+      },
+      {
         "klub_id": "944",
         "klubnavn": "AB",
         "latitude": 55.7626,
@@ -12784,6 +13162,9 @@
       1952,
       1954,
       1956
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -13118,6 +13499,19 @@
     "region": "Region Sjælland",
     "years_played": [
       1951
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1133",
+        "klubnavn": "Køge Boldklub",
+        "latitude": 55.468212,
+        "longitude": 12.177224,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1133.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -13318,6 +13712,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "785",
+        "klubnavn": "Esbjerg fB",
+        "latitude": 55.486786,
+        "longitude": 8.435974,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_785.png"
+      },
+      {
         "klub_id": "1579",
         "klubnavn": "Skovshoved Idrætsforening",
         "latitude": 55.7637,
@@ -13329,6 +13731,9 @@
     "years_played": [
       1952,
       1953
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -13466,6 +13871,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "602",
+        "klubnavn": "Odder Fodbold",
+        "latitude": 55.978346,
+        "longitude": 10.152541,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/602/Odder_Fodbold_(2025).png"
+      },
+      {
         "klub_id": "1567",
         "klubnavn": "Kjøbenhavns Boldklub",
         "latitude": 55.6782,
@@ -13484,6 +13897,9 @@
     ],
     "years_played": [
       1952
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -14095,6 +14511,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1497",
+        "klubnavn": "SfB",
+        "latitude": 55.056282,
+        "longitude": 10.577216,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1497.png"
+      },
+      {
         "klub_id": "1133",
         "klubnavn": "Køge Boldklub",
         "latitude": 55.4682,
@@ -14108,6 +14532,9 @@
       1955,
       1956,
       1959
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -14413,6 +14840,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1955
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1552",
+        "klubnavn": "Boldklubben Frem",
+        "latitude": 55.648925,
+        "longitude": 12.512152,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -14513,6 +14953,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "1192",
+        "klubnavn": "Ringsted IF",
+        "latitude": 55.446979,
+        "longitude": 11.80178,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1192.png"
+      },
+      {
         "klub_id": "1579",
         "klubnavn": "Skovshoved Idrætsforening",
         "latitude": 55.7637,
@@ -14523,6 +14971,9 @@
     ],
     "years_played": [
       1955
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -14581,6 +15032,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "99012",
+        "klubnavn": "Nørresundby Boldklub",
+        "latitude": 57.0643626054169,
+        "longitude": 9.93328211277417,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_99012.png"
+      },
+      {
         "klub_id": "944",
         "klubnavn": "AB",
         "latitude": 55.7626,
@@ -14594,6 +15053,9 @@
       1956,
       1957,
       1958
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -14621,9 +15083,20 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
     ],
-    "klub_id": "3699"
+    "klub_id": "3699",
+    "allClubs": [
+      {
+        "klub_id": "3699",
+        "klubnavn": "AGF",
+        "latitude": 56.1322,
+        "longitude": 10.1937,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3699.png"
+      }
+    ]
   },
   {
     "playerLabel": "Poul Andersen",
@@ -14757,6 +15230,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1956
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1364",
+        "klubnavn": "B 1909",
+        "latitude": 55.41089,
+        "longitude": 10.428079,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1364.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -15369,6 +15855,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "602",
+        "klubnavn": "Odder Fodbold",
+        "latitude": 55.978346,
+        "longitude": 10.152541,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/602/Odder_Fodbold_(2025).png"
+      },
+      {
         "klub_id": "3699",
         "klubnavn": "AGF",
         "latitude": 56.1322,
@@ -15382,6 +15876,9 @@
       1959,
       1960,
       1961
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -15405,6 +15902,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/97/klubinfo",
     "region": "Region Nordjylland",
     "allClubs": [
+      {
+        "klub_id": "97",
+        "klubnavn": "Nibe B",
+        "latitude": 56.977642,
+        "longitude": 9.646961,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_97.png"
+      },
       {
         "klub_id": "1567",
         "klubnavn": "Kjøbenhavns Boldklub",
@@ -15451,6 +15956,9 @@
       1959,
       1960,
       1961
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -16194,6 +16702,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "1712",
+        "klubnavn": "Glostrup FK - IF 32",
+        "latitude": 55.668294,
+        "longitude": 12.375859,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1712.png"
+      },
+      {
         "klub_id": "785",
         "klubnavn": "Esbjerg fB",
         "latitude": 55.4868,
@@ -16206,6 +16722,9 @@
       1961,
       1962,
       1963
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -16378,6 +16897,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1467",
+        "klubnavn": "Otterup Bold- og Idrætsklub",
+        "latitude": 55.509209,
+        "longitude": 10.39698,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1467.png"
+      },
+      {
         "klub_id": "1365",
         "klubnavn": "B1913",
         "latitude": 55.3686,
@@ -16404,6 +16931,9 @@
     ],
     "years_played": [
       1961
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -17003,6 +17533,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1444",
+        "klubnavn": "Boldklubben Marienlyst",
+        "latitude": 55.422546,
+        "longitude": 10.397249,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1444.png"
+      },
+      {
         "klub_id": "1365",
         "klubnavn": "B1913",
         "latitude": 55.3686,
@@ -17021,6 +17559,9 @@
     ],
     "years_played": [
       1963
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -17133,6 +17674,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1963
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1365",
+        "klubnavn": "B1913",
+        "latitude": 55.368644,
+        "longitude": 10.428177,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1365.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -17157,6 +17711,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1472",
+        "klubnavn": "Ringe BK",
+        "latitude": 55.242165,
+        "longitude": 10.474478,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1472.png"
+      },
+      {
         "klub_id": "1365",
         "klubnavn": "B1913",
         "latitude": 55.3686,
@@ -17167,6 +17729,9 @@
     ],
     "years_played": [
       1963
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -17585,6 +18150,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1472",
+        "klubnavn": "Ringe BK",
+        "latitude": 55.242165,
+        "longitude": 10.474478,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1472.png"
+      },
+      {
         "klub_id": "1365",
         "klubnavn": "B1913",
         "latitude": 55.3686,
@@ -17595,6 +18168,9 @@
     ],
     "years_played": [
       1964
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -18066,6 +18642,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1965
+    ],
+    "allClubs": [
+      {
+        "klub_id": "785",
+        "klubnavn": "Esbjerg fB",
+        "latitude": 55.486786,
+        "longitude": 8.435974,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_785.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -18166,6 +18755,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "6878",
+        "klubnavn": "Nykøbing Mors IF",
+        "latitude": 56.794,
+        "longitude": 8.859,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_6878.png"
+      },
+      {
         "klub_id": "3718",
         "klubnavn": "Vejle Boldklub",
         "latitude": 55.7142,
@@ -18201,6 +18798,9 @@
     "years_played": [
       1965,
       1966
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -19370,6 +19970,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "99017",
+        "klubnavn": "Boldklubben Dalgas",
+        "latitude": 55.6811,
+        "longitude": 12.4986,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_99017.png"
+      },
+      {
         "klub_id": "3716",
         "klubnavn": "Hvidovre Idrætsforening",
         "latitude": 55.6313,
@@ -19397,6 +20005,9 @@
     "years_played": [
       1967,
       1972
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -19645,6 +20256,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1968
+    ],
+    "allClubs": [
+      {
+        "klub_id": "944",
+        "klubnavn": "AB",
+        "latitude": 55.762623,
+        "longitude": 12.433886,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_944.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -19926,6 +20550,19 @@
     "years_played": [
       1968,
       1969
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1365",
+        "klubnavn": "B1913",
+        "latitude": 55.368644,
+        "longitude": 10.428177,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1365.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -20482,7 +21119,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "2",
+        "klubnavn": "AaB",
+        "latitude": 57.0434,
+        "longitude": 10.0196,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_2.png"
+      }
     ]
   },
   {
@@ -20698,6 +21346,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1970
+    ],
+    "allClubs": [
+      {
+        "klub_id": "545",
+        "klubnavn": "Horsens fS",
+        "latitude": 55.871604,
+        "longitude": 9.858585,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_545.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -20937,6 +21598,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "154",
+        "klubnavn": "Vejgaard B",
+        "latitude": 57.031868,
+        "longitude": 9.966545,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/154/Vejgaard_B.png"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -20993,6 +21662,9 @@
       1977,
       1978,
       1979
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -21287,6 +21959,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1970
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1543",
+        "klubnavn": "Brønshøj Boldklub",
+        "latitude": 55.718818,
+        "longitude": 12.492326,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1543.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -21649,6 +22334,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1971
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1364",
+        "klubnavn": "B 1909",
+        "latitude": 55.41089,
+        "longitude": 10.428079,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1364.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -21790,6 +22488,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "99007",
+        "klubnavn": "IF Jarl Arden",
+        "latitude": 56.768,
+        "longitude": 9.857,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_99007.jpg"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -21809,6 +22515,9 @@
     "years_played": [
       1971,
       1974
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -21832,6 +22541,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1454/klubinfo",
     "region": "Region Syddanmark",
     "allClubs": [
+      {
+        "klub_id": "1454",
+        "klubnavn": "Nr. Aaby IK",
+        "latitude": 55.454877,
+        "longitude": 9.871185,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1454.png"
+      },
       {
         "klub_id": "1364",
         "klubnavn": "B 1909",
@@ -21864,6 +22581,9 @@
       1975,
       1976,
       1977
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -22158,6 +22878,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "1532",
+        "klubnavn": "Boldklubben af 1893",
+        "latitude": 55.7138,
+        "longitude": 12.5825,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1532.png"
+      },
+      {
         "klub_id": "1567",
         "klubnavn": "Kjøbenhavns Boldklub",
         "latitude": 55.6782,
@@ -22214,7 +22942,8 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
     ]
   },
   {
@@ -22340,6 +23069,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "1356",
+        "klubnavn": "Allested U & IF",
+        "latitude": 55.266549,
+        "longitude": 10.317838,
+        "is_earliest": true,
+        "klub_logo": "https://allested-ui.dk/wp-content/uploads/2020/02/Logo.jpg"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -22352,6 +23089,9 @@
       1971,
       1972,
       1973
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -22419,7 +23159,20 @@
     "years_played": [
       1972
     ],
-    "klub_id": "3716"
+    "klub_id": "3716",
+    "allClubs": [
+      {
+        "klub_id": "3716",
+        "klubnavn": "Hvidovre Idrætsforening",
+        "latitude": 55.6313,
+        "longitude": 12.4828,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3716.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Flemming Ahlberg",
@@ -22618,6 +23371,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1145",
+        "klubnavn": "Lundtofte Boldklub",
+        "latitude": 55.798331,
+        "longitude": 12.524479,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1145.png"
+      },
+      {
         "klub_id": "1533",
         "klubnavn": "Boldklubben 1903",
         "latitude": 55.731,
@@ -22713,6 +23474,9 @@
       1977,
       1978,
       1979
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -22824,6 +23588,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "685",
+        "klubnavn": "Vejle FC",
+        "latitude": 55.714221,
+        "longitude": 9.519769,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_685.png"
+      },
+      {
         "klub_id": "3718",
         "klubnavn": "Vejle Boldklub",
         "latitude": 55.7142,
@@ -22871,6 +23643,9 @@
       1984,
       1985,
       1986
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -22986,6 +23761,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "154",
+        "klubnavn": "Vejgaard B",
+        "latitude": 57.031868,
+        "longitude": 9.966545,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/154/Vejgaard_B.png"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -23004,6 +23787,9 @@
     ],
     "years_played": [
       1972
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -23883,6 +24669,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1974
+    ],
+    "allClubs": [
+      {
+        "klub_id": "610",
+        "klubnavn": "Randers Freja",
+        "latitude": 56.46555,
+        "longitude": 10.008622,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_610.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -24089,6 +24888,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "602",
+        "klubnavn": "Odder Fodbold",
+        "latitude": 55.978346,
+        "longitude": 10.152541,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/602/Odder_Fodbold_(2025).png"
+      },
+      {
         "klub_id": "3699",
         "klubnavn": "AGF",
         "latitude": 56.1322,
@@ -24116,6 +24923,9 @@
     "years_played": [
       1974,
       1976
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -24442,6 +25252,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1974
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.678209,
+        "longitude": 12.494827,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -24466,6 +25289,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1974
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1567",
+        "klubnavn": "Kjøbenhavns Boldklub",
+        "latitude": 55.678209,
+        "longitude": 12.494827,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1567.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -25242,6 +26078,19 @@
       1977,
       1978,
       1979
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1133",
+        "klubnavn": "Køge Boldklub",
+        "latitude": 55.468212,
+        "longitude": 12.177224,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1133.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -25986,6 +26835,19 @@
     "region": "Region Sjælland",
     "years_played": [
       1977
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1171",
+        "klubnavn": "Næstved I.F.",
+        "latitude": 55.220765,
+        "longitude": 11.769098,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1171.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -26182,7 +27044,18 @@
       1979
     ],
     "_manual_fields": [
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "99004",
+        "klubnavn": "Nykøbing Falster Boldklub af 1901",
+        "latitude": 54.762,
+        "longitude": 11.871,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_99004.gif"
+      }
     ]
   },
   {
@@ -26286,7 +27159,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1458",
+        "klubnavn": "Odense Boldklub",
+        "latitude": 55.3846,
+        "longitude": 10.3743,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1458.png"
+      }
     ]
   },
   {
@@ -26866,6 +27750,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1454",
+        "klubnavn": "Nr. Aaby IK",
+        "latitude": 55.454877,
+        "longitude": 9.871185,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1454.png"
+      },
+      {
         "klub_id": "3699",
         "klubnavn": "AGF",
         "latitude": 56.1322,
@@ -26894,6 +27786,9 @@
       1979,
       1980,
       1981
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -26958,6 +27853,19 @@
     "region": "Region Nordjylland",
     "years_played": [
       1979
+    ],
+    "allClubs": [
+      {
+        "klub_id": "97",
+        "klubnavn": "Nibe B",
+        "latitude": 56.977642,
+        "longitude": 9.646961,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_97.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -27692,6 +28600,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "422",
+        "klubnavn": "AIA-Tranbjerg",
+        "latitude": 56.07192,
+        "longitude": 10.12762,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_422.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -27720,6 +28636,9 @@
       1981,
       1982,
       1984
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -28651,6 +29570,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1313",
+        "klubnavn": "Virum-Sorgenfri BK",
+        "latitude": 55.7855781,
+        "longitude": 12.4698096,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1313.png"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -28684,6 +29611,9 @@
       1988,
       1989,
       1990
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -28760,7 +29690,20 @@
     "years_played": [
       1983
     ],
-    "klub_id": "3716"
+    "klub_id": "3716",
+    "allClubs": [
+      {
+        "klub_id": "3716",
+        "klubnavn": "Hvidovre Idrætsforening",
+        "latitude": 55.6313,
+        "longitude": 12.4828,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3716.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Brian Chrøis",
@@ -29118,6 +30061,19 @@
       1984,
       1985,
       1988
+    ],
+    "allClubs": [
+      {
+        "klub_id": "210",
+        "klubnavn": "Brande IF",
+        "latitude": 55.939187,
+        "longitude": 9.118614,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_210.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -29192,7 +30148,20 @@
     "years_played": [
       1983
     ],
-    "klub_id": "1146"
+    "klub_id": "1146",
+    "allClubs": [
+      {
+        "klub_id": "1146",
+        "klubnavn": "Lyngby Boldklub",
+        "latitude": 55.7822,
+        "longitude": 12.5065,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1146.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Ole Østergård",
@@ -29219,7 +30188,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "3700",
+        "klubnavn": "Brøndby IF",
+        "latitude": 55.6491,
+        "longitude": 12.4176,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3700.png"
+      }
     ]
   },
   {
@@ -30240,6 +31220,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1196",
+        "klubnavn": "Rosenhøj BK",
+        "latitude": 55.648606,
+        "longitude": 12.475916,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1196.png"
+      },
+      {
         "klub_id": "245",
         "klubnavn": "Herning Fremad",
         "latitude": 56.1363,
@@ -30274,6 +31262,9 @@
     ],
     "years_played": [
       1989
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -30465,6 +31456,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "676",
+        "klubnavn": "Uldum IF",
+        "latitude": 55.852763,
+        "longitude": 9.58514,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/676/Uldum_IF.png"
+      },
+      {
         "klub_id": "632",
         "klubnavn": "Silkeborg IF",
         "latitude": 56.1841,
@@ -30485,6 +31484,9 @@
       1990,
       1991,
       1992
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -30626,7 +31628,20 @@
     "years_played": [
       1990
     ],
-    "klub_id": "632"
+    "klub_id": "632",
+    "allClubs": [
+      {
+        "klub_id": "632",
+        "klubnavn": "Silkeborg IF",
+        "latitude": 56.1841,
+        "longitude": 9.5755,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_632.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Jørgen Juul Jensen",
@@ -30869,6 +31884,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1456",
+        "klubnavn": "Nyborg G & IF",
+        "latitude": 55.309972,
+        "longitude": 10.814229,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1456.png"
+      },
+      {
         "klub_id": "1364",
         "klubnavn": "B 1909",
         "latitude": 55.4109,
@@ -30929,6 +31952,9 @@
       1983,
       1986,
       1987
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -31185,6 +32211,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "136",
+        "klubnavn": "Tårs/Ugilt IF",
+        "latitude": 57.3847948941799,
+        "longitude": 10.1094526822704,
+        "is_earliest": true,
+        "klub_logo": "https://taars-ugilt-if.dk/wp-content/uploads/2024/01/tui_500.png"
+      },
+      {
         "klub_id": "266",
         "klubnavn": "Ikast FS Fodbold",
         "latitude": 56.1447,
@@ -31212,6 +32246,9 @@
     "years_played": [
       1984,
       1985
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -31519,6 +32556,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "328",
+        "klubnavn": "Skive IK",
+        "latitude": 56.5467769,
+        "longitude": 9.0253977,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_328.png"
+      },
+      {
         "klub_id": "3699",
         "klubnavn": "AGF",
         "latitude": 56.1322,
@@ -31559,6 +32604,9 @@
       1989,
       1990,
       1991
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -31625,6 +32673,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "1111",
+        "klubnavn": "Kalundborg GB",
+        "latitude": 55.6844477,
+        "longitude": 11.0783982,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/1111/Kalundborg_GB.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -31655,6 +32711,9 @@
       1988,
       1990,
       1991
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -31678,6 +32737,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/744/klubinfo",
     "region": "Region Syddanmark",
     "allClubs": [
+      {
+        "klub_id": "744",
+        "klubnavn": "Aabenraa BK",
+        "latitude": 55.035995,
+        "longitude": 9.40553,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_744.png"
+      },
       {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
@@ -31705,6 +32772,9 @@
     ],
     "years_played": [
       1993
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -32333,6 +33403,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "99016",
+        "klubnavn": "NG Nivå",
+        "latitude": 55.91057,
+        "longitude": 12.48563,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_99016.jpg"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -32345,6 +33423,9 @@
       1991,
       1992,
       1993
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -32368,6 +33449,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/209/klubinfo",
     "region": "Region Midtjylland",
     "allClubs": [
+      {
+        "klub_id": "209",
+        "klubnavn": "Borup IF (J)",
+        "latitude": 56.579386,
+        "longitude": 9.378583,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_209.png"
+      },
       {
         "klub_id": "296",
         "klubnavn": "Møldrup/Tostrup IF",
@@ -34070,6 +35159,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1481",
+        "klubnavn": "Sanderum BK",
+        "latitude": 55.373,
+        "longitude": 10.347,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1481.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -35122,6 +36219,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "99009",
+        "klubnavn": "Janderup Billum Samarbejde",
+        "latitude": 55.628,
+        "longitude": 8.368,
+        "is_earliest": true,
+        "klub_logo": ""
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -35164,6 +36269,9 @@
     ],
     "years_played": [
       2010
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -35239,6 +36347,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": null,
+        "klubnavn": "ac ballerup",
+        "latitude": 55.7303589,
+        "longitude": 12.3612313,
+        "is_earliest": true,
+        "klub_logo": ""
+      },
+      {
         "klub_id": "1008",
         "klubnavn": "Farum BK",
         "latitude": 55.8177,
@@ -35299,6 +36415,9 @@
       2006,
       2007,
       2008
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -36146,6 +37265,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "1629",
+        "klubnavn": "Eskilstrup BK",
+        "latitude": 54.856844,
+        "longitude": 11.884036,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1629.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -36188,6 +37315,9 @@
     ],
     "years_played": [
       2006
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -36379,6 +37509,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1578",
+        "klubnavn": "Boldklubben Rødovre",
+        "latitude": 55.6947,
+        "longitude": 12.4615,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1578.png"
+      },
+      {
         "klub_id": "1567",
         "klubnavn": "Kjøbenhavns Boldklub",
         "latitude": 55.6782,
@@ -36542,6 +37680,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "813",
+        "klubnavn": "Hellevad IF",
+        "latitude": 55.077669,
+        "longitude": 9.21103,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_813.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -36594,6 +37740,9 @@
       2001,
       2002,
       2003
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -37499,6 +38648,19 @@
       2000,
       2002,
       2003
+    ],
+    "allClubs": [
+      {
+        "klub_id": "3718",
+        "klubnavn": "Vejle Boldklub",
+        "latitude": 55.714215,
+        "longitude": 9.5561,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3718.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -37600,6 +38762,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1556",
+        "klubnavn": "Gentofte-Vangede Idrætsforening",
+        "latitude": 55.744747,
+        "longitude": 12.517557,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1556.png"
+      },
+      {
         "klub_id": "2131",
         "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
         "latitude": 55.7161,
@@ -37660,6 +38830,9 @@
       2009,
       2010,
       2011
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -38099,7 +39272,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "294",
+        "klubnavn": "Mejrup GU",
+        "latitude": 56.3626,
+        "longitude": 8.6892,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_294.png"
+      }
     ]
   },
   {
@@ -39045,6 +40229,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       2000
+    ],
+    "allClubs": [
+      {
+        "klub_id": "552",
+        "klubnavn": "Hover IF",
+        "latitude": 55.730912,
+        "longitude": 9.513647,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_552.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -39127,7 +40324,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1458",
+        "klubnavn": "Odense Boldklub",
+        "latitude": 55.3846,
+        "longitude": 10.3743,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1458.png"
+      }
     ]
   },
   {
@@ -39241,6 +40449,19 @@
       1993,
       1999,
       2000
+    ],
+    "allClubs": [
+      {
+        "klub_id": "561",
+        "klubnavn": "Jelling fS",
+        "latitude": 55.757199,
+        "longitude": 9.406351,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_561.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -39267,6 +40488,19 @@
       1999,
       2000,
       2004
+    ],
+    "allClubs": [
+      {
+        "klub_id": "3718",
+        "klubnavn": "Vejle Boldklub",
+        "latitude": 55.714215,
+        "longitude": 9.5561,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3718.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -39296,7 +40530,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1458",
+        "klubnavn": "Odense Boldklub",
+        "latitude": 55.3846,
+        "longitude": 10.3743,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1458.png"
+      }
     ]
   },
   {
@@ -39463,6 +40708,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "542",
+        "klubnavn": "Horsens B",
+        "latitude": 55.871748,
+        "longitude": 9.836492,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_542.png"
+      },
+      {
         "klub_id": "3246",
         "klubnavn": "Skovbakken IK OB",
         "latitude": 56.1944,
@@ -39525,6 +40778,9 @@
       2005,
       2006,
       2007
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -39854,7 +41110,18 @@
       "latitude",
       "longitude",
       "klubnavn",
-      "klub_logo"
+      "klub_logo",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "567",
+        "klubnavn": "Kolding IF",
+        "latitude": 55.4936,
+        "longitude": 9.4597,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/5202/Kolding_IF_Women.png"
+      }
     ]
   },
   {
@@ -39879,6 +41146,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1999
+    ],
+    "allClubs": [
+      {
+        "klub_id": "566",
+        "klubnavn": "Kolding B",
+        "latitude": 55.472157,
+        "longitude": 9.46706,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_566.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -40370,6 +41650,14 @@
     "region": null,
     "allClubs": [
       {
+        "klub_id": "1542",
+        "klubnavn": "Bispebjerg Boldklub",
+        "latitude": 55.7064,
+        "longitude": 12.5401,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1542.png"
+      },
+      {
         "klub_id": "1578",
         "klubnavn": "Boldklubben Rødovre",
         "latitude": 55.6947,
@@ -40396,6 +41684,9 @@
       1995,
       1996,
       1997
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -40420,6 +41711,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1997
+    ],
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.22668,
+        "longitude": 10.298241,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_533.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -40449,7 +41753,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1458",
+        "klubnavn": "Odense Boldklub",
+        "latitude": 55.3846,
+        "longitude": 10.3743,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1458.png"
+      }
     ]
   },
   {
@@ -40717,6 +42032,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "469",
+        "klubnavn": "Ebeltoft IF",
+        "latitude": 56.1988382,
+        "longitude": 10.6770909,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_469.png"
+      },
+      {
         "klub_id": "533",
         "klubnavn": "HEI Aarhus",
         "latitude": 56.2267,
@@ -40728,6 +42051,9 @@
     "years_played": [
       1992,
       1995
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -40927,7 +42253,20 @@
       1992,
       1994
     ],
-    "klub_id": "47"
+    "klub_id": "47",
+    "allClubs": [
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_47.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Dorthe Andersen",
@@ -40951,6 +42290,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1994
+    ],
+    "allClubs": [
+      {
+        "klub_id": "566",
+        "klubnavn": "Kolding B",
+        "latitude": 55.472157,
+        "longitude": 9.46706,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_566.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41091,6 +42443,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "586",
+        "klubnavn": "IF Lyseng",
+        "latitude": 56.1122,
+        "longitude": 10.193933,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_586.png"
+      },
+      {
         "klub_id": "533",
         "klubnavn": "HEI Aarhus",
         "latitude": 56.2267,
@@ -41107,6 +42467,9 @@
       1991,
       1992,
       1993
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41189,6 +42552,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1993
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1364",
+        "klubnavn": "B 1909",
+        "latitude": 55.41089,
+        "longitude": 10.428079,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1364.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41213,6 +42589,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1993
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1213",
+        "klubnavn": "Sengeløse GI",
+        "latitude": 55.6432,
+        "longitude": 12.2753,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1213.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41240,7 +42629,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1578",
+        "klubnavn": "Boldklubben Rødovre",
+        "latitude": 55.6947,
+        "longitude": 12.4615,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1578.png"
+      }
     ]
   },
   {
@@ -41359,6 +42759,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1992
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1364",
+        "klubnavn": "B 1909",
+        "latitude": 55.41089,
+        "longitude": 10.428079,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1364.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41735,6 +43148,19 @@
     "years_played": [
       1988,
       1989
+    ],
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.22668,
+        "longitude": 10.298241,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_533.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41759,6 +43185,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1989
+    ],
+    "allClubs": [
+      {
+        "klub_id": "246",
+        "klubnavn": "Herning IK",
+        "latitude": 56.136255,
+        "longitude": 8.932558,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_246.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41785,6 +43224,19 @@
       1986,
       1987,
       1988
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1141",
+        "klubnavn": "Roskilde Boldklub",
+        "latitude": 55.63693,
+        "longitude": 12.072602,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1141.jpg"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41974,6 +43426,19 @@
       1986,
       1987,
       1988
+    ],
+    "allClubs": [
+      {
+        "klub_id": "246",
+        "klubnavn": "Herning IK",
+        "latitude": 56.136255,
+        "longitude": 8.932558,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_246.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -41998,6 +43463,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1988
+    ],
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.22668,
+        "longitude": 10.298241,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_533.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -42024,6 +43502,19 @@
       1985,
       1986,
       1988
+    ],
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.22668,
+        "longitude": 10.298241,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_533.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -42048,6 +43539,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1987
+    ],
+    "allClubs": [
+      {
+        "klub_id": "533",
+        "klubnavn": "HEI Aarhus",
+        "latitude": 56.22668,
+        "longitude": 10.298241,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_533.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -42117,7 +43621,20 @@
       1986,
       1987
     ],
-    "klub_id": "47"
+    "klub_id": "47",
+    "allClubs": [
+      {
+        "klub_id": "47",
+        "klubnavn": "Fortuna Hjørring",
+        "latitude": 57.4641,
+        "longitude": 10.0053,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_47.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Hanne Pedersen",
@@ -42190,6 +43707,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1987
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1364",
+        "klubnavn": "B 1909",
+        "latitude": 55.41089,
+        "longitude": 10.428079,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1364.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -42216,7 +43746,20 @@
       1986,
       1987
     ],
-    "klub_id": "2131"
+    "klub_id": "2131",
+    "allClubs": [
+      {
+        "klub_id": "2131",
+        "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
+        "latitude": 55.7161,
+        "longitude": 12.3734,
+        "is_earliest": true,
+        "klub_logo": "https://bsfodbold.dk/images/logo.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Jette Hansen",
@@ -42866,6 +44409,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1472",
+        "klubnavn": "Ringe BK",
+        "latitude": 55.242165,
+        "longitude": 10.474478,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1472.png"
+      },
+      {
         "klub_id": "1364",
         "klubnavn": "B 1909",
         "latitude": 55.4109,
@@ -42878,6 +44429,9 @@
       1983,
       1984,
       1985
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -42979,6 +44533,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1985
+    ],
+    "allClubs": [
+      {
+        "klub_id": "246",
+        "klubnavn": "Herning IK",
+        "latitude": 56.136255,
+        "longitude": 8.932558,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_246.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43003,6 +44570,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "99055",
+        "klubnavn": "Skovlunde IF",
+        "latitude": 55.7065,
+        "longitude": 12.3493,
+        "is_earliest": true,
+        "klub_logo": "https://sif-hg.dk/cms/clubsifhg/images/logo.jpg"
+      },
+      {
         "klub_id": "2131",
         "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
         "latitude": 55.7161,
@@ -43020,6 +44595,9 @@
       1982,
       1983,
       1984
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43138,6 +44716,19 @@
       1981,
       1982,
       1983
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1191",
+        "klubnavn": "Ringsted Pigefodbold",
+        "latitude": 55.445842,
+        "longitude": 11.806972,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1191.jpg"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43281,6 +44872,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1313",
+        "klubnavn": "Virum-Sorgenfri BK",
+        "latitude": 55.7855781,
+        "longitude": 12.4698096,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1313.png"
+      },
+      {
         "klub_id": "99002",
         "klubnavn": "Boldklubben Femina",
         "latitude": 55.735,
@@ -43298,6 +44897,9 @@
       1980,
       1981,
       1982
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43409,7 +45011,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1578",
+        "klubnavn": "Boldklubben Rødovre",
+        "latitude": 55.6947,
+        "longitude": 12.4615,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1578.png"
+      }
     ]
   },
   {
@@ -43484,6 +45097,19 @@
     "years_played": [
       1980,
       1981
+    ],
+    "allClubs": [
+      {
+        "klub_id": "887",
+        "klubnavn": "Sønderborg Boldklub",
+        "latitude": 54.9095,
+        "longitude": 9.7838,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_887.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43808,6 +45434,19 @@
       1978,
       1979,
       1980
+    ],
+    "allClubs": [
+      {
+        "klub_id": "869",
+        "klubnavn": "Ribe BK",
+        "latitude": 55.332343,
+        "longitude": 8.780161,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_869.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43833,7 +45472,20 @@
     "years_played": [
       1980
     ],
-    "klub_id": "2131"
+    "klub_id": "2131",
+    "allClubs": [
+      {
+        "klub_id": "2131",
+        "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
+        "latitude": 55.7161,
+        "longitude": 12.3734,
+        "is_earliest": true,
+        "klub_logo": "https://bsfodbold.dk/images/logo.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Lise Olesen",
@@ -43942,6 +45594,19 @@
       1977,
       1978,
       1979
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1191",
+        "klubnavn": "Ringsted Pigefodbold",
+        "latitude": 55.445842,
+        "longitude": 11.806972,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1191.jpg"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -43966,6 +45631,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1979
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1583",
+        "klubnavn": "Sundby Boldklub",
+        "latitude": 55.67066,
+        "longitude": 12.619604,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1583.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -44104,7 +45782,20 @@
       1977,
       1978
     ],
-    "klub_id": "2131"
+    "klub_id": "2131",
+    "allClubs": [
+      {
+        "klub_id": "2131",
+        "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
+        "latitude": 55.7161,
+        "longitude": 12.3734,
+        "is_earliest": true,
+        "klub_logo": "https://bsfodbold.dk/images/logo.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Lise Andersen",
@@ -44129,6 +45820,19 @@
     "years_played": [
       1977,
       1978
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1562",
+        "klubnavn": "Hellerup Idræts Klub",
+        "latitude": 55.743608,
+        "longitude": 12.565942,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1562.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -44198,6 +45902,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1977
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1493",
+        "klubnavn": "BK Stjernen af 1968",
+        "latitude": 55.069348,
+        "longitude": 10.63911,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1493.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -44294,6 +46011,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1976
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1493",
+        "klubnavn": "BK Stjernen af 1968",
+        "latitude": 55.069348,
+        "longitude": 10.63911,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1493.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -44353,6 +46083,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       1974
+    ],
+    "allClubs": [
+      {
+        "klub_id": "869",
+        "klubnavn": "Ribe BK",
+        "latitude": 55.332343,
+        "longitude": 8.780161,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_869.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -44377,6 +46120,19 @@
     "region": "Region Midtjylland",
     "years_played": [
       1974
+    ],
+    "allClubs": [
+      {
+        "klub_id": "338",
+        "klubnavn": "Stoholm IF",
+        "latitude": 56.477616,
+        "longitude": 9.1478,
+        "is_earliest": true,
+        "klub_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI32M_Idyrur9jsYUc-zTBmBM7YNRa9ciV1A&s"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -45257,6 +47013,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1488",
+        "klubnavn": "S.K.F.I.F.",
+        "latitude": 55.310832,
+        "longitude": 10.318149,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1488.png"
+      },
+      {
         "klub_id": "1365",
         "klubnavn": "B1913",
         "latitude": 55.3686,
@@ -45598,6 +47362,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "99010",
+        "klubnavn": "Ulkebøl Idræts- og Ungdomsforening",
+        "latitude": 54.931717,
+        "longitude": 9.813822,
+        "is_earliest": true,
+        "klub_logo": ""
+      },
+      {
         "klub_id": "3703",
         "klubnavn": "Sønderjyske Fodbold",
         "latitude": 55.2615,
@@ -45670,6 +47442,9 @@
       2013,
       2014,
       2015
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -46746,6 +48521,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1075",
+        "klubnavn": "Himmelev-Veddelev BK",
+        "latitude": 55.65743,
+        "longitude": 12.115789,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1075.png"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -46815,6 +48598,9 @@
       2018,
       2019,
       2021
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -46839,6 +48625,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       1975
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1313",
+        "klubnavn": "Virum-Sorgenfri BK",
+        "latitude": 55.7855781,
+        "longitude": 12.4698096,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1313.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -46865,7 +48664,20 @@
       1974,
       1975
     ],
-    "klub_id": "2131"
+    "klub_id": "2131",
+    "allClubs": [
+      {
+        "klub_id": "2131",
+        "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
+        "latitude": 55.7161,
+        "longitude": 12.3734,
+        "is_earliest": true,
+        "klub_logo": "https://bsfodbold.dk/images/logo.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
+    ]
   },
   {
     "playerLabel": "Kirsten Damgård",
@@ -47369,7 +49181,18 @@
     ],
     "_manual_fields": [
       "latitude",
-      "longitude"
+      "longitude",
+      "allClubs"
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1108",
+        "klubnavn": "Jyllinge FC",
+        "latitude": 55.7482,
+        "longitude": 12.1234,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1108.png"
+      }
     ]
   },
   {
@@ -47490,6 +49313,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/1213/klubinfo",
     "region": "Region Hovedstaden",
     "allClubs": [
+      {
+        "klub_id": "1213",
+        "klubnavn": "Sengeløse GI",
+        "latitude": 55.6432,
+        "longitude": 12.2753,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1213.png"
+      },
       {
         "klub_id": "1008",
         "klubnavn": "Farum BK",
@@ -47997,6 +49828,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       2005
+    ],
+    "allClubs": [
+      {
+        "klub_id": "3718",
+        "klubnavn": "Vejle Boldklub",
+        "latitude": 55.714215,
+        "longitude": 9.5561,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_3718.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -48911,6 +50755,14 @@
     "region": "Region Sjælland",
     "allClubs": [
       {
+        "klub_id": "1075",
+        "klubnavn": "Himmelev-Veddelev BK",
+        "latitude": 55.65743,
+        "longitude": 12.115789,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1075.png"
+      },
+      {
         "klub_id": "2131",
         "klubnavn": "Ballerup-Skovlunde Fodbold (BSF)",
         "latitude": 55.7161,
@@ -48930,6 +50782,9 @@
     "years_played": [
       2011,
       2013
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -49713,6 +51568,19 @@
     "region": "Region Syddanmark",
     "years_played": [
       2006
+    ],
+    "allClubs": [
+      {
+        "klub_id": "899",
+        "klubnavn": "Varde IF",
+        "latitude": 55.632705,
+        "longitude": 8.472006,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_899.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -50001,6 +51869,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "423",
+        "klubnavn": "ASA, Aarhus",
+        "latitude": 56.143603,
+        "longitude": 10.195521,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_423.png"
+      },
+      {
         "klub_id": "3246",
         "klubnavn": "Skovbakken IK OB",
         "latitude": 56.1944,
@@ -50011,6 +51887,9 @@
     ],
     "years_played": [
       2011
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -50851,6 +52730,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "154",
+        "klubnavn": "Vejgaard B",
+        "latitude": 57.031868,
+        "longitude": 9.966545,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/154/Vejgaard_B.png"
+      },
+      {
         "klub_id": "2",
         "klubnavn": "AaB",
         "latitude": 57.0434,
@@ -50901,6 +52788,9 @@
     ],
     "years_played": [
       2012
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -51120,6 +53010,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "5431",
+        "klubnavn": "Middelfart G&BK",
+        "latitude": 55.49477,
+        "longitude": 9.740574,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/1447/MG_&_BK.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -51218,6 +53116,9 @@
       2023,
       2024,
       2025
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -52893,6 +54794,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1556",
+        "klubnavn": "Gentofte-Vangede Idrætsforening",
+        "latitude": 55.744747,
+        "longitude": 12.517557,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1556.png"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -52937,6 +54846,9 @@
       2014,
       2015,
       2021
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -53848,6 +55760,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1198",
+        "klubnavn": "KFUM BK, Roskilde",
+        "latitude": 55.636788,
+        "longitude": 12.112575,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1198.png"
+      },
+      {
         "klub_id": "1075",
         "klubnavn": "Himmelev-Veddelev BK",
         "latitude": 55.6574,
@@ -53922,6 +55842,9 @@
     ],
     "years_played": [
       2017
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -57313,6 +59236,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "1002",
+        "klubnavn": "Ejby IF 1968",
+        "latitude": 55.704591,
+        "longitude": 12.413709,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1002.png"
+      },
+      {
         "klub_id": "1001",
         "klubnavn": "Ejby IF Fodbold",
         "latitude": 55.4935,
@@ -57367,7 +59298,8 @@
       2026
     ],
     "_manual_fields": [
-      "playerLabel"
+      "playerLabel",
+      "allClubs"
     ]
   },
   {
@@ -57810,6 +59742,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "902",
+        "klubnavn": "Vejen SF",
+        "latitude": 55.459523,
+        "longitude": 9.102526,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_902.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -58020,6 +59960,14 @@
     "region": "Region Nordjylland",
     "allClubs": [
       {
+        "klub_id": "475",
+        "klubnavn": "Erritsø GIF",
+        "latitude": 55.5438455,
+        "longitude": 9.7124577,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_475.png"
+      },
+      {
         "klub_id": "1565",
         "klubnavn": "Jægersborg Boldklub",
         "latitude": 55.7568,
@@ -58038,6 +59986,9 @@
     ],
     "years_played": [
       2018
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -59217,6 +61168,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1083",
+        "klubnavn": "Hornbæk IF",
+        "latitude": 56.098333,
+        "longitude": 12.458333,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1083.png"
+      },
+      {
         "klub_id": "1146",
         "klubnavn": "Lyngby Boldklub",
         "latitude": 55.7822,
@@ -59271,6 +61230,9 @@
       2022,
       2024,
       2025
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -59709,6 +61671,14 @@
     "region": "Region Syddanmark",
     "allClubs": [
       {
+        "klub_id": "806",
+        "klubnavn": "Grindsted GIF",
+        "latitude": 55.750223,
+        "longitude": 8.915315,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_806.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -59808,6 +61778,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "206",
+        "klubnavn": "Bording IF",
+        "latitude": 56.148437,
+        "longitude": 9.272135,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/206/Bording_IF.png"
+      },
+      {
         "klub_id": "3718",
         "klubnavn": "Vejle Boldklub",
         "latitude": 55.7142,
@@ -59864,6 +61842,9 @@
       2024,
       2025,
       2026
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -59887,6 +61868,14 @@
     "klub_dbu_url": "https://www.dbu.dk/resultater/klub/206/klubinfo",
     "region": "Region Midtjylland",
     "allClubs": [
+      {
+        "klub_id": "206",
+        "klubnavn": "Bording IF",
+        "latitude": 56.148437,
+        "longitude": 9.272135,
+        "is_earliest": true,
+        "klub_logo": "https://file.dbu.dk/images/club/206/Bording_IF.png"
+      },
       {
         "klub_id": "3718",
         "klubnavn": "Vejle Boldklub",
@@ -59934,6 +61923,9 @@
       2022,
       2023,
       2025
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -60236,6 +62228,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1098",
+        "klubnavn": "Hørsholm-Usserød IK",
+        "latitude": 55.895136,
+        "longitude": 12.517183,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1098.png"
+      },
+      {
         "klub_id": "1532",
         "klubnavn": "Boldklubben af 1893",
         "latitude": 55.7138,
@@ -60378,6 +62378,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "274",
+        "klubnavn": "Kjellerup IF",
+        "latitude": 56.2858896,
+        "longitude": 9.4128881,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_274.png"
+      },
+      {
         "klub_id": "3850",
         "klubnavn": "Team Viborg",
         "latitude": 56.4334,
@@ -60418,6 +62426,9 @@
       2024,
       2025,
       2026
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -61870,6 +63881,19 @@
     "region": "Region Hovedstaden",
     "years_played": [
       2018
+    ],
+    "allClubs": [
+      {
+        "klub_id": "1565",
+        "klubnavn": "Jægersborg Boldklub",
+        "latitude": 55.756788,
+        "longitude": 12.5326355,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1565.png"
+      }
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -62630,6 +64654,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1098",
+        "klubnavn": "Hørsholm-Usserød IK",
+        "latitude": 55.895136,
+        "longitude": 12.517183,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1098.png"
+      },
+      {
         "klub_id": "3700",
         "klubnavn": "Brøndby IF",
         "latitude": 55.6491,
@@ -62684,6 +64716,9 @@
       2024,
       2025,
       2026
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -63166,6 +65201,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "952",
+        "klubnavn": "Alsønderup SG&I",
+        "latitude": 55.970872,
+        "longitude": 12.234198,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_952.png"
+      },
+      {
         "klub_id": "3720",
         "klubnavn": "Avarta",
         "latitude": 55.6756,
@@ -63184,6 +65227,9 @@
     ],
     "years_played": [
       2018
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -64335,6 +66381,14 @@
     "region": "Region Hovedstaden",
     "allClubs": [
       {
+        "klub_id": "1008",
+        "klubnavn": "Farum BK",
+        "latitude": 55.817712,
+        "longitude": 12.350652,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_1008.png"
+      },
+      {
         "klub_id": "3702",
         "klubnavn": "FC Nordsjælland",
         "latitude": 55.8161,
@@ -64354,6 +66408,9 @@
     "years_played": [
       2025,
       2026
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
@@ -66046,6 +68103,14 @@
     "region": "Region Midtjylland",
     "allClubs": [
       {
+        "klub_id": "365",
+        "klubnavn": "Ulbjerg IF",
+        "latitude": 56.6295,
+        "longitude": 9.3486,
+        "is_earliest": true,
+        "klub_logo": "logos/klub_365.png"
+      },
+      {
         "klub_id": "1458",
         "klubnavn": "Odense Boldklub",
         "latitude": 55.3846,
@@ -66088,6 +68153,9 @@
     ],
     "years_played": [
       1996
+    ],
+    "_manual_fields": [
+      "allClubs"
     ]
   },
   {
